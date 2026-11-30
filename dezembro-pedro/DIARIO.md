@@ -15,3 +15,4 @@
 | 30/11 | Alliance: 39 tarefas abertas do Pedro lidas (com descrição); PLANO.md criado | OK |
 | 30/11 | Relatório de novembro recuperado e salvo; prévia da virada v2 (cupons ficam de PEDIDO, só % muda) | Aguardando OK |
 | 30/11 | Virada · Bloco A (OK do Pedro): 13 cupons reagendados para 01/12 00h, sem data de fim (BOTANIKA, ANOVA10, JOELHO5, ORTOP, VOLTA5, VOLTA10, RECUPERA10, RECUPERA10MAIL, RECUPERA10ZAP, LIVE8, ALUNONOVA15, ALUNONOVAFRETE, AVALIAY646RF) | ✅ 13 SCHEDULED, 0 erros, conferido por query. Acúmulos mantidos como estavam. NUTRIMICHELLE, GRUPO10MOV e NEWS12 não mexidos |
+| 30/11 | Releitura completa: 175 tarefas do Pedro + 33 de outros que dependem dele; PLANO v2 (insumos para Sarah, regressões de Growth, roleta sem prêmio, cashback) | OK |
