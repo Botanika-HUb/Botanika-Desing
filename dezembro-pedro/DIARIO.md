@@ -13,3 +13,4 @@
 | 30/11 | Push após o Pedro reconectar o GitHub | ✅ Branch `claude/confident-carson-04uioi` no GitHub (403 resolvido) |
 | 30/11 | Prévia da virada de 01/12 montada (`entregas/virada-0112-previa.md`) | Aguardando OK do Pedro (etapas A e B) |
 | 30/11 | Alliance: 39 tarefas abertas do Pedro lidas (com descrição); PLANO.md criado | OK |
+| 30/11 | Relatório de novembro recuperado e salvo; prévia da virada v2 (cupons ficam de PEDIDO, só % muda) | Aguardando OK |

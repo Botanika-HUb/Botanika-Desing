@@ -1,50 +1,46 @@
-# Virada 01/12 · prévia (30/11, aguardando OK do Pedro)
+# Virada 01/12 · prévia v2 (30/11, aguardando OK do Pedro)
 
-Fontes: briefing de 26/11, `novembro-pedro/entregas/esquenta-1111-runbook-0111.md` (estado de antes de novembro), tarefa do Alliance "DEZ · Dia D: configurar as regras do mês" e leitura da Shopify em 30/11.
+Fontes: relatório do chat de novembro (§5), runbook `novembro-pedro/entregas/esquenta-1111-runbook-0111.md`, tarefa do Alliance "DEZ · Dia D: configurar as regras do mês" e leitura da Shopify e do tema 5 em 30/11.
 
-## Por que não dá para agendar tudo agora
-- **Limite de 25 descontos automáticos na Shopify.** Hoje há 6 ativos (Upsell + 5 da Cyber). Com os 22 de kit agendados, seriam 28, acima do limite. Os 22 só podem voltar depois que a Cyber vencer (00h).
-- **O % de um cupom não se agenda.** A troca dos cupons de influenciadora de 2% para 5% precisa ser feita no momento. Se for antes de 00h, a Cyber recebe 5% em vez de 2% (erro de ficha).
-- **Os cupons de código podem ser agendados já:** início em 01/12 00h e sem data de fim. Eles entram sozinhos à 00h.
-
-## Bloco A · agendar AGORA (entram sozinhos à 00h de 01/12)
-| # | Cupom | % | Acúmulo | Proposta |
-|---|---|---|---|---|
-| 1 | BOTANIKA (1ª compra) | 5% | pedido ✗ · produto ✓ · frete ✓ (como estava) | reativar |
-| 2 | LIVE8 | 8% | como estava | reativar |
-| 3 | RECUPERA10 | 10% | como estava | reativar |
-| 4 | RECUPERA10ZAP | 10% | como estava | reativar |
-| 5 | RECUPERA10MAIL | 10% | como estava | reativar |
-| 6 | VOLTA10 | 10% | como estava | reativar |
-| 7 | VOLTA5 | 5% | como estava | reativar |
-| 8 | ANOVA10 | 10% | como estava | reativar |
-| 9 | ORTOP | 5% | como estava | reativar |
-| 10 | JOELHO5 | 5% | como estava | reativar |
-| 11 | [NOVA SAÚDE] Folder Tri[Mg] 15% | 15% | como estava | reativar |
-| 12 | [NOVA SAÚDE] Folder Tri[Mg] frete grátis | frete | como estava | reativar |
-| 13 | Avaliação com foto/vídeo (AVALIAY646RF) | 10% | como estava | reativar |
-| 14 | NUTRIMICHELLE | **15%** | como estava | ❓ influenciadora acima de 5%: confirmar |
-| 15 | Grupos WhatsApp, Flexia + MSM 10% (semana 26/10) | 10% | — | ❌ **não reativar**: era só da semana 26/10 |
-| 16 | Newsletter, Super Ômega 3 12% | 12% | — | ❌ **não reativar**: ação pontual de 29/10 |
-
-## Bloco B · executar às 00h05 de 01/12 (logo depois que a Cyber vencer)
-1. **Confirmar que a Cyber saiu** (5 regras expiradas).
-2. **Reativar os 22 descontos permanentes de kit**, tirando a data de fim. Ficam 23 de 25 automáticos.
-   - Ômega 3, Tri[Mg], Hair, TetraVit D, Whey, Vitamina C, Creatina e Sleep: 2 potes 5% e 3 potes 10% (16 regras).
-   - Cranberry, Flexia, MSM, Coenzima Q10, NAC e NAC Xarope: 2 potes 5% (6 regras).
-3. **60 cupons de influenciadora de 2% para 5%** (os 55 de novembro + GABIFLORONUTRI, DRALUIZA, FATINHA, VANESSA, ALICIA e LUIZAASSIS).
-   - Acúmulo em **todos**: pedido ✗ · produto ✓ · frete ✓. É a regra de 16/10: soma com kit e frete, não soma com o BOTANIKA nem com outro cupom.
-   - ⚠️ Antes de novembro, 11 do "Creator Club" estavam com tudo ✓ (pedido ✓), o que deixava somar com o BOTANIKA e fere a regra de 16/10. Proposta: todos iguais (pedido ✗).
-4. **Teste de carrinho no site publicado** (sem finalizar): cupom de influenciadora com kit de 2 potes; BOTANIKA sozinho; BOTANIKA + influenciadora (só 1 deve valer); frete do perpétuo.
-5. Registrar no DIARIO e fazer commit.
-
-## Com o Pedro
-| Item | O quê |
+## Estado lido agora
+| Item | Estado |
 |---|---|
-| Tema "5 · OFICIAL c/ avaliações" | Agendado no Supreme para 01/12 00h? Mande o print |
-| Roleta | Não há cupom de roleta ativo nem expirado em novembro (o "[ROLETA] Frete grátis" venceu em 17/10). Confiro se ela está no tema 5 e qual código ela entrega |
-| RECUPERA5 (5%) e "Pesquisa ICP · 10%" | Ativos. Em dezembro podem ficar? |
-| "Recompra Mercado Livre · panfleto 10%" (criado 26/11) | Ativo. Pode ficar? |
+| Cyber (4 faixas + frete) | sai sozinha em 30/11 23h59:59 ✅ |
+| Tema 5 · OFICIAL c/ avaliações | pronto, não publicado. Tem a roleta (seção `botanika-roleta`, no overlay) e o bloco de 1ª compra. **Publicação manual pelo Pedro às 00h** (ou pelo Supreme) |
+| 60 cupons de influenciadora | 2%, desconto de PEDIDO, todos os itens, acumula: pedido ✗ · produto ✓ · frete ✓ |
+| BOTANIKA | expirado desde 01/11. 5%, pedido, 1 uso por cliente |
+| Roleta | não tem app: é seção do tema. Volta junto com o tema 5. Falta confirmar qual código ela entrega |
 
-## Alerta para o Dia D (09/12)
-Com os 22 de kit ativos, sobram só 2 vagas de automático. O Dia D (faixas de até 15% + frete + brinde) não cabe: será preciso pausar os de kit em 12/12 00h e voltar em 14/12 00h, como em novembro.
+## Decisão técnica sobre os cupons de influenciadora (divergência com o relatório)
+O relatório sugere voltar os 60 para desconto de PRODUTO (coleção). **Proposta: manter como estão hoje (PEDIDO, pedido ✗, produto ✓, frete ✓) e mudar só o % de 2 para 5.**
+- Soma com os descontos de kit (que são de produto) ✅
+- Não soma com o BOTANIKA nem com outro cupom de influenciadora (os dois são de pedido) ✅ → regra de 16/10
+- No plano Grow, cupom de produto não soma com desconto automático de produto na mesma linha. Voltar para produto **quebraria a soma com o kit**.
+- Nas campanhas de dezembro o formato continua o mesmo; só o % muda (2% na entrada, 5% na saída).
+- Os 11 do Creator Club ficam iguais aos outros (pedido ✗).
+
+## Bloco A · agendar agora (entram sozinhos às 00h de 01/12)
+| Cupom | Proposta |
+|---|---|
+| BOTANIKA 5% | reativar |
+| LIVE8, RECUPERA10, RECUPERA10ZAP, RECUPERA10MAIL, VOLTA5, VOLTA10, ANOVA10, ORTOP, JOELHO5 | reativar |
+| [NOVA SAÚDE] Folder Tri[Mg] 15% e Frete grátis | reativar |
+| Avaliação com foto/vídeo (AVALIAY646RF) | reativar |
+| NUTRIMICHELLE 15% | ❓ Pedro decide |
+| Grupos WhatsApp Flexia + MSM (semana 26/10) · Newsletter Ômega 12% | ❌ não reativar (pontuais de outubro) |
+
+## Bloco B · 00h05 de 01/12
+1. Conferir que a Cyber saiu (só o Upsell.com ativo).
+2. Conferir que o tema 5 está no ar (print do celular: home, página de produto, carrinho) sem tarja ou brinde de novembro.
+3. Reativar os 22 descontos de kit (2 potes 5% / 3 potes 10%), tirando a data de fim → 23 de 25 automáticos.
+4. 60 cupons de influenciadora: 2% → 5% (uma mutation com 60 aliases).
+5. Teste no site no ar (sem finalizar): influenciadora + kit de 2 potes; BOTANIKA sozinho; BOTANIKA + influenciadora (só 1 vale); roleta abrindo.
+6. DIARIO + commit.
+
+## Fora do bloco, para decidir
+| Item | Situação |
+|---|---|
+| Cashback 11/11 (crédito na loja) | vence 30/11 23h59. O Vitor decidiu prorrogar: até quando? (a Shopify não deixa ler nem lançar crédito por aqui; a prorrogação é no Flow ou no admin) |
+| RECUPERA5 · Pesquisa ICP 10% | ativos, não somam com nada. Ficam em dezembro? |
+| Recompra Mercado Livre 10% | ativo e soma com produto. Fica? |
+| Agendamentos do chat de novembro | virada 0h05, lembrete 9h10, rotina 9h: o Pedro precisa responder lá "pode desativar" para não rodar em dobro |
