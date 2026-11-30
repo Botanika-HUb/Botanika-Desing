@@ -10,3 +10,4 @@
 | 30/11 | Alliance: tarefas do Pedro de 25/11 a 02/12 | 2 atrasadas (regras de dezembro, prazo 27/11; reverter Friday, prazo 29/11) e 4 vencendo até 02/12 |
 | 30/11 | Shopify (só leitura): descontos e temas, conferência da virada de 01/12 | Nada de dezembro agendado (ver STATUS 30/11) |
 | 30/11 | Commit + push | ❌ Bloqueado pelo modo de permissão da sessão. Aguardando regra do Pedro |
+| 30/11 | Push após o Pedro reconectar o GitHub | ✅ Branch `claude/confident-carson-04uioi` no GitHub (403 resolvido) |

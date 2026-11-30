@@ -31,4 +31,4 @@
 ### Pendências
 - Reenviar o anexo `RELATORIO-NOVEMBRO-BRIEFING-DEZEMBRO.md`.
 - Confirmar quem executa a virada: o chat de novembro ou este chat.
-- Liberar `git commit` / `git push` nesta sessão.
+- ~~Liberar commit e push~~ ✅ resolvido em 30/11 (modo Accept edits + GitHub reconectado).
