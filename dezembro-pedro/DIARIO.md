@@ -1,0 +1,12 @@
+# DIÁRIO · Pedro Lage · Botanika · dezembro 2026
+
+> Uma linha por ação: data · o quê · resultado. Nada de dado de cliente.
+
+| Data | O quê | Resultado |
+|---|---|---|
+| 26/11 | Leitura do BRIEFING de passagem e do calendário Botanika December | 13 dúvidas levantadas ao Pedro |
+| 30/11 | Pasta `dezembro-pedro/` criada (BRIEFING, DIARIO, STATUS) | OK. O `RELATORIO-NOVEMBRO-BRIEFING-DEZEMBRO.md` não chegou anexado: aguardando o Pedro reenviar |
+| 30/11 | Leitura de CLAUDE.md, PAGINAS.md e botanika-lp-superprompt.md | OK |
+| 30/11 | Alliance: tarefas do Pedro de 25/11 a 02/12 | 2 atrasadas (regras de dezembro, prazo 27/11; reverter Friday, prazo 29/11) e 4 vencendo até 02/12 |
+| 30/11 | Shopify (só leitura): descontos e temas, conferência da virada de 01/12 | Nada de dezembro agendado (ver STATUS 30/11) |
+| 30/11 | Commit + push | ❌ Bloqueado pelo modo de permissão da sessão. Aguardando regra do Pedro |
