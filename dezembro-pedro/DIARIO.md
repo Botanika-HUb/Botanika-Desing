@@ -34,3 +34,4 @@
 | 01/12 | Tema 5b: código do Esquenta 11/11 (`bk-bf-skin`) desligado (OK do Pedro: "segue") | ✅ commit de tema 5ae4617. Prévia do 5b agora mostra os kits certos (3 potes 10% / 2 potes 5% / 1 pote), sem Esquenta, com CNPJ |
 | 01/12 | Mensagem ao Gabriel sobre a trava dos descontos do Dia D redigida | Pedro envia |
 | 01/12 | Dia D: roteiro da virada (rascunho) em `entregas/diad-1212-runbook.md` + leitura dos descontos e do estoque | Nenhum cupom novo do Creator Club desde DAMARIS ✅ · **Vit C com 76 un. (brinde prevê 100)** ⚠️ · Ômega 3 com 54 |
+| 01/12 | Dia D (OK do Pedro): desconto automático "[DIA D 12/12] Frete grátis em todos os pedidos" criado, id 1603344367848 | ✅ AGENDADO 12/12 00h → 13/12 20h (horário da ficha; ajustar se o Gabriel disser 23h59). Sem mínimo, todos os destinos, soma com pedido e produto. Automáticos: 24 de 25 |

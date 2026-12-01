@@ -32,7 +32,7 @@ TetraVit D 117,12 · Super Ômega 3 + CoQ10 163,12 · Super Vitamina C 89,52 · 
 |---|---|---|---|
 | % por produto | — | criar N descontos automáticos de produto (1 por faixa), agendados 12/12 00h → fim; somam com pedido e frete | criar já agendados assim que a lista chegar |
 | 22 kits de 2/3 potes | ativos | desligar (se o Gabriel confirmar) | data de fim 11/12 23h59:59 e reabrir no fim |
-| Frete grátis sem mínimo | MeuCorreios ≥ R$ 349 | desconto automático de frete, todos os pedidos | criar agendado |
+| Frete grátis sem mínimo | MeuCorreios ≥ R$ 349 | ✅ criado 01/12 (id 1603344367848), 12/12 00h → 13/12 20h | ajustar o fim se mudar |
 | 62 cupons de influenciadora | 5% | 2% | mutation com os aliases às 00h05 (não dá para agendar % ) |
 | BOTANIKA, LIVE8, RECUPERA10/10MAIL/10ZAP, RECUPERA5, VOLTA5/10, ANOVA10, AVALIAY646RF, Pesquisa ICP, Recompra ML | ativos | desligados | data de fim 11/12 23h59:59; reativar no fim. **Recompra ML e LIVE8/RECUPERA10/BOTANIKA somam com desconto de produto: se ficarem, somam com o Dia D** |
 | ORTOP, JOELHO5, Nova Saúde 15% + frete | ativos | ❓ Gabriel | — |
