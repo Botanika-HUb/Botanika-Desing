@@ -26,3 +26,4 @@
 | 01/12 | Pendentes de decisão | NUTRIMICHELLE 15% reativado por terceiro · DAMARIS (Creator Club) soma com BOTANIKA · BOTANIKA/LIVE8/RECUPERA10/ANOVA10/ORTOP/JOELHO5 somam entre si |
 | 01/12 | NUTRIMICHELLE 15% → 5% e acúmulo igual aos demais; DAMARIS (Creator Club) acúmulo igual aos demais (OK do Pedro) | ✅ Conferido. Teste: BOTANIKA + DAMARIS e BOTANIKA + NUTRIMICHELLE → só 1 vale (5%). Agora 62 cupons de influenciadora iguais (5%, não somam com outro cupom) |
 | 01/12 | Regra nova de rotina: conferir toda semana cupons novos criados pelo app Creator Club (nascem somando com tudo) | anotado |
+| 01/12 10h25 | Alliance (OK do Pedro, em nome do Vitor): comentário de conferência + "Cyber — Reverter o site, a oferta e as regras de novembro" marcada como FEITA. Divergência registrada: Cyber prorrogada até 09h (ficha: 30/11 23h59) | ✅ |
