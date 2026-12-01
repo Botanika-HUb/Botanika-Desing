@@ -27,3 +27,4 @@
 | 01/12 | NUTRIMICHELLE 15% → 5% e acúmulo igual aos demais; DAMARIS (Creator Club) acúmulo igual aos demais (OK do Pedro) | ✅ Conferido. Teste: BOTANIKA + DAMARIS e BOTANIKA + NUTRIMICHELLE → só 1 vale (5%). Agora 62 cupons de influenciadora iguais (5%, não somam com outro cupom) |
 | 01/12 | Regra nova de rotina: conferir toda semana cupons novos criados pelo app Creator Club (nascem somando com tudo) | anotado |
 | 01/12 10h25 | Alliance (OK do Pedro, em nome do Vitor): comentário de conferência + "Cyber — Reverter o site, a oferta e as regras de novembro" marcada como FEITA. Divergência registrada: Cyber prorrogada até 09h (ficha: 30/11 23h59) | ✅ |
+| 01/12 | Ação de volta (OK do Pedro): 521 clientes etiquetados (64 Ex-fiéis + 457 Em risco; 51 no controle), 5 segmentos e 2 cupons DESLIGADOS (SENTIMOSFALTA, DEVOLTA) | ✅ 0 erros. Falta o % do Vitor. Ver `entregas/acao-volta-0212.md` |
