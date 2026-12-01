@@ -35,3 +35,5 @@
 | 01/12 | Mensagem ao Gabriel sobre a trava dos descontos do Dia D redigida | Pedro envia |
 | 01/12 | Dia D: roteiro da virada (rascunho) em `entregas/diad-1212-runbook.md` + leitura dos descontos e do estoque | Nenhum cupom novo do Creator Club desde DAMARIS ✅ · **Vit C com 76 un. (brinde prevê 100)** ⚠️ · Ômega 3 com 54 |
 | 01/12 | Dia D (OK do Pedro): desconto automático "[DIA D 12/12] Frete grátis em todos os pedidos" criado, id 1603344367848 | ✅ AGENDADO 12/12 00h → 13/12 20h (horário da ficha; ajustar se o Gabriel disser 23h59). Sem mínimo, todos os destinos, soma com pedido e produto. Automáticos: 24 de 25 |
+| 01/12 | Tarefa 8 (insumos da Sarah): leitura do tema 5b + ActiveCampaign | Quiz no 5b ✅ e com envio de lead configurado · cupom BOTANIKA no resultado do quiz e na roleta ✅ · **a captura não grava telefone nem origem no AC**: tag `roleta-lead` com 0 contatos, leads de hoje sem telefone. Correção da função preparada em `entregas/lead-endpoint/` (não publicada) |
+| 01/12 | Alliance: a tarefa do Dia D diz "última chance 13/12 20h, acaba 23h59"; a ficha diz fim 20h | Frete grátis agendado até 20h. Confirmar com o Gabriel (pergunta 4) |
