@@ -384,3 +384,15 @@
 | qui 19/11 12h | Botanika Friday (10 estáticos e 10 vídeos de venda) e 3º lote (8 vídeos e 8 estáticos) |
 | qui 19/11 18h | Pesquisa da Revita (tarefa no nome do Pedro, mas é da Revita: pedir ao Vitor para trocar o responsável) |
 | bloqueio | Shopify fora nesta sessão: abrir uma sessão nova para religar a checagem do brinde e aplicar o Q10 no tema |
+
+## 📍 Onde estamos (29/11, 9h · domingo)
+- Friday fechou: R$ 106,6 mil / R$ 139,5 mil (76%), 309 pedidos.
+- Site em véspera da Cyber (tema 4 no ar desde 23h59, sem desconto). Cyber entra seg 30/11 0h; teste 0h10 (agendado).
+- ⚠️ Super Vitamina C esgotada; Kit Imunidade 19 (precisa de Vit C) — avisar Vitor antes da Cyber.
+- Hoje 12h: tarefa "Reverter Friday" (Alliance) — conferido: descontos e frete fora, tema trocado → pode marcar feito (com OK).
+- Ter 01/12 0h05: virada de dezembro (com OK) · 12h reverter Cyber · 18h cobrar Gabriel (descontos do Dia D).
+
+## 📍 Onde estamos (30/11, 9h · Cyber Monday)
+- Cyber no ar desde 0h (testada ✅). Até 9h: R$ 2,8 mil · 15 pedidos · ticket R$ 187. Meta do dia R$ 93 mil. Termina 23h59 (descontos saem sozinhos).
+- Vit C reposta (97); Kit Imunidade 88; Ômega 88.
+- Amanhã ter 01/12: 0h05 virada de dezembro (OK final do Pedro) · 12h reverter Cyber · 13h Reunião de CRO (levar PDF das 9 ideias) · 18h cobrar Gabriel (descontos do Dia D).

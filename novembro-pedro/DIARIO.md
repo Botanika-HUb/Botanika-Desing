@@ -1315,3 +1315,55 @@
   - Refeitas sem o Sleep e trocadas no Drive. As erradas foram para a lixeira.
   - Os banners da Friday também foram refeitos sem o Sleep.
 - ⚠️ **Estoque da Super Vitamina C: 86 unidades** (16/11). Ela é brinde da Friday e da Cyber acima de R$ 500 e também é vendida. Avisar o Vitor.
+
+### 28/11 — Vitor perguntou dos cupons acumulados (#8769, #8782)
+- Os dois pedidos foram em 27/11 ~10h20, antes da correção (~11h55). Conferido: dos 136 pedidos seguintes (#8805 a #8940, até 28/11 12h54) nenhum tem mais de 1 cupom. Resposta pronta para o Pedro mandar.
+
+## 28/11 (sáb) — fechamento
+**Feito**
+- Rotina 9h; Vitor perguntou dos cupons acumulados (#8769, #8782) → eram de antes da correção; 136 pedidos depois sem acúmulo; resposta pronta enviada ao Pedro.
+- Friday encerrou 23h59: descontos e frete grátis saíram sozinhos (só o app Upsell.com segue ativo). Tema "4 · CYBER" publicado às 23h59 (02:59Z) — véspera no ar.
+**Resultado da Friday (27–28/11):** R$ 106,6 mil · 309 pedidos (sex R$ 57,6 mil/161; sáb R$ 49,0 mil/148) = 76% da meta de R$ 139,5 mil.
+**Pendente com o Pedro:** cupom Mercado Livre 10% (acumula com a Cyber); prova social falsa no tema de dezembro; PDF das 9 ideias no grupo.
+**⚠️ Estoque:** Super Vitamina C ZERADA (0); Kit Imunidade 19 (leva Vit C — confirmar se o kit tem estoque físico montado).
+**Bloqueios:** commit (modo automático) e push 403.
+
+### 29/11 ~11h30 — Diagnóstico completo (só leitura)
+- Mês: R$ 712,6 mil / R$ 1,143 mi (62%), 2.085 pedidos. Friday: R$ 106,6 mil (76%). Domingo até 11h: 546 sessões, conversão 1,1%.
+- Site: tema Cyber em véspera ok (tarja "amanhã · começa em", carrinho R$ 596,40 sem desconto e sem brinde). 4 descontos + frete da Cyber agendados 30/11 0h→23h59.
+- ❌ Super Vitamina C = 0; Kit Imunidade segue à venda (19) e entra na Cyber a 12%.
+- Canais: Meta ok (Friday parou, Cyber programada R$ 2 mil/dia). SendFlow: msg de hoje 20h diz "frete já é grátis" e "site fechado" (falso). Unnichat: broadcasts da Cyber 30/11 8h e 18h usam o template da Friday (conteúdo a confirmar). AC: 2 e-mails da Cyber agendados. Creator Club: Victoria 67% das vendas com cupom na Friday; 79 pendências.
+
+### 30/11 0h10 — Teste da Cyber no ar (site publicado, sem finalizar)
+- Tarja virou à 0h: "Cyber Monday · até 20% OFF · frete grátis sem mínimo · Xarope acima de R$ 500 · termina em 23h48". ✅
+- % por produto no carrinho: Hair/TetraVit/Whey 10% · Tri[Mg]/NAC/Kit Imunidade 12% · MSM 15%. ✅
+- Mix R$ 950,53 → R$ 841,69 (−R$ 108,84) com Xarope brinde (R$ 0) entrando sozinho. Abaixo de R$ 500 (Tri[Mg] R$ 77): sem brinde. ✅ Sem Q10 da Friday. ✅
+- Frete grátis: desconto automático ativo; o checkout só mostra o frete com endereço (não preenchido no teste).
+- Faixa "Kits com até 15% OFF" na home no ar (Kit Imunidade −12%, bate com o carrinho R$ 318,31). ✅
+- ⚠️ Kit Imunidade segue à venda (19) com Super Vitamina C = 0.
+
+## 29/11 (dom) — fechamento
+- Diagnóstico completo enviado ao Pedro (site, estoque, Meta, WhatsApp, grupos, e-mail, Creator Club). Domingo (véspera): R$ 4,9 mil · 18 pedidos.
+- Teste da Cyber 0h10 ✅ (tarja, % por produto, brinde Xarope, kits na home).
+- Pendências sem resposta do Pedro: msg dos grupos de dom 20h (frete/site fechado), template da Friday nos broadcasts da Cyber, cupom ML 10%, marcar "Reverter Friday" no Alliance.
+- Estoque: Super Vitamina C reposta (97) e Kit Imunidade 88 em 30/11 9h — alerta resolvido.
+
+### 30/11 ~9h30 — Panorama da Black (pedido do Pedro)
+- Mês até 30/11 9h: R$ 718,3 mil / R$ 1,143 mi (63%), 2.111 pedidos; recorrentes R$ 378,7 mil (53%) x novos R$ 339,6 mil.
+- Pré (1–9/11) R$ 164,3 mil · 11/11 (10–11) R$ 229,5 mil (11/11 sozinho R$ 190,8 mil, 540 pedidos) · Esquenta R$ 127,6 mil (110%) · Week R$ 82,6 mil (47%) · Friday R$ 106,6 mil (76%) · Dom 29 R$ 4,9 mil · Cyber até 9h R$ 2,8 mil.
+- Fim de semana (sex–dom): R$ 111,6 mil · 327 pedidos; conversão sex/sáb 5,9% (2x o normal); dom sem desconto 1,1%.
+
+### 01/12 0h05 — agendamento da virada disparou neste chat (NÃO executado)
+- Pedro avisou (via chat de dezembro) que a virada fica com o chat de dezembro; sem OK final aqui → nada alterado.
+- Conferido só leitura às 0h05: tema "5 · OFICIAL" já publicado; descontos da Cyber prorrogados até 01/12 9h (endsAt 12:00Z); BOTANIKA ativo; cupons de influencer ainda em 2% (ex.: VICTORIA).
+
+## 30/11 (seg) — fechamento
+- Cyber Monday: R$ 42,3 mil · 160 pedidos (teste 0h10 ✅ tudo no ar).
+- **Novembro fechado: R$ 757,8 mil · 2.256 pedidos — 66% da meta (R$ 1,143 mi).** Dia 11/11 sozinho: R$ 190,8 mil.
+- Entregue ao Pedro: panorama da Black + relatório/briefing de dezembro (`dezembro-pedro/RELATORIO-NOVEMBRO-BRIEFING-DEZEMBRO.md`).
+- Bloqueios: commit/push seguem travados neste chat.
+
+## 01/12 (ter) — plano (fica com o chat de dezembro)
+- 9h20 Daily · 12h reverter Cyber · 13h Reunião de CRO/Site · 18h cobrar Gabriel (descontos Dia D).
+- Virada (cupons de influencer de volta a 5%, reativações) = chat de dezembro. Nada executado aqui.
+- 01/12 até 9h: R$ 1,4 mil · 10 pedidos.
