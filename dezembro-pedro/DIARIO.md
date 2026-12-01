@@ -19,3 +19,4 @@
 | 30/11 | Auditoria da virada (só leitura): Supreme publica o tema 5 às 23h59 ✅; Cyber sai 23h59:59 ✅; tema 5 sem textos de novembro ✅; frete perpétuo grátis ≥ R$ 349 (MeuCorreios) ✅; roleta desligada e com prêmio BOTANIKAFRETE expirado ❌ | Pedro: BOTANIKAFRETE fica expirado (só casos específicos) |
 | 30/11 | Tema 5 (OK do Pedro): roleta ligada e fixada na fatia "5% OFF" (BOTANIKA), opção A | ✅ Salvo (commit de tema 17bf714) e conferido. Giro testado no ar depois das 00h |
 | 30/11 | Bloco B agendado nesta conversa para 01/12 00h05 BRT (OK do Pedro). Execução automática com conferência da Cyber antes | ⏳ |
+| 01/12 00h06 | Bloco B (agendado): conferência antes de executar | ⛔ NÃO executado. Cyber ATIVA com fim alterado para 01/12 09h BRT (alguém prorrogou). Tema 5 no ar ✅, 13 cupons do bloco A ativos ✅, influenciadoras em 2%. Risco: BOTANIKA/LIVE8 etc. somam com a Cyber. Pedro avisado |
