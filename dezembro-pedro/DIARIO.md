@@ -24,3 +24,5 @@
 | 01/12 ~09h45 | Bloco B (OK do Pedro): 22 descontos de kit reativados (sem data de fim) + 60 cupons de influenciadora 2% → 5% (só o %, acúmulo e escopo mantidos; testado antes no VICTORIA) | ✅ 22/22 ACTIVE, 60/60 a 5%, 0 erros, 23 automáticos (limite 25) |
 | 01/12 ~09h50 | Testes no site no ar e no cálculo da Shopify (sem criar pedido) | ✅ 2 Hair: kit 5% · 3 Hair: kit 10% (não soma com o de 2) · 2 Hair + VICTORIA: kit 5% + cupom 5% · BOTANIKA sozinho 5% · BOTANIKA + VICTORIA: só 1 vale · 2 influenciadoras: só 1 vale |
 | 01/12 | Pendentes de decisão | NUTRIMICHELLE 15% reativado por terceiro · DAMARIS (Creator Club) soma com BOTANIKA · BOTANIKA/LIVE8/RECUPERA10/ANOVA10/ORTOP/JOELHO5 somam entre si |
+| 01/12 | NUTRIMICHELLE 15% → 5% e acúmulo igual aos demais; DAMARIS (Creator Club) acúmulo igual aos demais (OK do Pedro) | ✅ Conferido. Teste: BOTANIKA + DAMARIS e BOTANIKA + NUTRIMICHELLE → só 1 vale (5%). Agora 62 cupons de influenciadora iguais (5%, não somam com outro cupom) |
+| 01/12 | Regra nova de rotina: conferir toda semana cupons novos criados pelo app Creator Club (nascem somando com tudo) | anotado |
