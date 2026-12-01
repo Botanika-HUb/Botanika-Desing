@@ -57,7 +57,7 @@ export async function onRequestPost({ request, env }) {
     // 1) upsert do contato
     const sync = await fetch(base + '/contact/sync', {
       method: 'POST', headers: H,
-      body: JSON.stringify({ contact: { email: email, firstName: body.nome || '' } })
+      body: JSON.stringify({ contact: contactPayload(email, body) })
     });
     const sj = await sync.json();
     const id = sj && sj.contact && sj.contact.id;
@@ -75,6 +75,12 @@ export async function onRequestPost({ request, env }) {
       tags.push('lp_' + String(body.produto).replace(/[^a-z0-9_]+/gi, '_').toLowerCase()); // qual LP: lp_hair
       if (PRODUCT_TAG[body.produto]) tags.push(PRODUCT_TAG[body.produto]);                 // interesse: produto_*
     }
+    // origem do pop-up do tema (01/12): roleta e quiz ganham tag própria para as automações da Sarah
+    if (body.origem === 'roleta') tags.push('roleta-lead');
+    if (body.origem === 'quiz') {
+      tags.push('quiz-lead');
+      if (body.objetivo) tags.push('quiz_' + String(body.objetivo).replace(/[^a-z0-9_]+/gi, '_').toLowerCase());
+    }
     if (body.angulo) tags.push('dor_' + String(body.angulo).replace(/[^a-z0-9_]+/gi, '_').toLowerCase()); // dor_cabelo
     for (let i = 0; i < tags.length; i++) await tagContact(base, H, id, tags[i]);
 
@@ -82,6 +88,14 @@ export async function onRequestPost({ request, env }) {
   } catch (e) {
     return new Response(JSON.stringify({ ok: false, error: String((e && e.message) || e) }), { status: 500, headers });
   }
+}
+
+// telefone só entra se veio preenchido (não apaga o que já existe no AC)
+function contactPayload(email, body) {
+  const c = { email: email, firstName: body.nome || '' };
+  const tel = String(body.telefone || '').replace(/[^0-9+]/g, '');
+  if (tel.replace(/\D/g, '').length >= 10) c.phone = tel;
+  return c;
 }
 
 async function tagContact(base, H, contactId, tagName) {
