@@ -44,3 +44,4 @@
 | 01/12 | Cashback (OK do Pedro): cupom CASHBACK7708 criado, id 1603398598888 | ✅ R$ 77,08 de desconto, 1 uso no total, até 07/12 23h59, soma com kit e frete, não soma com outro cupom. Testado: aplica R$ 77,08 |
 | 02/12 | Briefing do chat de OTIMIZAÇÕES criado (`BRIEFING-OTIMIZACOES.md`, 10 tarefas do Alliance com o texto completo + regras + coordenação com as campanhas) | ✅ |
 | 02/12 | GitHub reconectado: diário enviado + correção da captura publicada na `lp` (901231d → 7d4edf2, deploy automático do Cloudflare) | ✅ enviado. Teste daqui impossível: `pages.dev` bloqueado no proxy da sessão e ActiveCampaign desconectado. Teste pelo celular do Pedro |
+| 02/12 | Alliance (OK do Pedro, em nome do Vitor): lista de descontos do Dia D anexada na tarefa do Gabriel + oferta, tema, estáticos e vídeos do Dia D; comentário com os 5 pontos em aberto e o estoque da Vit C (70) | ✅ Tarefa continua aberta até o repasse ao time |
