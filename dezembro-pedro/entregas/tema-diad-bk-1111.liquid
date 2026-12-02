@@ -1,0 +1,219 @@
+{%- comment -%}
+  ============================================================
+  DIA D · 12/12 00h → 13/12 23h59 (tema "6 · DIA D", duplicado do 5b em 02/12).
+  Oferta (ficha do Dia D + lista do Gabriel): até 15% OFF por produto (8/10/12/15%),
+  frete grátis em todos os pedidos, Super Vitamina C de brinde acima de R$ 550
+  (100 primeiros pedidos). Última chance a partir de 13/12 20h.
+  Este arquivo só MOSTRA a oferta (tarja, banner, aviso na página de produto),
+  troca o texto do frete e coloca o brinde no carrinho. Desconto e frete são
+  regras da Shopify. O limite de 100 brindes é o estoque do produto
+  "Vitamina C · Brinde" (R$ 0, oculto): quando zera, o brinde para de entrar.
+  Prévia antes da data: ?diad=1 (fica salvo na aba; ?diad=0 desliga) e
+  ?diad=last para ver a última chance.
+  ============================================================
+{%- endcomment -%}
+{%- render 'bk-1111-css' -%}
+<style>
+  .bk-onze-bar{background:#141b52!important;color:#fff!important}
+  .bk-onze-bar b{color:#d6f25c!important}
+  .bk-onze-bar__tag{background:#d6f25c!important;color:#141b52!important}
+  .bk-onze-bar__cta{background:#d6f25c!important;color:#141b52!important}
+  .bk-onze-home{background:linear-gradient(135deg,#141b52 0%,#3447c9 100%)!important;color:#fff!important}
+  .bk-onze-home__h em,.bk-onze-home__perks b{color:#d6f25c!important}
+  .bk-onze-home__cta{background:#d6f25c!important;color:#141b52!important}
+  .bk-onze-pdp{border-color:#3447c9!important;background:#f3f5ff!important}
+  .bk-onze-pdp__h b{color:#3447c9!important}
+  html.bk-diad-on .qty2__opt .qty2__badge, html.bk-diad-on .qty2__opt [class*="badge"], html.bk-diad-on .qty2__save{display:none!important}
+</style>
+<template id="bk-onze-bar">
+<div class="bk-onze bk-onze-bar">
+  <span class="bk-onze-bar__tag" data-bk-onze-tag>Dia D Botanika</span>
+  <span>até <b>15% OFF</b> · frete grátis em todos os pedidos · Vitamina C de brinde acima de R$ 550</span>
+  <span class="bk-onze-bar__t"><span data-bk-onze-lbl>termina em</span> <b data-bk-onze-count>--</b></span>
+  <a class="bk-onze-bar__cta" href="/collections/todos-de-a-z">Comprar</a>
+</div>
+</template>
+{%- if template.name == 'index' -%}
+<template id="bk-onze-home">
+<section class="bk-onze bk-onze-home" aria-label="Dia D Botanika">
+  <div class="bk-onze-home__in">
+    <div class="bk-onze-home__tx">
+      <span class="bk-onze-home__eye" data-bk-onze-tag>Dia D Botanika · só 12 e 13/12</span>
+      <h2 class="bk-onze-home__h">Até <em>15% OFF</em> no site todo, só neste fim de semana.</h2>
+      <ul class="bk-onze-home__perks">
+        <li>🚚 <b>Frete grátis em todos os pedidos</b>, sem valor mínimo</li>
+        <li>🎁 <b>Super Vitamina C de brinde</b> nos pedidos acima de R$ 550 (100 primeiros)</li>
+      </ul>
+      <div class="bk-onze-home__row">
+        <a class="bk-onze-home__cta" href="/collections/todos-de-a-z">Comprar agora</a>
+        <span class="bk-onze-home__t">Termina em <b data-bk-onze-count>--</b></span>
+      </div>
+      <p class="bk-onze-home__note">De 8% a 15% de desconto, conforme o produto. Desconto aplicado automaticamente no carrinho.</p>
+    </div>
+    <div class="bk-onze-home__img">
+      <img src="https://cdn.shopify.com/s/files/1/0780/7238/1672/files/hf_20261007_180918_5ed62511-6066-4a0b-8fb3-54c0d27f3fe8.png?v=1791396884&width=1000" alt="Kit Imunidade Botanika" width="755" height="755" loading="eager" style="object-fit:cover;aspect-ratio:1/1">
+    </div>
+  </div>
+</section>
+</template>
+{%- endif -%}
+{%- if template.name == 'product' -%}
+<template id="bk-onze-pdp">
+  <div class="bk-onze-pdp">
+    <div class="bk-onze-pdp__h"><b data-bk-onze-tag>Dia D Botanika</b> · <span data-bk-onze-lbl>termina em</span> <b data-bk-onze-count>--</b></div>
+    <div class="bk-onze-pdp__p">Até <b>15% OFF</b> · 🚚 frete grátis em todos os pedidos · 🎁 Super Vitamina C de brinde acima de R$ 550 (100 primeiros pedidos)</div>
+    <div class="bk-onze-pdp__s">Desconto aplicado automaticamente no carrinho.</div>
+  </div>
+</template>
+{%- endif -%}
+<script>
+(function(){
+  if (window.__bkOnze) return; window.__bkOnze = true;
+  var OPEN = 1797044400000, LAST = 1797202800000, END = 1797217199000;
+  var GIFT = 68232738963688, MIN = 55000;            /* Vitamina C · Brinde (R$ 0), pedidos acima de R$ 550 */
+  var OLD = [68122684424424, 68122684457192, 68246828318952]; /* brindes antigos (cranberry, Q10, xarope) */
+  var shift = 0, forced = false;
+  try {
+    var m = location.search.match(/[?&]diad=(0|1|last)\b/);
+    if (m) { if (m[1] === '0') sessionStorage.removeItem('bkDiad'); else sessionStorage.setItem('bkDiad', m[1]); }
+    var v = sessionStorage.getItem('bkDiad');
+    if (v === '1') { shift = OPEN + 3600000 - Date.now(); forced = true; }
+    if (v === 'last') { shift = LAST + 3600000 - Date.now(); forced = true; }
+  } catch (e) {}
+  if (forced && Date.now() >= OPEN) shift = 0;
+  function now(){ return Date.now() + shift; }
+  function on(){ var n = now(); return n >= OPEN && n <= END; }
+  if (!on()) return;
+  document.documentElement.classList.add('bk-diad-on');
+
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+  function fmt(ms){ var s = Math.max(0, Math.floor(ms / 1000)); return pad(Math.floor(s / 3600)) + 'h ' + pad(Math.floor(s % 3600 / 60)) + 'm ' + pad(s % 60) + 's'; }
+  function show(){
+    var bar = document.getElementById('bk-onze-bar');
+    if (bar && !document.querySelector('.bk-onze-bar')) document.body.insertBefore(bar.content.cloneNode(true), document.body.firstChild);
+    var home = document.getElementById('bk-onze-home'), main = document.getElementById('MainContent');
+    if (home && main && !document.querySelector('.bk-onze-home')) main.insertBefore(home.content.cloneNode(true), main.firstChild);
+    var tpl = document.getElementById('bk-onze-pdp');
+    if (tpl && !document.querySelector('.bk-onze-pdp')) {
+      var form = document.querySelector('#MainContent form[action*="/cart/add"]');
+      if (form && form.parentNode) form.parentNode.insertBefore(tpl.content.cloneNode(true), form);
+    }
+    /* frete: "acima de R$ 349" vira "em todos os pedidos" */
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), t;
+    while ((t = w.nextNode())) { if (t.nodeValue.indexOf('349') > -1) t.nodeValue = t.nodeValue.replace(/acima de R\$\s?349(,00)?/gi, 'em todos os pedidos'); }
+  }
+  function tick(){
+    var n = now();
+    document.querySelectorAll('[data-bk-onze-count]').forEach(function(el){ el.textContent = fmt(END - n); });
+    if (n >= LAST) document.querySelectorAll('[data-bk-onze-tag]').forEach(function(el){ el.textContent = 'Dia D · última chance'; });
+    if (n < END) setTimeout(tick, 1000); else location.reload();
+  }
+  function start(){ show(); tick(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+
+  /* brinde: Super Vitamina C nos pedidos acima de R$ 550 */
+  var of = window.fetch.bind(window), busy = false, timer = null, noStock = false;
+  function isCart(){ return document.body.classList.contains('template-cart') || /\/cart(\/|$|\?)/.test(location.pathname); }
+  function post(url, body){
+    if (!isCart()) { body.sections = ['minicart-form']; body.sections_url = location.pathname; }
+    return of(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) }).then(function(r){ return r.json(); });
+  }
+  function refresh(data){
+    if (isCart()) { location.reload(); return; }
+    var html = data && data.sections && data.sections['minicart-form'];
+    var target = document.getElementById('minicart-form');
+    if (html && target) {
+      var fresh = new DOMParser().parseFromString(html, 'text/html').querySelector('#minicart-form');
+      if (fresh) target.innerHTML = fresh.innerHTML;
+      var cn = document.querySelector('cart-notification');
+      if (cn && typeof cn.cartAction === 'function') { try { cn.cartAction(); } catch (e) {} }
+      if (typeof BlsLazyloadImg !== 'undefined' && BlsLazyloadImg.init) BlsLazyloadImg.init();
+    }
+    of('/cart.json').then(function(r){ return r.json(); }).then(function(cart){
+      document.querySelectorAll('.cart-count').forEach(function(el){ el.innerHTML = el.classList.contains('cart-count-drawer') ? '(' + cart.item_count + ')' : cart.item_count; });
+      var ht = document.querySelector('header-total-price'); if (ht && ht.updateTotal) ht.updateTotal(cart);
+      var fs = document.querySelector('free-ship-progress-bar'); if (fs && fs.init) fs.init(cart.items_subtotal_price);
+    }).catch(function(){});
+  }
+  function toast(msg){
+    try { if (window.CartUtils && CartUtils.showToast) { CartUtils.showToast(msg, 'success'); return; } if (typeof showToast === 'function') showToast(msg, 3000, 'modal-success'); } catch (e) {}
+  }
+  function reconcile(){
+    if (busy || !on() || shift) return; busy = true;
+    of('/cart.js', { headers: { Accept: 'application/json' } }).then(function(r){ return r.json(); }).then(function(cart){
+      var paid = 0, gifts = [], giftQty = 0, stale = {}, ns = 0;
+      (cart.items || []).forEach(function(it){
+        if (it.variant_id === GIFT) { gifts.push(it); giftQty += it.quantity; }
+        else if (OLD.indexOf(it.variant_id) > -1) { stale[it.key] = 0; ns++; }
+        else paid += it.final_line_price;
+      });
+      if (ns) return post('/cart/update.js', { updates: stale }).then(function(data){ refresh(data); setTimeout(reconcile, 900); });
+      var gift = gifts[0] || null, need = paid >= MIN ? 1 : 0;
+      if (need && !gift && noStock) return;
+      if (need === giftQty && gifts.length <= 1) return;
+      var p;
+      if (gifts.length > 1) { var up = {}; gifts.forEach(function(g, i){ up[g.key] = i ? 0 : need; }); p = post('/cart/update.js', { updates: up }); }
+      else p = gift ? post('/cart/change.js', { id: gift.key, quantity: need })
+                    : post('/cart/add.js', { items: [{ id: GIFT, quantity: need, properties: { _brinde: 'Dia D' } }] });
+      return p.then(function(data){
+        if (data && data.status) { noStock = true; return; } /* acabaram os 100 brindes */
+        if (need > giftQty) toast('🎁 Você ganhou uma Super Vitamina C de brinde!');
+        refresh(data);
+        setTimeout(reconcile, 900);
+      });
+    }).catch(function(){}).then(function(){ busy = false; });
+  }
+  window.fetch = function(u){
+    var p = of.apply(window, arguments);
+    try {
+      var url = typeof u === 'string' ? u : (u && u.url) || '';
+      if (/\/cart\/(add|change|update|clear)/.test(url)) p.then(function(){ clearTimeout(timer); timer = setTimeout(reconcile, 600); }).catch(function(){});
+    } catch (e) {}
+    return p;
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', reconcile); else reconcile();
+})();
+</script>
+(function(){
+  /* Dia D: cartões de quantidade mostram o preço do Dia D (kits de 2/3 potes saem), sem o Manual de brinde e sem a barra de frete */
+  var OPEN = 1797044400000, END = 1797217199000, shift = 0;
+  try { var v = sessionStorage.getItem('bkDiad'); if (v === '1') shift = OPEN + 3600000 - Date.now(); if (v === 'last') shift = 1797202800000 + 3600000 - Date.now(); if (Date.now() >= OPEN) shift = 0; } catch (e) {}
+  var n = Date.now() + shift; if (n < OPEN || n > END) return;
+  var PCT = {
+    'hair-botanika': 8, 'tri-mg-complex': 8, 'tetravit-d': 8, 'super-omega-3-coq10': 8, 'super-vitamina-c': 8,
+    'whey-balance-910g-chocolate-botanika': 10, 'creatina-monohidratada-magnesio-taurato': 10, 'nac-botanika': 10, 'sleep-inositol': 10, 'kit-da-imunidade': 10, 'kit-whey-balance-creatina-taurato': 10,
+    'whey-balance-chocolate': 12, 'whey-balance-sem-sabor': 12, 'whey-balance-455g-cappuccino-botanika': 12, 'msm-botanika': 12, 'kit-sono-relaxamento': 12,
+    'flexia-botanika': 15, 'coenzima-q10-botanika': 15, 'cranberry-botanika': 15, 'nac-xarope-40mg-120ml-morango-botanika': 15, 'kit-completo-nac-msm-coq10-cranberry': 15
+  };
+  var m = location.pathname.match(/\/products\/([^\/?#]+)/); if (!m) return;
+  var pct = PCT[m[1]]; if (!pct) return;
+  function brl(c){ var a = (c / 100).toFixed(2).split('.'); return 'R$ ' + a[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ',' + a[1]; }
+  function unit(){
+    try { var vs = window.ShopifyAnalytics && ShopifyAnalytics.meta && ShopifyAnalytics.meta.product && ShopifyAnalytics.meta.product.variants; if (vs && vs[0]) return vs[0].price; } catch (e) {}
+    return 0;
+  }
+  var busy = false;
+  function apply(){
+    if (busy) return; busy = true;
+    var u = unit();
+    document.querySelectorAll('.qty2__opt[data-quantity]').forEach(function(op){
+      var q = parseInt(op.getAttribute('data-quantity'), 10) || 1, full = u * q, tot = Math.round(full * (100 - pct) / 100);
+      var rb = op.querySelector('.qty2k__ribbon'); if (!rb) { rb = document.createElement('div'); rb.className = 'qty2k__ribbon'; op.insertBefore(rb, op.firstChild); }
+      var txt = '🔥 Dia D · ' + pct + '% OFF'; if (rb.textContent !== txt) rb.textContent = txt;
+      if (u) {
+        var cmp = op.querySelector('[data-compare]'); if (cmp && cmp.textContent !== brl(full)) { cmp.textContent = brl(full); cmp.hidden = false; }
+        var ins = op.querySelector('[data-installment]'); if (ins && ins.textContent !== brl(Math.round(tot / 3))) ins.textContent = brl(Math.round(tot / 3));
+        var t = op.querySelector('[data-total]'); if (t && t.textContent !== brl(tot)) t.textContent = brl(tot);
+        var pu = op.querySelector('[data-perunit]'); if (pu && pu.textContent !== brl(Math.round(tot / q)) + '/pote') pu.textContent = brl(Math.round(tot / q)) + '/pote';
+        var sv = op.querySelector('[data-savebox]'); if (sv) { var s = '✓ Você economiza ' + brl(full - tot); if (sv.textContent !== s) sv.textContent = s; }
+      }
+      op.querySelectorAll('.qty2__bonus, .qty2k__pill--reg').forEach(function(el){ if (el.style.display !== 'none') el.style.display = 'none'; });
+    });
+    document.querySelectorAll('.qty2__ship').forEach(function(el){ if (el.style.display !== 'none') el.style.display = 'none'; });
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), tn;
+    while ((tn = w.nextNode())) { if (tn.nodeValue.indexOf('349') > -1 && /acima de R\$\s?349/i.test(tn.nodeValue)) tn.nodeValue = tn.nodeValue.replace(/acima de R\$\s?349(,00)?/gi, 'em todos os pedidos'); }
+    busy = false;
+  }
+  function start(){ apply(); new MutationObserver(function(){ clearTimeout(window.__bkDdT); window.__bkDdT = setTimeout(apply, 80); }).observe(document.body, { childList: true, subtree: true, characterData: true }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
