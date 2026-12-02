@@ -67,3 +67,6 @@
 | 10 | Estoque da Vitamina C para até 200 brindes (97 un. em 30/11) | Vitor |
 | 11 | Semana Natalina: "receber a tempo do Natal" — a reunião de KPI de 26/11 disse para NÃO usar, mas a ficha usa | Vitor |
 | 12 | Tarefas marcadas como feitas sem estarem feitas (achado A): reabrir ou comentar no Alliance? | Pedro |
+
+## Atualização 02/12 · divisão de chats
+As tarefas **OTIMIZAÇÕES** (seletor em meses, escassez falsa, fila de testes A/B, conferência semanal do teste, kits por problema/protocolo, LP do protocolo, página stories, anúncios do protocolo) passaram para um **chat próprio**, com o briefing em `BRIEFING-OTIMIZACOES.md`. Este chat fica com as campanhas (Dia D, Semana Natalina, Natal Relâmpago), regras do mês, cupons, insumos da Sarah e rotina de criativos.

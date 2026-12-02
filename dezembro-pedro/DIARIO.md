@@ -42,3 +42,4 @@
 | 01/12 | Nova Saúde: cupom de exceção NOVASAUDE15CLI (Pedro já tinha passado à Lissia) | ✅ criado, id 1603398271208: 15%, todo o site, 1 uso no total, até 07/12 23h59, não soma com outro cupom de pedido/produto, soma com frete. Testado com ALUNONOVAFRETE: aplica |
 | 01/12 | Cashback 11/11: outra cliente não consegue pagar com cartão usando o crédito na loja | Diagnóstico: o campo de parcelas do cartão calcula sobre o total sem o crédito; o botão "Pagar" já desconta o crédito → pagamento recusado. Proposta: cupom de valor fixo do crédito, uso único |
 | 01/12 | Cashback (OK do Pedro): cupom CASHBACK7708 criado, id 1603398598888 | ✅ R$ 77,08 de desconto, 1 uso no total, até 07/12 23h59, soma com kit e frete, não soma com outro cupom. Testado: aplica R$ 77,08 |
+| 02/12 | Briefing do chat de OTIMIZAÇÕES criado (`BRIEFING-OTIMIZACOES.md`, 10 tarefas do Alliance com o texto completo + regras + coordenação com as campanhas) | ✅ |
