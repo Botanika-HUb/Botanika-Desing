@@ -45,3 +45,4 @@
 | 02/12 | Briefing do chat de OTIMIZAÇÕES criado (`BRIEFING-OTIMIZACOES.md`, 10 tarefas do Alliance com o texto completo + regras + coordenação com as campanhas) | ✅ |
 | 02/12 | GitHub reconectado: diário enviado + correção da captura publicada na `lp` (901231d → 7d4edf2, deploy automático do Cloudflare) | ✅ enviado. Teste daqui impossível: `pages.dev` bloqueado no proxy da sessão e ActiveCampaign desconectado. Teste pelo celular do Pedro |
 | 02/12 | Alliance (OK do Pedro, em nome do Vitor): lista de descontos do Dia D anexada na tarefa do Gabriel + oferta, tema, estáticos e vídeos do Dia D; comentário com os 5 pontos em aberto e o estoque da Vit C (70) | ✅ Tarefa continua aberta até o repasse ao time |
+| 02/12 | Alliance: "Cobrar do Gabriel a lista de descontos" marcada como FEITA (o Gabriel repassou ao time) | ✅ |
