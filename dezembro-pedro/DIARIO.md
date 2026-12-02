@@ -48,3 +48,4 @@
 | 02/12 | Alliance: "Cobrar do Gabriel a lista de descontos" marcada como FEITA (o Gabriel repassou ao time) | ✅ |
 | 02/12 ~16h | Pedro publicou o tema 5b. Conferência no ar | ✅ 5b no ar · CNPJ no rodapé (celular e computador) · quiz abrindo com as opções · kits certos (3 potes 10% / 2 potes 5% / 1 pote) · sem Esquenta |
 | 02/12 | Alliance: "Adicionar o CNPJ nos rodapés" marcada como FEITA + comentário (Revita e VermeFree não mexidas) | ✅ Nenhuma tarefa do Pedro atrasada no Alliance |
+| 02/12 | Rotina: 15 estáticos do perpétuo (v3, a partir das referências do Pedro: cor por produto, palavra gigante, pílulas de benefício, editorial itálico) | ✅ enviados ao Drive (pasta Estaticos), 1080×1350. Gerador salvo em `entregas/estaticos-perpetuo/gerador.py`. Peças 14 e 15 não rodam em dia de campanha |
