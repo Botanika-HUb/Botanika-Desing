@@ -1,48 +1,87 @@
-# Proposta — Kits do perpétuo e assinatura Botanika
+# Proposta — Kits do perpétuo e assinatura Botanika (v2)
 
-*Pedro Lage · Site, Shopify e CRO · rascunho de 02/12/2026 · preços pela soma cheia, antes do desconto*
+*Pedro Lage · Site, Shopify e CRO · 02/12/2026 · versão final para discutir com o Gabriel · sem estoque e sem promoção: é a loja do dia a dia*
 
-## A lógica
+## 1. Uma regra só, que serve para tudo
 
-Cada **objetivo** (o mesmo dos botões de objetivo da home) ganha uma escada de 3 tamanhos:
-
-- **Duo** — os 2 produtos principais. Porta de entrada, preço baixo.
-- **Rotina** — 3 produtos, perto ou acima dos R$ 349 do frete grátis. É o kit de destaque.
-- **Protocolo 90 dias** — a Rotina com 3 potes de cada. Ticket e recompra (conversa com o Calendário do pote, ideia 06).
-
-Regra a testar: **todo kit sai com frete grátis + Manual da Suplementação**, mesmo sem promoção.
-
-## Os kits
-
-| Objetivo | Duo | Rotina (3 produtos) |
+| Quantos produtos diferentes | Desconto | Extra |
 |---|---|---|
-| Cabelo, unha e pele | Hair + Tri · R$ 186,90 | Hair + Tri + Vit C · R$ 276,42 |
-| Sono e relaxamento | Sleep + Tri · R$ 207,20 (já existe) | Sleep + Tri + TetraVit · R$ 324,32 |
-| Base diária | Tri + TetraVit · R$ 204,62 | Tri + TetraVit + Ômega · R$ 367,74 ✓ |
-| Imunidade | TetraVit + Vit C · R$ 206,64 | TetraVit + Ômega + Vit C · R$ 369,76 ✓ (já existe) |
-| Treino | Whey + Creatina · R$ 275,60 (já existe) | Whey + Creatina + Tri · R$ 363,10 ✓ |
-| Articulações | Flexia + MSM · R$ 196,60 | Flexia + MSM + Ômega · R$ 359,72 ✓ |
-| Energia e disposição | CoQ10 + Tri · R$ 162,10 | CoQ10 + Tri + TetraVit · R$ 279,22 |
+| 2 produtos (Duo) | 10% | — |
+| 3 produtos (Rotina) | 15% | frete grátis sempre + Manual da Suplementação |
+| Rotina × 3 (Protocolo 90 dias) | 20% | frete grátis + brinde à escolha (CoQ10, Cranberry ou NAC xarope) |
 
-✓ = já passa do frete grátis sozinho.
+- **Desconto padrão, não preço padrão:** a soma dos produtos varia de R$ 162 a R$ 370 por kit. A cliente decora uma regra só: "2 produtos 10%, 3 produtos 15% + frete grátis".
+- **O Monte sua caixa (ideia 05) usa a mesma regra**: quem monta a própria combinação ganha igual a quem compra o kit pronto.
+- **Dois kits atuais já seguem a regra:** Sono (R$ 186,48) e Treino (R$ 248,04) já têm 10%.
+- **Decisão pendente:** hoje vários potes do mesmo produto dão 5% (2 potes) e 10% (3 potes). Alinhar com a regra dos kits para a loja não ter duas tabelas.
 
-## Por que essas combinações
+## 2. Os 7 objetivos
 
-- **Cabelo:** Hair + Tri é o par mais comprado da loja (~1 em cada 4 pedidos numa amostra de 100 pedidos de 1–10/nov). A Vit C entra porque "contribui para a formação de colágeno" é alegação permitida.
-- **Base diária:** Tri, TetraVit e Ômega são os produtos que mais aparecem juntos. Kit "genérico" para quem chega pela home sem objetivo definido.
-- **Treino:** o Tri entra pela recuperação muscular e faz o kit passar do frete grátis.
-- **Articulações:** Flexia + MSM já saem juntos; o Ômega fecha a rotina.
+| Objetivo | Duo · 10% | Rotina · 15% + frete grátis |
+|---|---|---|
+| Beleza de Dentro | Hair + Tri · R$ 168,21 | Hair + Tri + Vit C · R$ 234,96 |
+| Noites Tranquilas | Sleep + Tri · R$ 186,48 | Sleep + Tri + TetraVit · R$ 275,67 |
+| Base Diária | Tri + TetraVit · R$ 184,16 | Tri + TetraVit + Ômega · R$ 312,58 |
+| Defesa | TetraVit + Vit C · R$ 185,98 | TetraVit + Ômega + Vit C · R$ 314,30 |
+| Performance | Whey + Creatina · R$ 248,04 | Whey + Creatina + Tri · R$ 308,64 |
+| Mobilidade | Flexia + MSM · R$ 176,94 | Flexia + MSM + Ômega · R$ 305,76 |
+| Energia do Dia | CoQ10 + Tri · R$ 145,89 | CoQ10 + Tri + TetraVit · R$ 237,34 |
 
-## Fora dos kits fixos
+- **O Tri é a âncora:** está em 9 dos 14 kits. É o produto que mais combina com os outros e o que mais faz a cliente voltar (55% recompram no kit de 3 potes).
+- **Protocolo 90 dias só nos 3 objetivos maiores** (Beleza, Sono, Base). Exemplo: Beleza de Dentro 90 dias = R$ 663,41 (~R$ 221/mês) com brinde à escolha.
+- **Por que essas combinações:** Hair + Tri é o par mais comprado da loja (~1 em cada 4 pedidos numa amostra de 100 pedidos de 1–10/nov); a Vit C entra no Beleza porque "contribui para a formação de colágeno" é alegação permitida; Tri, TetraVit e Ômega são os que mais aparecem juntos; Flexia + MSM já saem juntos.
+- Os nomes passam por revisão de alegações antes de publicar.
 
-- **Cranberry, NAC e NAC xarope** → entram no **Monte sua caixa** (ideia 05).
-- **Sai o Kit Completo** (NAC + MSM + CoQ10 + Cranberry): sem objetivo claro e quase não sai junto.
+## 3. Kits especiais
 
-## Pendências dos kits
+- **Trio dos Favoritos — Hair + Tri + TetraVit · R$ 258,42** (15% + frete grátis). Os 3 mais vendidos da loja. Kit para quem chega na home sem saber o que quer; fica em destaque nos Mais Vendidos.
+- **Rotina do Dr. William** — produtos escolhidos por ele, de verdade. Mesma regra de preço da Rotina. Curadoria de autoridade médica.
+- **Depois: kits de creators** (Creator Club) — a "rotina da [creator]", com link próprio para medir a venda de cada uma. Mesma regra de preço.
 
-- Desconto de cada degrau (Duo / Rotina / Protocolo).
-- Validar os pares com 90 dias de pedidos (hoje: amostra de 100 pedidos + números do PDF de 60 dias).
-- Alegações de cada kit revisadas antes de publicar.
+## 4. O que sai
+
+- **Kit Completo** (NAC + MSM + CoQ10 + Cranberry): sem objetivo claro e quase não sai junto.
+- **Kit Imunidade atual** vira a Rotina Defesa (15% em vez de 2%).
+- Nomes que só listam produtos ("Kit Whey Balance + Creatina + Taurato") viram nomes de objetivo.
+- **Cranberry, NAC e NAC xarope** ficam fora dos kits fixos: entram no Monte sua caixa e como brinde à escolha.
+
+## 5. Onde cada kit aparece no site
+
+- **Home:** botões de objetivo levam à página do objetivo, com a escada Duo → Rotina → Protocolo. Trio dos Favoritos nos Mais Vendidos.
+- **Página de cada produto:** bloco "Complete sua rotina" com a Rotina daquele produto (no Hair, a Beleza de Dentro).
+- **Carrinho:** com um Duo no carrinho, "adicione a Vit C e ganhe 15% + frete grátis".
+- **Página do kit:** cada produto com dose, preço por dia, motivo de estarem juntos e avaliações reais.
+
+## 6. Ordem de lançamento
+
+- **Etapa 1:** Beleza, Sono e Base completos (Duo, Rotina, Protocolo) + Trio dos Favoritos = 10 kits. Cobrem Hair e Tri, os maiores produtos e as maiores entradas de anúncio.
+- **Etapa 2:** Defesa, Performance, Mobilidade, Energia, Rotina do Dr. William e kits de creators.
+
+## 7. Em discussão: desconto progressivo por quantidade de kits (sugestão do Gabriel)
+
+Levar 2 kits, levar 3 kits → desconto maior. Proposta de como fazer sem bagunçar a regra:
+
+| Itens no carrinho | Equivale a | Desconto |
+|---|---|---|
+| 2 produtos | 1 Duo | 10% |
+| 3 a 5 produtos | 1 Rotina | 15% + frete grátis |
+| 6 a 8 produtos | 2 Rotinas | 20% |
+| 9 ou mais | 3 Rotinas / Protocolo 90 dias | 20% a 25% + brinde à escolha (definir pela margem) |
+
+- **Contar produtos no carrinho, não kits:** a mesma escada vale para kit pronto, Monte sua caixa e vários potes do mesmo produto.
+- **O desconto substitui, não soma:** 2 Rotinas dão 20% no total, não 15% + 20%.
+- **Mensagem para a cliente:** "Rotina a dois" (casal, mãe e filha) e "dois objetivos" (ex.: Beleza + Sono).
+- **Pendências:** margem por faixa; medir quantos pedidos já têm 6+ unidades; confirmar se o app de desconto por volume que já roda no site aceita essas faixas.
+
+## O que aprendemos com a Denavita (referência)
+
+- Kits são a maior parte da loja (~30 de 46 produtos), cada um com página própria.
+- Poucos preços padronizados (temáticos todos a R$ 199,90; "Times" de 4 produtos todos a R$ 339,90).
+- Um produto âncora (Laranja Moro) em ~15 kits.
+- Famílias de nome: objetivo ("Time da Autoestima"), prova social ("Trio de Favoritos"), curadoria de pessoa ("Kit Favoritos da Lu"), perfil ("Saúde da Mulher").
+- Brinde à escolha ("Compre 2, ganhe 1 Fit Drink / Ômega 3 / Denapausa / Spirulina").
+- **Fraco:** a página do kit não explica o que vem nem por quê, não tem avaliações e o contador de "brasileiros" muda de página para página.
+- **Não copiar:** desconto fixo de 25–50% com "De/Por", contadores inventados, selo "Promoção" em tudo.
 
 ---
 
@@ -57,17 +96,18 @@ Na página do produto, acima do botão de compra, duas opções:
 
 Quem assina:
 
-1. **Escolhe a frequência.** Padrão a cada 30 dias (1 pote de Hair ou Tri). Opções de 60 dias (2 potes) e 90 dias (3 potes = Protocolo 90 dias dos kits).
+1. **Escolhe a frequência.** Padrão a cada 30 dias (1 pote de Hair ou Tri). Opções de 60 dias (2 potes) e 90 dias (3 potes = Protocolo 90 dias).
 2. **Paga a 1ª vez** normalmente no site.
 3. **É cobrada sozinha** nos meses seguintes, no mesmo cartão.
 4. **Recebe aviso no WhatsApp** alguns dias antes de cada cobrança: "seu Hair sai dia 15 — quer pular, trocar ou adicionar algo?" (ideia 06, Calendário do pote, automática).
 5. **Gerencia tudo em "Minha conta"**: pular um mês, mudar a data, trocar de produto, adicionar outro ou cancelar — sem falar com o atendimento.
 
+As Rotinas também podem ser assinadas: uma Rotina todo mês é o cliente de maior valor da loja.
+
 ## O que costuma funcionar no perpétuo
 
 - **Benefício fixo:** 10% em toda entrega + frete grátis, mesmo abaixo de R$ 349.
 - **Brinde para quem fica:** na 3ª entrega, por exemplo, um CoQ10 ou o Manual — segura a cliente no ponto em que mais gente cancela.
-- **Kits assináveis:** "Rotina Cabelo todo mês" sobe o valor de cada cliente.
 - **Cancelar fácil:** é o que dá coragem de assinar e evita problema com o Procon.
 
 ## Por que vale para a Botanika
