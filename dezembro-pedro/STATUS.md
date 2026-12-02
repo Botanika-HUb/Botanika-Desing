@@ -32,3 +32,10 @@
 - Reenviar o anexo `RELATORIO-NOVEMBRO-BRIEFING-DEZEMBRO.md`.
 - Confirmar quem executa a virada: o chat de novembro ou este chat.
 - ~~Liberar commit e push~~ ✅ resolvido em 30/11 (modo Accept edits + GitHub reconectado).
+
+## 02/12 · conferência no Alliance (62 tarefas do Pedro, 25/11 → 31/12)
+- Lista de descontos do Dia D recebida (PDF do Gabriel): 4 faixas (8/10/12/15%) + 3 kits nas faixas. **Falta o Kit Whey + Creatina + Taurato** na lista.
+- Limite de automáticos: 24/25 hoje (22 kits + Upsell + frete do Dia D). As 4 faixas só cabem depois que os kits saírem → kits terminam 11/12 23h00 e as faixas são criadas logo depois, agendadas para 12/12 00h.
+- Vit C: 70 un. em 02/12 (tarefa do brinde diz "estoque confirmado" para 100).
+- Tema 5b (quiz, CNPJ, sem Esquenta) ainda não publicado.
+- Push no GitHub bloqueado (403) desde 01/12 à tarde; correção da captura de leads (commit 7d4edf2 sobre a lp) parada.
