@@ -46,3 +46,5 @@
 | 02/12 | GitHub reconectado: diário enviado + correção da captura publicada na `lp` (901231d → 7d4edf2, deploy automático do Cloudflare) | ✅ enviado. Teste daqui impossível: `pages.dev` bloqueado no proxy da sessão e ActiveCampaign desconectado. Teste pelo celular do Pedro |
 | 02/12 | Alliance (OK do Pedro, em nome do Vitor): lista de descontos do Dia D anexada na tarefa do Gabriel + oferta, tema, estáticos e vídeos do Dia D; comentário com os 5 pontos em aberto e o estoque da Vit C (70) | ✅ Tarefa continua aberta até o repasse ao time |
 | 02/12 | Alliance: "Cobrar do Gabriel a lista de descontos" marcada como FEITA (o Gabriel repassou ao time) | ✅ |
+| 02/12 ~16h | Pedro publicou o tema 5b. Conferência no ar | ✅ 5b no ar · CNPJ no rodapé (celular e computador) · quiz abrindo com as opções · kits certos (3 potes 10% / 2 potes 5% / 1 pote) · sem Esquenta |
+| 02/12 | Alliance: "Adicionar o CNPJ nos rodapés" marcada como FEITA + comentário (Revita e VermeFree não mexidas) | ✅ Nenhuma tarefa do Pedro atrasada no Alliance |
