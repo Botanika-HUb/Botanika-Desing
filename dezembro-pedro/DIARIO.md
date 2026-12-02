@@ -50,3 +50,4 @@
 | 02/12 | Alliance: "Adicionar o CNPJ nos rodapés" marcada como FEITA + comentário (Revita e VermeFree não mexidas) | ✅ Nenhuma tarefa do Pedro atrasada no Alliance |
 | 02/12 | Rotina: 15 estáticos do perpétuo (v3, a partir das referências do Pedro: cor por produto, palavra gigante, pílulas de benefício, editorial itálico) | ✅ enviados ao Drive (pasta Estaticos), 1080×1350. Gerador salvo em `entregas/estaticos-perpetuo/gerador.py`. Peças 14 e 15 não rodam em dia de campanha |
 | 02/12 | Alliance (OK do Pedro): "Rotina — Criar os 15 estáticos do perpétuo" FEITA + comentário com o link do Drive e o aviso das peças 14/15 | ✅ Próxima ocorrência criada: 11/12 18h |
+| 02/12 | Dia D: 10 estáticos de venda (modelo BigBoom + Blessy, fotos de ambiente da loja) enviados ao Drive + entrega registrada no Alliance para aprovação do Vitor e do Otávio; tarefa concluída | ✅ Entrega del-1796240477225. Pendentes que mudam texto: brinde Vit C (70 un.) e horário de fim |
