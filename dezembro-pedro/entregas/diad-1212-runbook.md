@@ -50,3 +50,15 @@ Inverso: tirar os % por produto e o frete grátis, reativar os kits e os cupons,
 - produto + BOTANIKA: recusado
 - pedido > R$ 550: brinde entra; < R$ 550: não entra
 - frete zerado em pedido pequeno
+
+## Execução (02/12, OK do Pedro: a) Kit Whey+Creatina+Taurato 10%; b) kits saem; c) Nova Saúde desligada no Dia D; d) brinde segue mesmo sem estoque real, limite = 100 pedidos)
+| Item | Feito em 02/12 | Volta em 14/12 00h05 |
+|---|---|---|
+| Frete grátis Dia D (1603344367848) | fim → 13/12 23h59:59 | sai sozinho |
+| 22 kits 2/3 potes | `endsAt` 11/12 23h00 (02:00Z) | `endsAt: null` |
+| BOTANIKA, LIVE8, RECUPERA10/10MAIL/10ZAP, RECUPERA5, VOLTA5/10, ANOVA10, AVALIAY646RF, Recompra ML, Nova Saúde 15% + frete, ORTOP, JOELHO5 | `endsAt` 12/12 00h (03:00Z) | `endsAt: null` |
+| Pesquisa ICP (1597660856552) | `endsAt` 12/12 00h | **voltar para 2027-01-01T02:59:59Z** (fim original) |
+| "Vitamina C · Brinde" (var. 68232738963688) | estoque controlado = 100, sem vender sem estoque | desligar controle depois (ou deixar) |
+| Tema "6 · DIA D" (169324249320) | duplicado do 5b; snippet `bk-1111` = Dia D; roleta desligada | Supreme volta ao 5b |
+| 4 faixas (8/10/12/15%) + Kit Whey+Creatina+Taurato na de 10% | **criar 11/12 23h05** (limite de 25) | saem sozinhas 13/12 23h59 |
+| 62 influenciadoras | **12/12 00h05 → 2%** | 5% |
