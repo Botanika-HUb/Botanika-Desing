@@ -1367,3 +1367,9 @@
 - 9h20 Daily · 12h reverter Cyber · 13h Reunião de CRO/Site · 18h cobrar Gabriel (descontos Dia D).
 - Virada (cupons de influencer de volta a 5%, reativações) = chat de dezembro. Nada executado aqui.
 - 01/12 até 9h: R$ 1,4 mil · 10 pedidos.
+
+## 01/12 (ter) — fechamento
+- Vendas 01/12: R$ 6,8 mil · 28 pedidos (pós-Cyber).
+- Virada e agenda do dia ficaram com o chat de dezembro; nada executado aqui.
+- Lembrete "cupons de volta a 5%" disparou (ANNAMACHADO, BRAUHER, CRISCRUZ, DRALORENA, ANGELABRUNA, LUIZAASSIS) → repassado ao Pedro para levar ao chat de dezembro.
+- Sem resposta do Pedro: desativar o lembrete diário deste chat.
