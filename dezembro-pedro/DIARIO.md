@@ -43,3 +43,4 @@
 | 01/12 | Cashback 11/11: outra cliente não consegue pagar com cartão usando o crédito na loja | Diagnóstico: o campo de parcelas do cartão calcula sobre o total sem o crédito; o botão "Pagar" já desconta o crédito → pagamento recusado. Proposta: cupom de valor fixo do crédito, uso único |
 | 01/12 | Cashback (OK do Pedro): cupom CASHBACK7708 criado, id 1603398598888 | ✅ R$ 77,08 de desconto, 1 uso no total, até 07/12 23h59, soma com kit e frete, não soma com outro cupom. Testado: aplica R$ 77,08 |
 | 02/12 | Briefing do chat de OTIMIZAÇÕES criado (`BRIEFING-OTIMIZACOES.md`, 10 tarefas do Alliance com o texto completo + regras + coordenação com as campanhas) | ✅ |
+| 02/12 | GitHub reconectado: diário enviado + correção da captura publicada na `lp` (901231d → 7d4edf2, deploy automático do Cloudflare) | ✅ enviado. Teste daqui impossível: `pages.dev` bloqueado no proxy da sessão e ActiveCampaign desconectado. Teste pelo celular do Pedro |
