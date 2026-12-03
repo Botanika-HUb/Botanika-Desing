@@ -1373,3 +1373,8 @@
 - Virada e agenda do dia ficaram com o chat de dezembro; nada executado aqui.
 - Lembrete "cupons de volta a 5%" disparou (ANNAMACHADO, BRAUHER, CRISCRUZ, DRALORENA, ANGELABRUNA, LUIZAASSIS) → repassado ao Pedro para levar ao chat de dezembro.
 - Sem resposta do Pedro: desativar o lembrete diário deste chat.
+
+## 02/12 (qua) — fechamento
+- Vendas 02/12: R$ 7,0 mil · 23 pedidos. Dezembro até 03/12 9h: R$ 15,3 mil · 55 pedidos.
+- Sem mensagens do Pedro neste chat desde 30/11; trabalho de dezembro segue no chat de dezembro.
+- Bloqueio: push 403 desde 02/12 (commits locais acumulando).
