@@ -61,3 +61,4 @@
 | 03/12 | Preços novos, parte 2 (Pedro: "% não muda, ajustar tudo que envolve esses produtos") | ✅ Kit Imunidade 361,71→**382,41** (de 390,92) · Kit Sono 186,48→**193,05** (de 214,50), mesmo % · estático 10 do Dia D refeito (de 382,41 por 344,17) e trocado no Drive · lista do Dia D v2 anexada no Alliance + comentário na tarefa de oferta · PAGINAS.md com os preços novos (main e lp, commit na lp parado por 403) |
 - 03/12 · Semana Natalina: 20 estáticos gerados no Higgsfield (prévia em entregas/natalina-previa), aguardando OK do Pedro e pasta do Drive
 - 03/12 · Natalina: peça 19 refeita só com produto (Pedro: sem UGC)
+- 03/12 · GitHub reconectado: push do branch de trabalho + branch lp (LPs Hair/Tri/TetraVit/Ômega e PAGINAS.md com preços de dezembro) — conferido no GitHub, sem preço antigo
