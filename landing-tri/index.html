@@ -566,7 +566,7 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                 <a class="btn btn-ghost" href="#formula">Ver a fórmula</a>
             </div>
-            <p class="hero-price">A partir de <b>3x de R$ 29,17</b> sem juros <span style="opacity:.55">· ou R$ 87,50 à vista</span></p>
+            <p class="hero-price">A partir de <b>3x de R$ 31,60</b> sem juros <span style="opacity:.55">· ou R$ 94,80 à vista</span></p>
         </div>
         <div class="stage" id="stage">
             <div class="shimmer"></div>
@@ -830,8 +830,8 @@
             </div>
             <div class="buy-info">
                 <span class="buy-tag" id="buyTag">Preço regular · 30 dias</span>
-                <div class="buy-price">3x de <b id="buyInst">R$ 29,17</b> <span class="pm">sem juros</span></div>
-                <div class="buy-cash">ou <span id="buyCash">R$ 87,50</span> à vista</div>
+                <div class="buy-price">3x de <b id="buyInst">R$ 31,60</b> <span class="pm">sem juros</span></div>
+                <div class="buy-cash">ou <span id="buyCash">R$ 94,80</span> à vista</div>
                 <div class="buy-save" id="buySave"></div>
                 <span class="buy-bonus" id="buyBonus">🎁 + Manual da Suplementação</span>
                 <a class="btn" id="mainBuy" href="https://botanikabrasil.com.br/cart/48115368558824:3" target="_blank" rel="noopener"><span class="buy-main">Quero o meu Tri[Mg] Complex</span>
@@ -842,7 +842,7 @@
 
         <!-- barra de frete grátis + order bump (TetraVit D) -->
         <div class="frete rv" id="frete">
-          <div id="frete-msg">Faltam <b>R$ 112,75</b> pra frete grátis</div>
+          <div id="frete-msg">Faltam <b>R$ 93,04</b> pra frete grátis</div>
           <div class="frete-track"><i class="frete-fill" id="frete-fill"></i></div>
         </div>
         <div class="bumptri bump-tetra rv" id="bumptri" data-on="0">
@@ -865,9 +865,9 @@
             </div>
             <div class="bt-info">
               <span class="bt-tag" id="bt-tag">Melhor valor · 10% OFF</span>
-              <div class="bt-price">3× de <b id="bt-inst">R$ 105,41</b> <span class="bt-pm">sem juros</span></div>
-              <div class="bt-cash">ou <span id="bt-cash">R$ 316,22</span> à vista</div>
-              <div class="bt-save" id="bt-save"><s>R$ 351,36</s> · <b>economize R$ 35,14</b></div>
+              <div class="bt-price">3× de <b id="bt-inst">R$ 114,03</b> <span class="bt-pm">sem juros</span></div>
+              <div class="bt-cash">ou <span id="bt-cash">R$ 342,09</span> à vista</div>
+              <div class="bt-save" id="bt-save"><s>R$ 380,10</s> · <b>economize R$ 38,01</b></div>
               <button type="button" class="bt-add" id="bt-add" aria-pressed="false"><span class="bt-add-ic" aria-hidden="true">+</span> Adicionar ao meu pedido</button>
             </div>
           </div>
@@ -979,8 +979,8 @@
 </style>
 <div class="tmg-buybar" id="triBuybar">
   <div class="tmg-bb-info">
-    <span class="tmg-bb-price" id="bbPrice">3x R$ 29,17</span>
-    <span class="tmg-bb-label" id="bbLabel">1 kit · R$ 87,50 à vista</span>
+    <span class="tmg-bb-price" id="bbPrice">3x R$ 31,60</span>
+    <span class="tmg-bb-label" id="bbLabel">1 kit · R$ 94,80 à vista</span>
   </div>
   <a class="tmg-bb-cta" href="#comprar">Comprar</a>
 </div>
@@ -1154,21 +1154,21 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches&&typeof gsap!=='undefi
 
     /* preços = escada REAL e ATIVA do Tri[Mg] (5% em 2un · 10% em 3un, combinam) */
     const DATA={
-        '1':{n:1,now:87.50, tag:'Preço regular · 30 dias',inst:'R$ 29,17',cash:'R$ 87,50', save:'',bonus:false,badge:'',
+        '1':{n:1,now:94.80, tag:'Preço regular · 30 dias',inst:'R$ 31,60',cash:'R$ 94,80', save:'',bonus:false,badge:'',
              bar:34, barmsg:'Preço cheio, <b>sem desconto</b>. Levando 2 kits você já garante −5%.'},
-        '2':{n:2,now:166.25,tag:'Mais vendido · 5% OFF',inst:'R$ 55,42',cash:'R$ 166,25',save:'<s>R$ 175,00</s> · <b>economize R$ 8,75</b>',bonus:false,badge:'−5%',
+        '2':{n:2,now:180.12,tag:'Mais vendido · 5% OFF',inst:'R$ 60,04',cash:'R$ 180,12',save:'<s>R$ 189,60</s> · <b>economize R$ 9,48</b>',bonus:false,badge:'−5%',
              bar:67, barmsg:'−5% ativo. <b>Falta 1 kit</b> pra destravar o melhor valor: −10%.'},
-        '3':{n:3,now:236.25,tag:'Menor preço · 10% OFF',inst:'R$ 78,75',cash:'R$ 236,25',save:'<s>R$ 262,50</s> · <b>economize R$ 26,25</b>',bonus:true,badge:'−10%',
+        '3':{n:3,now:255.96,tag:'Menor preço · 10% OFF',inst:'R$ 85,32',cash:'R$ 255,96',save:'<s>R$ 284,40</s> · <b>economize R$ 28,44</b>',bonus:true,badge:'−10%',
              bar:100,barmsg:'🔥 <b>Melhor valor</b> — −10% no total e menor preço por cápsula.'}
     };
-    /* order bump: TetraVit D (variante 48115367936232, R$117,12/frasco real).
+    /* order bump: TetraVit D (variante 48115367936232, R$126,70/frasco real).
        Card veste a identidade da LP do TetraVit (dourado/oliva + gotas orbitando).
        Kits seguem a escada REAL e ATIVA do TetraVit (2un −5% · 3un −10%, combina com a escada do Tri). */
     const VARIANT='48115368558824', BUMPV='48115367936232', FRETE=349;
     const BUMPS={
-        '1':{n:1,total:117.12,inst:'R$ 39,04', cash:'R$ 117,12',tag:'Preço cheio · 300 doses', save:'',                                       badge:''},
-        '2':{n:2,total:222.53,inst:'R$ 74,18', cash:'R$ 222,53',tag:'Popular · 5% OFF',        save:'<s>R$ 234,24</s> · <b>economize R$ 11,71</b>',badge:'−5%'},
-        '3':{n:3,total:316.22,inst:'R$ 105,41',cash:'R$ 316,22',tag:'Melhor valor · 10% OFF',  save:'<s>R$ 351,36</s> · <b>economize R$ 35,14</b>',badge:'−10%'}
+        '1':{n:1,total:126.70,inst:'R$ 42,23', cash:'R$ 126,70',tag:'Preço cheio · 300 doses', save:'',                                       badge:''},
+        '2':{n:2,total:240.73,inst:'R$ 80,24', cash:'R$ 240,73',tag:'Popular · 5% OFF',        save:'<s>R$ 253,40</s> · <b>economize R$ 12,67</b>',badge:'−5%'},
+        '3':{n:3,total:342.09,inst:'R$ 114,03',cash:'R$ 342,09',tag:'Melhor valor · 10% OFF',  save:'<s>R$ 380,10</s> · <b>economize R$ 38,01</b>',badge:'−10%'}
     };
     let currentKit='3', btSel='3', btOn=false, bumpQty=0;
 
