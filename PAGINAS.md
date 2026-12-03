@@ -18,7 +18,7 @@
 - **Pasta:** `landing-omega/`
 - **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-omega/index.html
 - **Shopify:** produto `super-omega-3-coq10` · **VARIANT_ID `48115368034536`**
-- **Preço:** 3x de R$ 54,37 · ou R$ 163,12 à vista · kits 2 (5% OFF) e 3 (10% OFF)
+- **Preço:** 3x de R$ 58,23 · ou R$ 174,70 à vista · kits 2 (5% OFF) e 3 (10% OFF)
 - **Identidade:** oceano profundo azul-marinho + dourado · fundo WebGL (ondas + koi + cápsulas) · Playfair Display
 - **Fotos de depoimento:** `landing-omega/proof/` (também usadas pelo Tri)
 - **Status:** ✅ pronta
@@ -27,7 +27,7 @@
 - **Pasta:** `landing-tri/`
 - **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-tri/index.html
 - **Shopify:** produto `tri-mg-complex` · **VARIANT_ID `48115368558824`**
-- **Preço:** 3x de R$ 29,17 · ou R$ 87,50 à vista · kits 2 (5% OFF) e 3 (10% OFF) — *confirmar preços de kit na loja*
+- **Preço:** 3x de R$ 31,60 · ou R$ 94,80 à vista · kits 2 (5% OFF) e 3 (10% OFF) — *confirmar preços de kit na loja*
 - **Identidade:** meia-noite índigo + menta/violeta/champagne · fundo constelação mineral interativa (muda de cor por seção) · molécula "3 em 1" orbitando · Fraunces
 - **Imagem do pote:** `landing-tri/bottle-tri.png` (transparente)
 - **Status:** ✅ pronta
