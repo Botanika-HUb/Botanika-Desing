@@ -62,3 +62,4 @@
 - 03/12 · Semana Natalina: 20 estáticos gerados no Higgsfield (prévia em entregas/natalina-previa), aguardando OK do Pedro e pasta do Drive
 - 03/12 · Natalina: peça 19 refeita só com produto (Pedro: sem UGC)
 - 03/12 · GitHub reconectado: push do branch de trabalho + branch lp (LPs Hair/Tri/TetraVit/Ômega e PAGINAS.md com preços de dezembro) — conferido no GitHub, sem preço antigo
+- 03/12 · Natalina: 20 estáticos no Drive (Semana Natalina > [2] Comunicação & Criativos > [2] Criativos [Estáticos] > [2] Editados — 1mTCyFysYFi7sgUlkM61HfCInOTjVhGPo). Peça 12 mantida. Falta registrar entrega no Alliance (aguarda OK)
