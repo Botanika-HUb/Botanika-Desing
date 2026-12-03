@@ -28,7 +28,7 @@ As LPs são servidas no domínio da marca via **Cloudflare Pages** (host) + **Go
 - **Pasta:** `landing-omega/`
 - **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-omega/index.html
 - **Shopify:** produto `super-omega-3-coq10` · **VARIANT_ID `48115368034536`**
-- **Preço:** 3x de R$ 54,37 · ou R$ 163,12 à vista · kits 2 (5% OFF) e 3 (10% OFF)
+- **Preço:** 3x de R$ 58,23 · ou R$ 174,70 à vista · kits 2 (5% OFF) e 3 (10% OFF)
 - **Identidade:** oceano profundo azul-marinho + dourado · fundo WebGL (ondas + koi + cápsulas) · Playfair Display
 - **Pote:** `landing-omega/bottle-omega.png` (extraído do base64 e otimizado — HTML caiu de ~1,7 MB para ~140 KB)
 - **Fotos de depoimento:** `landing-omega/proof/` (também usadas pelo Tri)
@@ -38,7 +38,7 @@ As LPs são servidas no domínio da marca via **Cloudflare Pages** (host) + **Go
 - **Pasta:** `landing-tri/`
 - **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-tri/index.html
 - **Shopify:** produto `tri-mg-complex` · **VARIANT_ID `48115368558824`**
-- **Preço:** 3x de R$ 29,17 · ou R$ 87,50 à vista · kits 2 (5% OFF) e 3 (10% OFF) — *confirmar preços de kit na loja*
+- **Preço:** 3x de R$ 31,60 · ou R$ 94,80 à vista · kits 2 (5% OFF) e 3 (10% OFF) — *confirmar preços de kit na loja*
 - **Identidade:** "Constelação Mineral" — meia-noite índigo + menta/violeta/champagne · molécula "3 em 1" orbitando (SVG) · Fraunces + Manrope
 - **Fundo-assinatura:** **WebGL flow-wave recolorido** (Three.js 0.143, índigo/menta/violeta com bloom e repel do ponteiro) + **fallback 2D "constelação mineral interativa"** (canvas, muda de cor por seção via `data-tint`) se o WebGL falhar · loader · libs self-hosted em `vendor/` (three via unpkg importmap)
 - **Imagem do pote:** `landing-tri/bottle-tri.png` (transparente)
@@ -49,7 +49,7 @@ As LPs são servidas no domínio da marca via **Cloudflare Pages** (host) + **Go
 - **Pasta:** `landing-hair/`
 - **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-hair/index.html
 - **Shopify:** produto `hair-botanika` · **VARIANT_ID `48650670670056`** (SKU 80.1.5)
-- **Preço/descontos:** descontos **automáticos por quantidade** no Shopify (`HAIR5` = −5% em 2un, `HAIR10` = −10% em 3un — ambos ATIVOS): **1 pote R$ 99,40 · 2 potes R$ 188,86 (−5%) · 3 potes R$ 268,38 (−10%, R$ 89,46/pote)**. Checkout **sem cupom** (o desconto aplica sozinho por quantidade). Frete grátis real só > R$ 349. *(cupom `BOTANIKA` 5% existe, mas é redundante/pior que o automático nos kits)*
+- **Preço/descontos:** descontos **automáticos por quantidade** no Shopify (`HAIR5` = −5% em 2un, `HAIR10` = −10% em 3un — ambos ATIVOS): **1 pote R$ 108,70 · 2 potes R$ 206,53 (−5%) · 3 potes R$ 293,49 (−10%, R$ 97,83/pote)**. Checkout **sem cupom** (o desconto aplica sozinho por quantidade). Frete grátis real só > R$ 349. *(cupom `BOTANIKA` 5% existe, mas é redundante/pior que o automático nos kits)*
 - **Produto:** **13 ativos** (fórmula atual: Vit A/E/B1/B2/B5, Biotina, Zinco, Ferro, Iodo, **Selênio**, **Licopeno**, Cisteína, Metionina, Silício) · 60 cáps · 38g · sem açúcar/glúten · 1 cáps/dia · rende 60 dias
 - **Identidade:** **"Fio de Seda"** — ameixa/vinho profundo escuro + rosé-gold + champagne · **Bodoni Moda + Familjen Grotesk**
 - **Fundo-assinatura:** **WebGL flow-wave recolorido** (Three.js 0.143, mesmo pipeline do Ômega — "cabelo/tecido fluindo" do kit 07) com bloom, motes nacarados e repel do ponteiro; **fallback 2D "Seda Líquida"** (canvas) se o WebGL falhar
@@ -85,7 +85,7 @@ As LPs são servidas no domínio da marca via **Cloudflare Pages** (host) + **Go
 - **Pasta:** `landing-tetravit/`
 - **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-tetravit/index.html
 - **Shopify:** produto `tetravit-d` · **VARIANT_ID `48115367936232`** (SKU 80.1.9)
-- **Preço:** R$ 117,12 à vista · ou 3x de R$ 39,04 · kits 2 (5% OFF → R$ 222,53) e 3 (10% OFF → R$ 316,22) · cupom `BOTANIKA` · frete grátis > R$349
+- **Preço:** R$ 126,70 à vista · ou 3x de R$ 42,23 · kits 2 (5% OFF → R$ 240,73) e 3 (10% OFF → R$ 342,09) · cupom `BOTANIKA` · frete grátis > R$349
 - **Produto:** A, D3 (50 mcg/333% VD), E, K2 (MK-7) em veículo TCM · 30 ml · 2 gotas/dia · 300 doses (~10 meses) · sem glúten/açúcar
 - **Identidade:** **"Luz Líquida"** — espresso/âmbar quente + mel/ouro-líquido + coral-nascer-do-sol + verde-mineral K2 · **Newsreader + Sora**
 - **Fundo-assinatura:** **WebGL flow-wave recolorido** (Three.js 0.143, âmbar/mel/coral com bloom e repel do ponteiro) + **fallback 2D "Luz Líquida"** (canvas próprio: gotículas de óleo dourado subindo + "sol" que segue o cursor) se o WebGL falhar · three via unpkg importmap
