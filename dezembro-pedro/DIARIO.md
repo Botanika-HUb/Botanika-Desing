@@ -92,3 +92,21 @@
 - Pedro: "pode trocar pra botanika e segue" (troca do conector + seguir com a ficha v3 mesmo sem aprovação no Alliance).
 - Troquei o conector, mas a Shopify pediu login de novo: preciso que o Pedro entre na Botanika pelos conectores do claude.ai.
 - 4 banners do tema feitos no Higgsfield, só produto, paleta vermelho + amarelo relâmpago + dourado (igual aos estáticos): `entregas/relampago-banners/` (hero celular, hero computador, última chance celular e computador). Detalhe: no "última chance" de computador, o rótulo do Hair saiu "33g" (o certo é 38g).
+
+### 04/12 · Natal Relâmpago: tema e agendamentos (OK do Pedro: "pode trocar pra botanika e segue")
+- Shopify conectada na Botanika Brasil (o Pedro reconectou).
+- Conferência do Dia D (somente leitura): frete grátis 1603344367848 agendado (12/12 03:00Z → 14/12 02:59:59Z); 22 kits terminam em 12/12 02:00Z; "Vitamina C · Brinde" com estoque 100 e sem venda sem estoque; tema "6 · DIA D" (169325101288) pronto. Hoje há 24 descontos automáticos ativos ou agendados.
+- Tema **"9 · NATAL RELÂMPAGO · 24/12 00h → 25/12 23h59"** (169393225960), cópia do Dia D:
+  - banners hero e de última chance (troca sozinho em 25/12 às 20h);
+  - tarja com contagem e aviso na página de produto;
+  - 10% em todos os produtos nos cards e no seletor de potes;
+  - gaveta com quanto falta para o frete grátis (R$ 199,90) e para o brinde;
+  - Super Vitamina C entra sozinha no carrinho acima de R$ 550;
+  - paleta vermelho + amarelo + dourado.
+  - Salvo (commit 124c0b0). Prévia de última chance: `?ultimo=1`.
+- Agendamentos:
+  - "Natalina · saída" ajustado: os kits voltam só até 23/12 23h e os cupons até 24/12 00h (sem isso, estoura o limite de 25 descontos).
+  - Novos: "Relâmpago · criar 10% e frete" (22/12 00h30), "Relâmpago · abertura e testes" (24/12 00h05), "Relâmpago · saída ao perpétuo" (26/12 00h05).
+- Runbook: `entregas/relampago-runbook.md`.
+- Pendente do Pedro: agendar o tema 9 no Supreme (entra 24/12 00h, o 5b volta 26/12 00h).
+- GitHub: o push continua com erro 403 mesmo depois da reconexão.
