@@ -118,3 +118,7 @@
   - Oferta e frete: del-1796406984159-ef7ac2f7
   - Brinde: del-1796406995063-a0b88bb2
 - As tarefas continuam "a fazer" (não concluí).
+
+### 04/12 · Mensagem para o grupo com os estáticos
+- Escrita em `entregas/mensagem-grupo-estaticos.md`. Pastas conferidas no Drive: Dia D 10, Natalina 20, Relâmpago 10, Perpétuo 11/12 15, Perpétuo 02/12 15, PMax 18.
+- Não enviei: o Pedro cola no grupo.
