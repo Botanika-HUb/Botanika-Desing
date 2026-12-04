@@ -5,13 +5,13 @@ OK do Pedro em 04/12, com estas decisões:
 - As faixas contam a soma do carrinho ("vamos testar isso").
 - Os kits de 2/3 potes saem durante a Natalina.
 - A campanha termina em 21/12 às 23h59.
-- 2 potes dão 7%.
+- 1 e 2 potes dão 7% (ficha: 7% em 1 unidade).
 
 ## Oferta (16/12 00h → 21/12 23h59)
 
 | Item | Regra |
 |---|---|
-| 2+ potes (soma do carrinho) | 7% |
+| 1+ pote (soma do carrinho) | 7% |
 | 3+ potes | 10% |
 | 5+ potes | 12% |
 | Frete grátis | acima de R$ 249 |
@@ -50,7 +50,7 @@ O tema da Natalina é um tema novo, duplicado da base:
 
 - **Paleta:** navy, vermelho e dourado.
 - **Barra:** "Semana Natalina · até 12% OFF".
-- **Cards de quantidade:** 7, 10 e 12%.
+- **Cards de quantidade:** 1 pote 7%, 3 potes 10%, 5 potes 12%. Última chance às 20h de 21/12.
 - **Frete:** R$ 249.
 - **Banners:** feitos no Higgsfield, só com produto.
 
