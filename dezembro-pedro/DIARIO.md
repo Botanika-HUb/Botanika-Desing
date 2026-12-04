@@ -87,3 +87,8 @@
 - Agendamentos do Dia D (11/12 23h05, 12/12 00h05, 14/12 00h05) e da Natalina (15/12 23h05, 16/12 00h05, 22/12 00h05) conferidos: todos ativos.
 - **Bloqueio:** o conector da Shopify está logado na loja **Revita Derma**, não na Botanika. Só li a lista de temas e descontos (nada alterado). Parei aqui: não mexo na Revita.
 - Risco: os agendamentos do Dia D e da Natalina também rodam pela Shopify. Se o conector continuar na Revita, vão falhar.
+
+### 04/12 · Natal Relâmpago: banners do tema
+- Pedro: "pode trocar pra botanika e segue" (troca do conector + seguir com a ficha v3 mesmo sem aprovação no Alliance).
+- Troquei o conector, mas a Shopify pediu login de novo: preciso que o Pedro entre na Botanika pelos conectores do claude.ai.
+- 4 banners do tema feitos no Higgsfield, só produto, paleta vermelho + amarelo relâmpago + dourado (igual aos estáticos): `entregas/relampago-banners/` (hero celular, hero computador, última chance celular e computador). Detalhe: no "última chance" de computador, o rótulo do Hair saiu "33g" (o certo é 38g).
