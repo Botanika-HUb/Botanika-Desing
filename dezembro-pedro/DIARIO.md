@@ -110,3 +110,11 @@
 - Runbook: `entregas/relampago-runbook.md`.
 - Pendente do Pedro: agendar o tema 9 no Supreme (entra 24/12 00h, o 5b volta 26/12 00h).
 - GitHub: o push continua com erro 403 mesmo depois da reconexão.
+
+### 04/12 · Natal Relâmpago: banner corrigido e Alliance (OK do Pedro: "pode fazer o banner e atualiza no alliance")
+- Banner de última chance para computador refeito (o Hair agora sai com 38g), trocado no tema 9 (commit ec9d203) e em `entregas/relampago-banners/ultima-desktop.jpg`.
+- Entregas registradas no Alliance, em nome do Vitor:
+  - Tema: del-1796406974616-3af8646c
+  - Oferta e frete: del-1796406984159-ef7ac2f7
+  - Brinde: del-1796406995063-a0b88bb2
+- As tarefas continuam "a fazer" (não concluí).
