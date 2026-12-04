@@ -39,11 +39,11 @@ NAT=[
 ('omega','forest green','ÚLTIMA CHANCE','Hoje é o último dia',['Até 12% OFF','Até 23h59 de 21/12',FG],'Aproveitar agora','gold sparkles and snowflakes'),
 ]
 REL=[
-('hair','Christmas red','NATAL RELÂMPAGO','10% OFF no site todo',['Só 24 e 25/12',FG,'Para chegar ainda este ano'],'Aproveitar agora','gold sparkles and small gift bows'),
+('hair','Christmas red','NATAL RELÂMPAGO','10% OFF no site todo',['Só 24 e 25/12',FG,'Último presente do ano'],'Aproveitar agora','gold sparkles and small gift bows'),
 ('whey','deep pine green','NATAL RELÂMPAGO','Treino em dia até no Natal',['10% OFF no site todo',FG,'Só até 25/12'],'Comprar com 10% OFF','snowflakes and a red ribbon'),
 ('vitc','bright orange','BRINDE DE NATAL','Ganhe uma Super Vitamina C',['Nos 100 primeiros pedidos','+ 10% OFF no site todo',FG],'Quero meu brinde','a red gift ribbon wrapped around, small stars'),
 ('creatina','golden yellow','NATAL RELÂMPAGO','Relâmpago de Natal: 10% OFF',['24 e 25/12','Site todo',FG],'Garanta a sua','red lightning bolts and tiny snowflakes'),
-('trimg','royal blue','NATAL RELÂMPAGO','Última chance de chegar ainda este ano',['10% OFF no site todo',FG,'Só 24 e 25/12'],'Comprar agora','white snowflakes and a gold bow'),
+('trimg','royal blue','NATAL RELÂMPAGO','Último presente do ano',['10% OFF no site todo',FG,'Só 24 e 25/12'],'Comprar agora','white snowflakes and a gold bow'),
 ('kit','candy red and white stripes','NATAL RELÂMPAGO','Monte sua rotina com 10% OFF',['Site todo com desconto',FG,'Brinde nos 100 primeiros pedidos'],'Aproveitar agora','christmas ornaments and gold confetti'),
 ('hair','deep night navy','ÚLTIMA CHANCE','Acaba hoje às 23h59',['10% OFF no site todo',FG,'Brinde nos 100 primeiros pedidos'],'Comprar antes que acabe','a big gold clock icon and sparkles'),
 ('whey','Christmas red','ÚLTIMA CHANCE','Últimas horas de 10% OFF',['Termina hoje, 25/12, às 23h59',FG,'Site todo'],'Garantir agora','gold hourglass and snowflakes'),
