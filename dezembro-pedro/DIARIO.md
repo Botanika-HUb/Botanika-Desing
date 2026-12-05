@@ -122,3 +122,9 @@
 ### 04/12 · Mensagem para o grupo com os estáticos
 - Escrita em `entregas/mensagem-grupo-estaticos.md`. Pastas conferidas no Drive: Dia D 10, Natalina 20, Relâmpago 10, Perpétuo 11/12 15, Perpétuo 02/12 15, PMax 18.
 - Não enviei: o Pedro cola no grupo.
+
+## 06/12
+### Revisão das tarefas (Alliance, 248 tarefas do Pedro na Botanika, todas lidas)
+- Atrasadas (prazo 04/12): UGCs fixas (vídeos), PMax (estáticos, vídeos e a mãe CRIATIVOS) e 3 de OTIMIZAÇÕES (outro chat).
+- Hoje: nota fiscal do Pedro (rotina, só ele faz).
+- Campanhas: Dia D, Natalina e Relâmpago com tema, oferta, frete, brinde e estáticos prontos ou agendados. Pendências do Pedro: agendar os temas 6, 8 e 9 no Supreme, aprovar a ficha do Relâmpago, mandar a mensagem dos estáticos ao grupo.
