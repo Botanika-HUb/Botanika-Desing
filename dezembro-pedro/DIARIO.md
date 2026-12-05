@@ -132,3 +132,7 @@
 ### 06/12 · PMax estáticos concluída no Alliance (OK do Pedro: "pode marcar como feita no alliance")
 - Entrega del-1796480094718-8a24ca3d (pasta PMax + planilha de copy), em nome do Vitor. Tarefa mcp-1795720123074-8-b7b38 marcada como feita.
 - A tarefa diz que o Otávio sobe a PMax na segunda 07/12: a pasta precisa chegar a ele.
+
+### 06/12 · Natal Relâmpago concluídas no Alliance (OK do Pedro: "pode marcar as do relampago tambem")
+- Feitas: tema (mcp-1795709330895-24-bd1d4), oferta e frete (…-25-bb304), brinde (…-26-40ee4). As entregas já estavam registradas em 04/12.
+- Continua aberta a mãe "NATAL RELÂMPAGO · SITE E SHOPIFY" (26/12), que inclui a volta ao perpétuo.
