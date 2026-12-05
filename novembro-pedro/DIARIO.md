@@ -1383,3 +1383,8 @@
 - Vendas 03/12: R$ 9,3 mil · 28 pedidos. Dezembro até 04/12 9h: R$ 24,3 mil · 83 pedidos.
 - Sem mensagens do Pedro neste chat; trabalho de dezembro segue no chat de dezembro.
 - Bloqueio: push 403 (commits locais acumulando).
+
+## 04/12 (sex) — fechamento
+- Sem mensagens do Pedro neste chat; trabalho de dezembro segue no chat de dezembro.
+- Vendas não conferidas (ferramenta de relatórios da Shopify indisponível nesta rodada).
+- Bloqueio: push 403 (commits locais acumulando).
