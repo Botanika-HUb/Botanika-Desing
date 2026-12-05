@@ -128,3 +128,7 @@
 - Atrasadas (prazo 04/12): UGCs fixas (vídeos), PMax (estáticos, vídeos e a mãe CRIATIVOS) e 3 de OTIMIZAÇÕES (outro chat).
 - Hoje: nota fiscal do Pedro (rotina, só ele faz).
 - Campanhas: Dia D, Natalina e Relâmpago com tema, oferta, frete, brinde e estáticos prontos ou agendados. Pendências do Pedro: agendar os temas 6, 8 e 9 no Supreme, aprovar a ficha do Relâmpago, mandar a mensagem dos estáticos ao grupo.
+
+### 06/12 · PMax estáticos concluída no Alliance (OK do Pedro: "pode marcar como feita no alliance")
+- Entrega del-1796480094718-8a24ca3d (pasta PMax + planilha de copy), em nome do Vitor. Tarefa mcp-1795720123074-8-b7b38 marcada como feita.
+- A tarefa diz que o Otávio sobe a PMax na segunda 07/12: a pasta precisa chegar a ele.
