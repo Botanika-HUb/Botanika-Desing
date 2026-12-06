@@ -1388,3 +1388,7 @@
 - Sem mensagens do Pedro neste chat; trabalho de dezembro segue no chat de dezembro.
 - Vendas não conferidas (ferramenta de relatórios da Shopify indisponível nesta rodada).
 - Bloqueio: push 403 (commits locais acumulando).
+
+## 05/12 (sáb) — fechamento
+- Sem mensagens do Pedro neste chat; trabalho de dezembro segue no chat de dezembro.
+- Bloqueio: push 403 (commits locais acumulando).
