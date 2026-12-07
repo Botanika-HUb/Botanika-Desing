@@ -179,3 +179,6 @@
   - etapa 2 (5 vídeos do Drive);
   - etapa 3 (7 vídeos do Meta);
   - logo 1200×1200 com até 150 KB.
+- Drive (OK do Pedro: "pode subir no drive"): pasta "YouTube Botanika — Demand Gen (dezembro)" https://drive.google.com/drive/folders/1JHalF4EOV1NFhAVYijZT2ESHZgjWeyya, ao lado da pasta do PMax.
+  - "Vídeos animados": 12 arquivos.
+  - "Faixas laterais 656x1080": 8 arquivos.
