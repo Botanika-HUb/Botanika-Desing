@@ -206,3 +206,10 @@
   - Drive: todos os arquivos foram substituídos, e o receptor mandou as versões antigas para a lixeira.
     - O AD073 antigo (`yt-AD073-omega-horizontal`, https://drive.google.com/file/d/12VxJz7WDiZUf2pLy8KZAucN0lTFXzPEK/view) continua na pasta, porque o conector não consegue apagá-lo. Falta o Pedro apagar.
   - `sobe-drive.sh`: agora envia o tipo do arquivo (mime). Antes, JPG subia marcado como vídeo. Os 5 JPG do Ômega subiram de novo, já com o tipo certo.
+- **Mais 7 variações horizontais com vídeos UGC da Shopify (07/12, pedido do Pedro):**
+  - Hair (Aline), Tri[Mg] (JR e Dhara), TetraVit (MG02 e Dhara), Ômega ("Omega 3 1") e o combo "Omega 3, Hair, Vitamina C" com a faixa do Hair de um lado e a do Ômega do outro.
+  - Subiram com o nome `yt-SHOP-*` na pasta "Vídeos prontos · horizontal".
+  - Conferi os quadros de cada vídeo: produto certo e nenhum preço na tela.
+  - `montar-horizontal.sh` agora aceita a faixa direita de outro produto e normaliza o áudio em -14 LUFS.
+    - A primeira tentativa travou (`hstack` sem `shortest`) e foi corrigida.
+  - Ponto de atenção: as faixas do TetraVit têm uma fatia de laranja ao lado do frasco, o mesmo problema do limão no Ômega. Proposta: tirar a laranja do mesmo jeito (aguarda OK).
