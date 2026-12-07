@@ -162,3 +162,20 @@
 - Agendamento "UGCs fixas · checar vídeos no Drive (10/12)" às 10h (trig_01GSsuT2vVzzmLactuYzNAd2): confere Anna Luiza (15) e Damaris (5) e prepara o aviso ao Vitor se faltar.
 - Modelo do pós-campanha: `entregas/diad-poscampanha.md` (resultado, faixas, top produtos, pagamento, checagem da operação, aprendizados; só números agregados).
 - Pedido do boleto no checkout foi cancelado pelo Pedro; nada tinha sido alterado (só leitura dos meios de pagamento).
+
+### 07/12 · YouTube Demand Gen · etapa 1 (animados + faixas)
+- Fonte: Claude Docs "Cronograma de criativos — YouTube Botanika".
+- TetraVit: cena nova gerada no Higgsfield (fundo manteiga, gotas, laranja). O rótulo gerado dizia "Vitamina A 450UI"; corrigido para **430UI** (rótulo real). As versões vertical e horizontal do Higgsfield foram descartadas (texto do rótulo errado). Base única: `tetravit/tetra-quadrado.png`.
+- **8 faixas laterais 656×1080** em `youtube-demandgen/faixas/` (A = frasco inteiro, B = close) para Hair, Tri[Mg], TetraVit e Ômega.
+- **4 vídeos animados de 12 s × 3 formatos = 12 arquivos** em `youtube-demandgen/animados/` (vertical 1080×1920, horizontal 1920×1080, quadrado 1080×1080). Gerados por `gerar-animados.py`.
+  - Marca e produto aparecem em até 1 s.
+  - Os textos do cronograma entram em 1,5 s e 3,5 s.
+  - Zoom leve.
+  - Nos últimos 2 s, o produto aparece com o logo.
+  - Sem preço, sem promessa de cura, áudio mudo.
+- Prévia: `youtube-demandgen/previa-animados.jpg`.
+- Pendente:
+  - subir no Drive com o OK do Pedro;
+  - etapa 2 (5 vídeos do Drive);
+  - etapa 3 (7 vídeos do Meta);
+  - logo 1200×1200 com até 150 KB.
