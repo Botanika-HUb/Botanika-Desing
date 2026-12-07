@@ -256,3 +256,11 @@
 - **Divergência:** a tarefa pede "escolha de 3 e 5 meses", mas não existe opção de 5. Falta confirmar quantos meses dura um pote antes de trocar o texto.
 - Preço do Ômega: R$ 163,12 até 02/12 e R$ 174,70 a partir de 03/12.
 - Achado: 8 kits por problema já existem na Shopify como UNLISTED, criados por outro chat (Cabelo de Salão, Cabeça no Travesseiro, Corpo em Dia, Vitamina Completa, Treino que Rende, O Joelho Agradece, Energia o Dia Todo, Escolha das Clientes).
+
+### Fila depois do seletor (Pedro: seletores, A/B e kits ficam com o outro chat)
+- Pedir os anúncios dos kits (08/12): só depois que o Vitor aprovar os kits, que dependem de "Definir composição e preço", tarefa do outro chat. Está travada.
+- Cupom do direct (09/12): não existe cupom de direct ativo na Shopify, e não há registro do valor aprovado pelo Vitor. Proposta: código DIRECT10, 10%, uso único por cliente. Aguarda o valor e o OK.
+- Creator Club escada (09/12): aguarda as faixas da Fátima.
+- Protocolo 30/60/90 (10/12): depende dos kits (outro chat).
+- Logística corte e prazos (11/12): pode adiantar, mas falta o contato da logística.
+- Shorts (11/12): aguarda gravações da Mafe. UGC fixas: rotina de quinta e sexta.
