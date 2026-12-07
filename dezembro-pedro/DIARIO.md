@@ -239,3 +239,20 @@
   - a dependência dos roteiros do Otávio foi removida, porque a conclusão estava travada;
   - a tarefa mcp-1796232287054-3-e349c foi marcada como feita, com comentário.
 - A troca da foto do Sleep na Shopify não teve resposta do Pedro; segue em aberto.
+
+### Vídeos de remarketing (mcp-1796232287053-2-dc942)
+- Pulado a pedido do Pedro: aguarda as gravações da Mafe.
+
+### Seletor em meses do Super Ômega 3 (mcp-1796232287056-8-25c0b, vence 07/12 18h): referência antes do teste (só leitura)
+- Período: 07/09 a 06/12, só dias sem campanha (fora Dia D 09/09, Semana do Cliente 13–19/09, Dia D 22/09, Lançamento 24–28/09, Dia D 10–11/10, Semana Rosa 19–25/10, todo o período 02–28/11 e Cyber 30/11).
+- 259 pedidos com Ômega (1 pedido zerado foi descartado). Só números agregados, nenhum dado de cliente.
+- Ticket médio do pedido: R$ 464 no total; set R$ 418, out R$ 484, 29/11 + dez R$ 526.
+- Quantos potes de Ômega por pedido:
+  - 1 pote: 80,7% (ticket R$ 411)
+  - 2 potes: 12,4% (R$ 554)
+  - 3 potes: 6,2% (R$ 906)
+  - 4 potes: 0,8%; 5 ou mais: 0%
+- Faixas de desconto vistas nos pedidos: 2 potes com 5% e 3 potes com 10%. O seletor de hoje é 1/2/3 e não tem opção de 5.
+- **Divergência:** a tarefa pede "escolha de 3 e 5 meses", mas não existe opção de 5. Falta confirmar quantos meses dura um pote antes de trocar o texto.
+- Preço do Ômega: R$ 163,12 até 02/12 e R$ 174,70 a partir de 03/12.
+- Achado: os 7 kits por problema já existem na Shopify como UNLISTED, criados por outro chat (Cabelo de Salão, Cabeça no Travesseiro, Corpo em Dia, Vitamina Completa, Treino que Rende, O Joelho Agradece, Energia o Dia Todo, Escolha das Clientes).
