@@ -233,3 +233,9 @@
     - A pílula do TetraVit virou "Vitamina D3 + K2" para não conflitar com o rótulo, que mostra 1000UI por gota.
   - **Achado:** a foto principal do Sleep Inositol na Shopify também tem o rótulo embaralhado ("LAVANSA", "SURLARRITO", "Magnésits"), o mesmo problema do Tri[Mg]. Proposta: trocar pela foto oficial do Drive (aguarda OK).
   - Ainda não subiu no Drive e a tarefa continua aberta no Alliance (aguarda OK).
+- Drive (OK do Pedro): pasta Estaticos > "Remarketing (dor e benefício, sem preço)", em https://drive.google.com/drive/folders/1k5eWCHvqQPAF4I_3jLWh71XJktsOADcj. Tem os 10 JPG e a planilha de copy, enviados pelo `sobe-drive.sh`.
+- Alliance (OK do Pedro):
+  - entrega del-1796673661732-27796c64, de Vitor para Otávio;
+  - a dependência dos roteiros do Otávio foi removida, porque a conclusão estava travada;
+  - a tarefa mcp-1796232287054-3-e349c foi marcada como feita, com comentário.
+- A troca da foto do Sleep na Shopify não teve resposta do Pedro; segue em aberto.
