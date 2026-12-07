@@ -148,3 +148,7 @@
 - O Pedro marcou "Editar os vídeos da PMax" como feita sem material ("não recebi nada deles"). Nada novo da Mafe no Drive.
 - UGCs fixas: rotina de quinta e sexta, começa 10/12 (Anna Luiza 15/semana, Damaris 5/semana).
 - Checagem do Dia D na Shopify (só leitura): 24 descontos automáticos. Os kits terminam em 12/12 02:00Z, o frete grátis do Dia D está agendado (12/12 03:00Z → 14/12 02:59Z) e o brinde Vit C tem estoque 100 (não listado). O desconto do Dia D é criado pelo agendamento de 11/12 23h05.
+
+### 07/12 · Supreme conferido (print do Pedro)
+- Os 6 agendamentos estão feitos: Dia D 12/12, 5b 14/12, Natalina 16/12, 5b 22/12, Relâmpago 24/12, 5b 26/12 (todos 00h01). Pedi para conferir se cada um aponta para o tema certo (6, 8, 9 e "5b · OFICIAL + quiz corrigido").
+- Tarefa-mãe CRIATIVOS não fechou: a subtarefa "Gravar os vídeos da PMax" está aberta. Aguardando a decisão do Pedro.
