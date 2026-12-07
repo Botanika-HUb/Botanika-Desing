@@ -213,3 +213,6 @@
   - `montar-horizontal.sh` agora aceita a faixa direita de outro produto e normaliza o áudio em -14 LUFS.
     - A primeira tentativa travou (`hstack` sem `shortest`) e foi corrigida.
   - Ponto de atenção: as faixas do TetraVit têm uma fatia de laranja ao lado do frasco, o mesmo problema do limão no Ômega. Proposta: tirar a laranja do mesmo jeito (aguarda OK).
+- **TetraVit sem laranja (07/12, OK do Pedro):**
+  - Removi a laranja com o Higgsfield (Seedream) e aproveitei só a área à direita do frasco. Assim o rótulo, com a correção do 430UI, ficou intacto.
+  - Refiz as 2 faixas, os 3 animados, o AD147 e os 2 `yt-SHOP-tetra`. Tudo foi substituído no Drive.
