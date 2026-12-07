@@ -195,3 +195,7 @@
 - **Vídeos horizontais no Drive (07/12):** subiram pelo receptor do Apps Script (`scripts/drive/sobe-drive.sh`, o mesmo método de novembro, aceita até cerca de 36 MB), trazido da branch de novembro para esta.
   - Estão os 5 na pasta "Vídeos prontos · horizontal com faixas" (https://drive.google.com/drive/folders/1OXrZxkBQMe9RUziAzuAu4JFV0FZhLitI): AD007, AD069, AD131, AD073 e AD147.
   - Continuam pendentes os 7 reels sem link de download (AD004, AD005, AD008, AD010, AD011_01, AD011_02 e AD013). O Pedro precisa enviar os arquivos ou o link do Drive.
+- **TikTok Shop (Tri[Mg], pedido avulso, 07/12):** fiz 2 imagens de 1600×1600 com fundo branco a partir do mockup oficial do Drive ("MKP BOTANIKA TRI MG ROTULO.png"), em `entregas/tiktok-shop/`:
+  - a principal, com o pote inteiro;
+  - uma só com o rótulo.
+  - Não usei a foto principal da Shopify porque o rótulo dela tem texto errado ("SUPLENENTO", "NÁC CHIDEN", "INGSEDIERTS"). Proposta: trocar essa foto na Shopify pelo mockup oficial (aguarda OK).
