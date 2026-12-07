@@ -192,3 +192,6 @@
   - Fonte: originais da biblioteca do Meta, em 720p. O Drive não baixa arquivos acima de 10 MB por aqui. Liberei no ambiente 3 servidores de vídeo do Meta (fbcdn).
   - Não subiram no Drive: o conector aceita até 10 MB por arquivo e estes têm de 10 a 34 MB. Foram enviados ao Pedro pelo chat. Os mp4 não estão no repo porque são pesados e o script refaz.
   - Sem link de download pelo Meta (reels): AD004, AD005, AD008, AD010, AD011_01, AD011_02 e AD013.
+- **Vídeos horizontais no Drive (07/12):** subiram pelo receptor do Apps Script (`scripts/drive/sobe-drive.sh`, o mesmo método de novembro, aceita até cerca de 36 MB), trazido da branch de novembro para esta.
+  - Estão os 5 na pasta "Vídeos prontos · horizontal com faixas" (https://drive.google.com/drive/folders/1OXrZxkBQMe9RUziAzuAu4JFV0FZhLitI): AD007, AD069, AD131, AD073 e AD147.
+  - Continuam pendentes os 7 reels sem link de download (AD004, AD005, AD008, AD010, AD011_01, AD011_02 e AD013). O Pedro precisa enviar os arquivos ou o link do Drive.
