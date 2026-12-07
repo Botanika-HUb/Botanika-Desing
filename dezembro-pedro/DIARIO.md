@@ -152,3 +152,8 @@
 ### 07/12 · Supreme conferido (print do Pedro)
 - Os 6 agendamentos estão feitos: Dia D 12/12, 5b 14/12, Natalina 16/12, 5b 22/12, Relâmpago 24/12, 5b 26/12 (todos 00h01). Pedi para conferir se cada um aponta para o tema certo (6, 8, 9 e "5b · OFICIAL + quiz corrigido").
 - Tarefa-mãe CRIATIVOS não fechou: a subtarefa "Gravar os vídeos da PMax" está aberta. Aguardando a decisão do Pedro.
+
+### 07/12 · CRIATIVOS da reunião de KPI fechada (OK do Pedro: "pode marcar a gravação e fecha a mãe")
+- "Gravar os vídeos da PMax" (da Mafe, mcp-1795720123074-6-14fc0): tirei a exigência de entrega e marquei feita. Nenhum material foi entregue.
+- Mãe "REUNIÃO DE KPI 26/11 · CRIATIVOS" (mcp-1795720123073-3-a18fc) marcada feita.
+- GitHub reconectado: push voltou a funcionar.
