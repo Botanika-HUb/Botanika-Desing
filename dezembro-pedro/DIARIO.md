@@ -143,3 +143,8 @@
 - Hoje: OTIMIZAÇÕES (A/B, seletores Ômega/TetraVit, remarketing, kits por problema) ficam com o outro chat. O Otávio sobe a PMax hoje.
 - UGCs fixas virou rotina, novo prazo 11/12.
 - Campanhas: só falta o Pedro agendar os temas no Supreme (Dia D entra 12/12 00h) e aprovar a ficha do Relâmpago.
+
+### 07/12 · PMax vídeos e checagem do Dia D
+- O Pedro marcou "Editar os vídeos da PMax" como feita sem material ("não recebi nada deles"). Nada novo da Mafe no Drive.
+- UGCs fixas: rotina de quinta e sexta, começa 10/12 (Anna Luiza 15/semana, Damaris 5/semana).
+- Checagem do Dia D na Shopify (só leitura): 24 descontos automáticos. Os kits terminam em 12/12 02:00Z, o frete grátis do Dia D está agendado (12/12 03:00Z → 14/12 02:59Z) e o brinde Vit C tem estoque 100 (não listado). O desconto do Dia D é criado pelo agendamento de 11/12 23h05.
