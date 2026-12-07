@@ -199,3 +199,10 @@
   - a principal, com o pote inteiro;
   - uma só com o rótulo.
   - Não usei a foto principal da Shopify porque o rótulo dela tem texto errado ("SUPLENENTO", "NÁC CHIDEN", "INGSEDIERTS"). Proposta: trocar essa foto na Shopify pelo mockup oficial (aguarda OK).
+- **Ajustes pedidos pelo Otávio (07/12):**
+  - AD007 (a moça que fala sussurrando): o volume subiu de -14 para -10 LUFS, com compressor e limitador. O pico ficou em -1,3 dBFS, sem estourar.
+  - AD073 (a moça com Hair e Ômega): agora tem a faixa do Ômega à esquerda e a do Hair à direita. Virou `yt-AD073-omega-hair-...`.
+  - Limão no Ômega (o Pedro achou esquisito): removi o limão e as gotas d'água das 3 imagens PMax do Ômega com o Higgsfield (Seedream), sem mexer no pote. A partir delas refiz as 2 faixas laterais, os 3 animados do Ômega e o horizontal AD069.
+  - Drive: todos os arquivos foram substituídos, e o receptor mandou as versões antigas para a lixeira.
+    - O AD073 antigo (`yt-AD073-omega-horizontal`, https://drive.google.com/file/d/12VxJz7WDiZUf2pLy8KZAucN0lTFXzPEK/view) continua na pasta, porque o conector não consegue apagá-lo. Falta o Pedro apagar.
+  - `sobe-drive.sh`: agora envia o tipo do arquivo (mime). Antes, JPG subia marcado como vídeo. Os 5 JPG do Ômega subiram de novo, já com o tipo certo.

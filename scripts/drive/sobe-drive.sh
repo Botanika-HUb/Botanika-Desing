@@ -15,10 +15,11 @@ done
 for f in "$@"; do
   size=$(stat -c%s "$f")
   if (( size > 36000000 )); then echo "ERRO: $f tem $((size/1000000)) MB (limite ~36 MB do Apps Script)"; falhas=$((falhas+1)); continue; fi
+  mime=$(file -b --mime-type "$f")
   tmp=$(mktemp); base64 -w0 "$f" > "$tmp"
   echo -n "subindo $(basename "$f") ($((size/1000000)) MB)... "
   # sem -X POST: o Apps Script responde 302 e o curl precisa seguir o redirecionamento com GET
-  resp=$(curl -sSL "$DRIVE_UPLOAD_URL?$(python3 -c 'import sys,urllib.parse as u; print(u.urlencode({k:v for k,v in [("token",sys.argv[1]),("name",sys.argv[2]),("replace",sys.argv[3]),("folder",sys.argv[4])] if v}))' "$DRIVE_UPLOAD_TOKEN" "$(basename "$f")" "$replace" "$folder")" \
+  resp=$(curl -sSL "$DRIVE_UPLOAD_URL?$(python3 -c 'import sys,urllib.parse as u; print(u.urlencode({k:v for k,v in [("token",sys.argv[1]),("name",sys.argv[2]),("replace",sys.argv[3]),("folder",sys.argv[4]),("mime",sys.argv[5])] if v}))' "$DRIVE_UPLOAD_TOKEN" "$(basename "$f")" "$replace" "$folder" "$mime")" \
        -H "Content-Type: text/plain" --data-binary @"$tmp") || resp="falha no curl"
   rm -f "$tmp"
   if [[ "$resp" == *'"ok":true'* ]]; then echo "$resp"; else echo "ERRO: ${resp:0:200}"; falhas=$((falhas+1)); fi
