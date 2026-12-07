@@ -157,3 +157,8 @@
 - "Gravar os vídeos da PMax" (da Mafe, mcp-1795720123074-6-14fc0): tirei a exigência de entrega e marquei feita. Nenhum material foi entregue.
 - Mãe "REUNIÃO DE KPI 26/11 · CRIATIVOS" (mcp-1795720123073-3-a18fc) marcada feita.
 - GitHub reconectado: push voltou a funcionar.
+
+### 07/12 · Checagem das UGCs agendada e modelo do pós-campanha do Dia D (OK do Pedro: "pode fazer os dois")
+- Agendamento "UGCs fixas · checar vídeos no Drive (10/12)" às 10h (trig_01GSsuT2vVzzmLactuYzNAd2): confere Anna Luiza (15) e Damaris (5) e prepara o aviso ao Vitor se faltar.
+- Modelo do pós-campanha: `entregas/diad-poscampanha.md` (resultado, faixas, top produtos, pagamento, checagem da operação, aprendizados; só números agregados).
+- Pedido do boleto no checkout foi cancelado pelo Pedro; nada tinha sido alterado (só leitura dos meios de pagamento).
