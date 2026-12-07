@@ -216,3 +216,4 @@
 - **TetraVit sem laranja (07/12, OK do Pedro):**
   - Removi a laranja com o Higgsfield (Seedream) e aproveitei só a área à direita do frasco. Assim o rótulo, com a correção do 430UI, ficou intacto.
   - Refiz as 2 faixas, os 3 animados, o AD147 e os 2 `yt-SHOP-tetra`. Tudo foi substituído no Drive.
+- **Fechamento (07/12, Pedro: "pode parar por aqui"):** não existe tarefa "YouTube Demand Gen" no Alliance. Com o OK do Pedro, registrei tudo como comentário, em nome do Vitor, na tarefa "Editar os vídeos do YouTube Shorts" (mcp-1796232621949-15-4fe88). Ela continua aberta, esperando a gravação da Mafe. Os 7 reels sem link ficaram de fora.
