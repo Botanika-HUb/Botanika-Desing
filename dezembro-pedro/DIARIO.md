@@ -255,4 +255,4 @@
 - Faixas de desconto vistas nos pedidos: 2 potes com 5% e 3 potes com 10%. O seletor de hoje é 1/2/3 e não tem opção de 5.
 - **Divergência:** a tarefa pede "escolha de 3 e 5 meses", mas não existe opção de 5. Falta confirmar quantos meses dura um pote antes de trocar o texto.
 - Preço do Ômega: R$ 163,12 até 02/12 e R$ 174,70 a partir de 03/12.
-- Achado: os 7 kits por problema já existem na Shopify como UNLISTED, criados por outro chat (Cabelo de Salão, Cabeça no Travesseiro, Corpo em Dia, Vitamina Completa, Treino que Rende, O Joelho Agradece, Energia o Dia Todo, Escolha das Clientes).
+- Achado: 8 kits por problema já existem na Shopify como UNLISTED, criados por outro chat (Cabelo de Salão, Cabeça no Travesseiro, Corpo em Dia, Vitamina Completa, Treino que Rende, O Joelho Agradece, Energia o Dia Todo, Escolha das Clientes).
