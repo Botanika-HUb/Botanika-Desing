@@ -136,3 +136,10 @@
 ### 06/12 · Natal Relâmpago concluídas no Alliance (OK do Pedro: "pode marcar as do relampago tambem")
 - Feitas: tema (mcp-1795709330895-24-bd1d4), oferta e frete (…-25-bb304), brinde (…-26-40ee4). As entregas já estavam registradas em 04/12.
 - Continua aberta a mãe "NATAL RELÂMPAGO · SITE E SHOPIFY" (26/12), que inclui a volta ao perpétuo.
+
+## 07/12
+### Revisão das tarefas (Alliance: 81 abertas do Pedro na Botanika, todas lidas)
+- Atrasadas: vídeos da PMax e a mãe CRIATIVOS (04/12), nota fiscal (06/12), seletor em meses Tri[Mg]/Hair (OTIMIZAÇÕES, outro chat).
+- Hoje: OTIMIZAÇÕES (A/B, seletores Ômega/TetraVit, remarketing, kits por problema) ficam com o outro chat. O Otávio sobe a PMax hoje.
+- UGCs fixas virou rotina, novo prazo 11/12.
+- Campanhas: só falta o Pedro agendar os temas no Supreme (Dia D entra 12/12 00h) e aprovar a ficha do Relâmpago.
