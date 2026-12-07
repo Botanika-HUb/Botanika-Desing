@@ -217,3 +217,19 @@
   - Removi a laranja com o Higgsfield (Seedream) e aproveitei só a área à direita do frasco. Assim o rótulo, com a correção do 430UI, ficou intacto.
   - Refiz as 2 faixas, os 3 animados, o AD147 e os 2 `yt-SHOP-tetra`. Tudo foi substituído no Drive.
 - **Fechamento (07/12, Pedro: "pode parar por aqui"):** não existe tarefa "YouTube Demand Gen" no Alliance. Com o OK do Pedro, registrei tudo como comentário, em nome do Vitor, na tarefa "Editar os vídeos do YouTube Shorts" (mcp-1796232621949-15-4fe88). Ela continua aberta, esperando a gravação da Mafe. Os 7 reels sem link ficaram de fora.
+
+### 07/12 · Nota fiscal e estáticos do remarketing
+- Alliance (OK do Pedro): "Nota fiscal de Pedro Lage" marcada como feita; a próxima ocorrência é 06/01.
+- **10 estáticos do remarketing** (pedido do Pedro: foco na dor e nos benefícios de cada produto, sem preço), em 1080×1350, salvos em `entregas/remarketing/`, com a planilha `copy-remarketing.csv` e a prévia `previa-remarketing.jpg`.
+  - Os roteiros do Otávio ainda não saíram (3 dias de atraso). Por isso a quantidade e os ângulos foram propostos por mim e aprovados pelo Pedro.
+  - Por produto: Hair 2, Tri[Mg] 2, e 1 de cada para Creatina, Sleep, Ômega, TetraVit, Flexia e Whey.
+  - Cada benefício foi conferido na página do produto na Shopify. Saíram:
+    - "redução do cansaço" no Tri[Mg], trocado por "apoia o metabolismo energético";
+    - a promessa de desempenho na Creatina, porque a página não tem texto;
+    - a dor no joelho na Flexia, porque a página diz que o produto não trata dor.
+  - Sleep e TetraVit: a IA embaralhou o texto do rótulo.
+    - No TetraVit, o rótulo dizia "D3 1000UI" ao lado da pílula "2.000 UI", e a vitamina A saiu como 450UI.
+    - Refiz as duas com o pote oficial do Drive (MKP ROTULO), colado sobre o fundo com `compor-pote-oficial.py`.
+    - A pílula do TetraVit virou "Vitamina D3 + K2" para não conflitar com o rótulo, que mostra 1000UI por gota.
+  - **Achado:** a foto principal do Sleep Inositol na Shopify também tem o rótulo embaralhado ("LAVANSA", "SURLARRITO", "Magnésits"), o mesmo problema do Tri[Mg]. Proposta: trocar pela foto oficial do Drive (aguarda OK).
+  - Ainda não subiu no Drive e a tarefa continua aberta no Alliance (aguarda OK).

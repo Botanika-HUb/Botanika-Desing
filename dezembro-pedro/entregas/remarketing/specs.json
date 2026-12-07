@@ -1,0 +1,306 @@
+{
+ "S": [
+  [
+   1,
+   "hair",
+   "HAIR BOTANIKA",
+   "soft blush pink",
+   "Cabelo quebradiço e unha fraca?",
+   [
+    "Biotina e zinco",
+    "Cisteína e metionina",
+    "1 cápsula ao dia"
+   ],
+   "Quero cuidar",
+   "small pink sparkles"
+  ],
+  [
+   2,
+   "hair",
+   "HAIR BOTANIKA",
+   "bright coral",
+   "Biotina sozinha não resolveu?",
+   [
+    "14 ativos em 1 cápsula",
+    "Cabelos, unhas e pele",
+    "Rende 60 dias"
+   ],
+   "Conheça o Hair",
+   "floating capsules"
+  ],
+  [
+   3,
+   "tri",
+   "TRI[MG] COMPLEX",
+   "soft lavender",
+   "Corpo tenso no fim do dia?",
+   [
+    "Contribui para o relaxamento muscular",
+    "3 formas de magnésio",
+    "Sem sabor, sem preparo"
+   ],
+   "Quero relaxar",
+   "soft moon and stars"
+  ],
+  [
+   4,
+   "tri",
+   "TRI[MG] COMPLEX",
+   "warm sunny yellow",
+   "Dia pesado e corpo sem disposição?",
+   [
+    "Apoia o metabolismo energético",
+    "232 mg de magnésio",
+    "2 cápsulas ao dia"
+   ],
+   "Comprar agora",
+   "small sun rays"
+  ],
+  [
+   5,
+   "crea",
+   "CREATINA + TAURATO",
+   "electric royal blue",
+   "Sua rotina de treino pede mais?",
+   [
+    "Creatina monohidratada",
+    "+ Magnésio taurato",
+    "2 em 1, sem sabor"
+   ],
+   "Comprar agora",
+   "white dynamic diagonal stripes"
+  ],
+  [
+   6,
+   "sleep",
+   "SLEEP INOSITOL",
+   "deep night navy",
+   "Deita e a mente não desacelera?",
+   [
+    "Auxilia na rotina do sono",
+    "Melatonina + magnésio",
+    "Sabor camomila e lavanda"
+   ],
+   "Quero meu ritual",
+   "crescent moon and small stars, a few lavender sprigs"
+  ],
+  [
+   7,
+   "omega",
+   "SUPER ÔMEGA 3 + COQ10",
+   "fresh ocean teal",
+   "Não come peixe com frequência?",
+   [
+    "2.124 mg de ômega 3",
+    "EPA e DHA + CoQ10",
+    "Saúde cardiovascular"
+   ],
+   "Comprar agora",
+   "soft water ripples and bubbles"
+  ],
+  [
+   8,
+   "tetra",
+   "TETRAVIT D",
+   "warm butter yellow",
+   "Pouco sol no dia a dia?",
+   [
+    "Vitamina D3 2.000 UI",
+    "A, D3, E e K2",
+    "2 gotas por dia"
+   ],
+   "Comprar agora",
+   "a simple stylized sun and small golden drops"
+  ],
+  [
+   9,
+   "flex",
+   "FLEXIA",
+   "fresh mint green",
+   "Suas articulações pedem atenção?",
+   [
+    "7 ativos em 1 fórmula",
+    "Glucosamina + condroitina",
+    "Colágeno tipo II"
+   ],
+   "Conheça a Flexia",
+   "simple motion lines"
+  ],
+  [
+   10,
+   "whey",
+   "WHEY BALANCE",
+   "warm cocoa brown",
+   "Difícil bater a proteína do dia?",
+   [
+    "23 g de proteína",
+    "+ Colágeno C-PURE®",
+    "Sem adição de açúcares"
+   ],
+   "Comprar agora",
+   "a few cocoa beans"
+  ]
+ ],
+ "requests": [
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "b5b38b52-e8b6-4575-a3b9-6740c70e0a59",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid soft blush pink background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"HAIR BOTANIKA\". Huge bold rounded sans-serif headline, high contrast: \"Cabelo quebradiço e unha fraca?\". Three rounded pill badges with small check icons: \"Biotina e zinco\", \"Cisteína e metionina\", \"1 cápsula ao dia\". Bottom rounded CTA button: \"Quero cuidar\". Decorative elements: small pink sparkles. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "b5b38b52-e8b6-4575-a3b9-6740c70e0a59",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid bright coral background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"HAIR BOTANIKA\". Huge bold rounded sans-serif headline, high contrast: \"Biotina sozinha não resolveu?\". Three rounded pill badges with small check icons: \"14 ativos em 1 cápsula\", \"Cabelos, unhas e pele\", \"Rende 60 dias\". Bottom rounded CTA button: \"Conheça o Hair\". Decorative elements: floating capsules. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "54467d06-7711-467c-a95d-8c105204cd63",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid soft lavender background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"TRI[MG] COMPLEX\". Huge bold rounded sans-serif headline, high contrast: \"Corpo tenso no fim do dia?\". Three rounded pill badges with small check icons: \"Contribui para o relaxamento muscular\", \"3 formas de magnésio\", \"Sem sabor, sem preparo\". Bottom rounded CTA button: \"Quero relaxar\". Decorative elements: soft moon and stars. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "54467d06-7711-467c-a95d-8c105204cd63",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid warm sunny yellow background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"TRI[MG] COMPLEX\". Huge bold rounded sans-serif headline, high contrast: \"Dia pesado e corpo sem disposição?\". Three rounded pill badges with small check icons: \"Apoia o metabolismo energético\", \"232 mg de magnésio\", \"2 cápsulas ao dia\". Bottom rounded CTA button: \"Comprar agora\". Decorative elements: small sun rays. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "cc8ee3bf-2c90-4274-bc11-1dec26315f0f",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid electric royal blue background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"CREATINA + TAURATO\". Huge bold rounded sans-serif headline, high contrast: \"Sua rotina de treino pede mais?\". Three rounded pill badges with small check icons: \"Creatina monohidratada\", \"+ Magnésio taurato\", \"2 em 1, sem sabor\". Bottom rounded CTA button: \"Comprar agora\". Decorative elements: white dynamic diagonal stripes. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "32d3fcd1-7cc2-4032-8848-d608d0225387",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid deep night navy background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"SLEEP INOSITOL\". Huge bold rounded sans-serif headline, high contrast: \"Deita e a mente não desacelera?\". Three rounded pill badges with small check icons: \"Auxilia na rotina do sono\", \"Melatonina + magnésio\", \"Sabor camomila e lavanda\". Bottom rounded CTA button: \"Quero meu ritual\". Decorative elements: crescent moon and small stars, a few lavender sprigs. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "76d3248d-bc7b-4645-b802-c9c449c1175e",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid fresh ocean teal background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"SUPER ÔMEGA 3 + COQ10\". Huge bold rounded sans-serif headline, high contrast: \"Não come peixe com frequência?\". Three rounded pill badges with small check icons: \"2.124 mg de ômega 3\", \"EPA e DHA + CoQ10\", \"Saúde cardiovascular\". Bottom rounded CTA button: \"Comprar agora\". Decorative elements: soft water ripples and bubbles. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "6a9aaa4e-4ddb-4972-acb6-aab99aaa4383",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid warm butter yellow background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"TETRAVIT D\". Huge bold rounded sans-serif headline, high contrast: \"Pouco sol no dia a dia?\". Three rounded pill badges with small check icons: \"Vitamina D3 2.000 UI\", \"A, D3, E e K2\", \"2 gotas por dia\". Bottom rounded CTA button: \"Comprar agora\". Decorative elements: a simple stylized sun and small golden drops. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "e86d5c77-44e4-4758-8205-096c4fece16b",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid fresh mint green background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"FLEXIA\". Huge bold rounded sans-serif headline, high contrast: \"Suas articulações pedem atenção?\". Three rounded pill badges with small check icons: \"7 ativos em 1 fórmula\", \"Glucosamina + condroitina\", \"Colágeno tipo II\". Bottom rounded CTA button: \"Conheça a Flexia\". Decorative elements: simple motion lines. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "quality": "high",
+    "resolution": "2k",
+    "medias": [
+     {
+      "value": "31a2ec14-05cf-4444-84ae-046c3f66bd65",
+      "role": "image_references"
+     }
+    ],
+    "prompt": "Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid warm cocoa brown background, clean playful graphic layout. The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent or change any label text. Product large in the lower half with a soft shadow. Top-left small rounded tag: \"WHEY BALANCE\". Huge bold rounded sans-serif headline, high contrast: \"Difícil bater a proteína do dia?\". Three rounded pill badges with small check icons: \"23 g de proteína\", \"+ Colágeno C-PURE®\", \"Sem adição de açúcares\". Bottom rounded CTA button: \"Comprar agora\". Decorative elements: a few cocoa beans. No people, no hands, no faces. No prices, no currency, no \"R$\", no discount. No other text. Correct Brazilian Portuguese spelling and accents."
+   }
+  }
+ ]
+}
