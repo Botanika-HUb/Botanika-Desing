@@ -182,3 +182,4 @@
 - Drive (OK do Pedro: "pode subir no drive"): pasta "YouTube Botanika — Demand Gen (dezembro)" https://drive.google.com/drive/folders/1JHalF4EOV1NFhAVYijZT2ESHZgjWeyya, ao lado da pasta do PMax.
   - "Vídeos animados": 12 arquivos.
   - "Faixas laterais 656x1080": 8 arquivos.
+- Logo YouTube 1200×1200 gerado a partir do texto (OK do Pedro): Inter ExtraBold, em duas versões, navy no branco e branco no navy, cada uma com cerca de 21 KB (limite de 150 KB). Salvo em `youtube-demandgen/logo-*.png` e na pasta do YouTube no Drive.
