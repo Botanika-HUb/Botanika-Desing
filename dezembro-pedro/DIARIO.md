@@ -183,3 +183,12 @@
   - "Vídeos animados": 12 arquivos.
   - "Faixas laterais 656x1080": 8 arquivos.
 - Logo YouTube 1200×1200 gerado a partir do texto (OK do Pedro): Inter ExtraBold, em duas versões, navy no branco e branco no navy, cada uma com cerca de 21 KB (limite de 150 KB). Salvo em `youtube-demandgen/logo-*.png` e na pasta do YouTube no Drive.
+- **Correção do logo** (o Pedro apontou que a logo em texto estava errada): usei a logo oficial da Shopify (`logo-c.png` e `logo-w.png`, guardadas em `youtube-demandgen/marca/`).
+  - Refeito o logo 1200×1200, em 2 versões de cerca de 50 KB.
+  - Os 12 animados foram renderizados de novo com a logo oficial.
+  - No Drive, as versões antigas foram para a lixeira e as novas subiram no lugar.
+- **Vídeos prontos no horizontal** (pedido do grupo: "os vídeos UGC com a imagem do produto na lateral, no formato horizontal"): `montar-horizontal.sh` monta faixa A | vídeo 608×1080 | faixa B, com o áudio original.
+  - Prontos: AD131 (Hair), AD007/MGTRI01 (Tri[Mg]), AD147 (TetraVit), AD073 e AD069 (Ômega).
+  - Fonte: originais da biblioteca do Meta, em 720p. O Drive não baixa arquivos acima de 10 MB por aqui. Liberei no ambiente 3 servidores de vídeo do Meta (fbcdn).
+  - Não subiram no Drive: o conector aceita até 10 MB por arquivo e estes têm de 10 a 34 MB. Foram enviados ao Pedro pelo chat. Os mp4 não estão no repo porque são pesados e o script refaz.
+  - Sem link de download pelo Meta (reels): AD004, AD005, AD008, AD010, AD011_01, AD011_02 e AD013.

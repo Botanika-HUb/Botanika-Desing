@@ -34,6 +34,9 @@ def word(text, s, fill=NAVY, w='x'):
     f = font(w, s); l, t, r, b = f.getbbox(text)
     im = Image.new('RGBA', (r - l + 8, b - t + 8), (0, 0, 0, 0)); ImageDraw.Draw(im).text((4 - l, 4 - t), text, font=f, fill=fill); return im
 
+LOGO = Image.open(os.path.join(D, 'marca', 'logo-c.png')).convert('RGBA')  # logo oficial (Shopify)
+def logo(h): return LOGO.resize((round(LOGO.width * h / LOGO.height), h), Image.LANCZOS)
+
 def ease(x): x = max(0., min(1., x)); return 1 - (1 - x) ** 3
 def fadein(t, t0, d=.6): return ease((t - t0) / d)
 
@@ -70,11 +73,11 @@ def render(pk, fk, preview=False):
             if fk == 'vertical': dm.line((0, k, 1079, k), fill=v); dm.line((0, 1079 - k, 1079, 1079 - k), fill=v)
             else: dm.line((k, 0, k, 1079), fill=v)
         MASK = m
-    logo_s = word('Botanika', 64 if fk != 'quadrado' else 52)
+    logo_s = logo(56 if fk != 'quadrado' else 46)
     nome = word(p['nome'], 58 if fk == 'vertical' else 50, w='b')
     l1 = pill(p['l1'], 40 if fk == 'vertical' else 34)
     l2 = pill(p['l2'], 40 if fk == 'vertical' else 34, fg=NAVY, bg=CREAM) if p['l2'] else None
-    end_logo = word('Botanika', 120 if fk != 'quadrado' else 96)
+    end_logo = logo(100 if fk != 'quadrado' else 80)
     end_nome = word(p['nome'], 52 if fk != 'quadrado' else 42, w='b')
 
     if fk == 'vertical':
