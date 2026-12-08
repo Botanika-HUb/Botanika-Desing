@@ -264,3 +264,14 @@
 - Protocolo 30/60/90 (10/12): depende dos kits (outro chat).
 - Logística corte e prazos (11/12): pode adiantar, mas falta o contato da logística.
 - Shorts (11/12): aguarda gravações da Mafe. UGC fixas: rotina de quinta e sexta.
+
+## 08/12
+
+### 08/12 · Cupom ANOVA10 (Nova Saúde)
+- Pedido do Pedro: ativar o ANOVA10, com fim em 11/12 às 23h59.
+- Conferência na Shopify: o cupom já existe e já está **ativo**. Nada foi criado nem alterado.
+  - 10% no site todo, de 01/12 00h até 12/12 00h (horário de Brasília), sem mínimo.
+  - Sem limite de uso por cliente.
+  - Combina com descontos no pedido e com frete; não combina com descontos em produto.
+  - 99 usos até agora.
+- A minha primeira busca não achou o cupom (o título é só "ANOVA10", sem o prefixo [NOVA SAÚDE]). Daqui pra frente, confiro pelo código exato antes de dizer que um cupom não existe.
