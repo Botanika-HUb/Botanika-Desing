@@ -275,3 +275,10 @@
   - Combina com descontos no pedido e com frete; não combina com descontos em produto.
   - 99 usos até agora.
 - A minha primeira busca não achou o cupom (o título é só "ANOVA10", sem o prefixo [NOVA SAÚDE]). Daqui pra frente, confiro pelo código exato antes de dizer que um cupom não existe.
+
+### 09/12 · Links com UTM para o Instagram (pedido do social media)
+- A árvore de links (social.botanikabrasil.com.br) não abre nesta sessão: a rede bloqueia o host. Para corrigir o link de kits da bio, preciso de um print da árvore ou de saber em qual ferramenta ela é feita.
+- Rascunho dos 29 links (17 produtos e 12 kits), com versão para stories e para destaques, em `dezembro-pedro/utm-social/links-utm-instagram.csv`. Os endereços foram conferidos na Shopify.
+- Padrão proposto: `utm_source=ig`, `utm_medium=social`, `utm_campaign=perpetuo` (trocar pelo nome da campanha nas ações), `utm_content` = stories, destaque ou link_in_bio, e `utm_term` = produto.
+- Os kits 22 a 29 estão ocultos na loja e aguardam a aprovação do Vitor.
+- Aguarda a resposta do social media às 5 perguntas e o retorno do Pedro.
