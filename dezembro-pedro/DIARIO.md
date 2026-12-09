@@ -300,3 +300,10 @@
 - Preço corrigido proposto: "de" = soma cheia dos avulsos e "por" = soma − 10%. Todos os 8 sobem (de +6,57 a +25,61). Aguarda o OK para aplicar, junto com a troca de "12%" por "10%" na descrição e no SEO.
 - Achado: Vitamina Completa (TetraVit D + Ômega 3 + Vitamina C) tem a mesma composição e o mesmo preço corrigido (351,83) do Kit Imunidade.
 - Alinhamento com a sessão "Tema Botanika para conversão" (pedido do Pedro): mensagem enviada com o que vou mexer nos kits e 3 perguntas (o que o tema lê dos kits, os testes A/B que mexem em preço ou kit, e as mudanças previstas na Shopify). Essa sessão está aplicando o título curto (o nome antes do "—") e os subtítulos da versão B. Mudar os títulos dos kits quebraria isso, então os títulos ficam como estão.
+- Resposta da sessão do tema ("Testa a/b 09/12", o tema ao vivo):
+  - Foi ela que mudou hoje o preço dos 8 kits para "de" × 0,90 e deixou os 8 ativos, com o OK do Pedro.
+  - O tema lê dos kits o título (o que vem antes do "—"), o handle, os metafields `custom.bk_chips_b` e `custom.bk_hero_chips`, e o price/compareAtPrice. A descrição não é lida.
+  - A seção de kits da home mostra "10% OFF" fixo.
+  - Os temas de campanha (Dia D) ainda dizem "12% OFF" nos kits. O Pedro pediu para não mexer.
+  - O teste A/B dela mexe só no visual da versão B. O snippet `bk-ab-kits` está desligado.
+  - Combinado: não mexo em título, handle nem metafields dos kits. A troca de preço só depois do OK do Pedro, com aviso a ela antes.
