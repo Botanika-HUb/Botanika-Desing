@@ -337,3 +337,6 @@
 - **Ponto de frete:** com a composição corrigida, os preços ficam assim: 30 dias = 203,50 − 10% = 183,15; 60 dias = 298,30 − 15% = 253,56; 90 dias = 501,80 − 18% = 411,48. O de 60 fica abaixo de R$ 349 e, pela regra atual, não tem frete grátis, enquanto o de 30 tem. Falta o Vitor confirmar o frete nas três durações.
 - O Vídeo 3 fala de % de desconto: a ser decidido se os anúncios podem mostrar % (a regra é não mostrar preço).
 - Os pontos regulatórios levantados pelo Otávio continuam com o responsável técnico.
+
+### 09/12 · Mensagem única para o grupo "Gestão de Tráfego | Alliance"
+- Juntei kits (8, composição, de/por, links) + correções dos roteiros do Dr. William + pergunta de frete ao Vitor em `entregas/msg-grupo-trafego-kits-protocolo.txt`. Pedro cola no grupo (não enviei nada).
