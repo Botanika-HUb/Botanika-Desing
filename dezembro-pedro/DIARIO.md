@@ -330,3 +330,10 @@
   - Entrega del-1796839555511 registrada para a Sarah Brito, em nome do Vitor.
   - A tarefa "Criar o cupom do direct" está **feita**. A próxima é "Programar os fluxos com a copy e o cupom e testar", da Sarah, com prazo em 15/12.
 - Ainda em aberto: o DIRECT10 durante o Dia D (pausar ou deixar valendo).
+
+### 09/12 · Conferência dos roteiros do Dr. William (PDF do Otávio, só leitura)
+- **Divergência 1, quantidade de potes:** pela Shopify, o Hair tem 60 cápsulas e se toma 1 por dia, então rende 60 dias. O Tri[Mg] tem 60 cápsulas e se toma 2 por dia, então rende 30 dias. O Vídeo 3 diz "30 dias = 1 pote de cada; 60 = 2 de cada; 90 = 3 de cada". Correção proposta: 30 dias = 1 Hair + 1 Tri; 60 dias = 1 Hair + 2 Tri; 90 dias = 2 Hair + 3 Tri. Vale também para a tarefa do protocolo na Shopify (10/12).
+- **Divergência 2:** o Vídeo 2 diz "O Hair reúne quatro nutrientes", mas o Hair tem 14 ativos. Correção: "entre os 14 ativos do Hair estão...".
+- **Ponto de frete:** com a composição corrigida, os preços ficam assim: 30 dias = 203,50 − 10% = 183,15; 60 dias = 298,30 − 15% = 253,56; 90 dias = 501,80 − 18% = 411,48. O de 60 fica abaixo de R$ 349 e, pela regra atual, não tem frete grátis, enquanto o de 30 tem. Falta o Vitor confirmar o frete nas três durações.
+- O Vídeo 3 fala de % de desconto: a ser decidido se os anúncios podem mostrar % (a regra é não mostrar preço).
+- Os pontos regulatórios levantados pelo Otávio continuam com o responsável técnico.
