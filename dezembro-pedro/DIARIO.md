@@ -286,3 +286,11 @@
 ### 09/12 · Rascunho do pedido de anúncios dos kits (OK do Pedro: "pode seguir com o 2")
 - Rascunho em `dezembro-pedro/entregas/briefing-anuncios-kits.md`. Não foi enviado ao Otávio: aguarda a revisão do Pedro e a aprovação dos kits pelo Vitor.
 - **Achado:** os 8 kits por problema agora estão com status **ATIVO** na Shopify. De manhã ainda estavam ocultos (UNLISTED). O texto de cada página diz "12% de desconto sobre a soma dos produtos avulsos", e os preços mudaram em relação a 07/12. A tarefa "Definir composição e preço" continua aberta no Alliance. Falta confirmar se o Vitor já aprovou.
+
+### 09/12 · Conferência dos 8 kits novos (só leitura; o Pedro ativou e baixou o desconto)
+- Todos os 8 estão ativos e no site desde 09/12 às 12h01. Cada um tem SEO e só 1 foto.
+- **Preço:** todos custam exatamente 10% menos que o preço "de". Só que o "de" fica abaixo da soma dos produtos avulsos, então o desconto real sobre a soma varia de 11,8% (Treino que Rende) a 17,1% (Escolha das Clientes). O texto da página e o SEO dizem "12% sobre a soma dos produtos avulsos", e isso não bate com nenhum dos dois cálculos.
+- **Estoque:** Ômega 3 e Vitamina C têm só 22 unidades. Cinco kits não controlam estoque e não têm componentes vinculados, então podem vender sem ter produto. Cabelo de Salão (22) e Escolha das Clientes (393) controlam estoque e vendem mesmo zerados.
+- **Coleções:** nenhum dos 8 está em "Combos e Kits" nem em "Kits com Desconto". Aparecem só nas coleções gerais.
+- Os cupons de site todo (ANOVA10, BOTANIKA, influenciadoras) também valem nos kits.
+- Aguarda o Pedro dizer qual é o % certo antes de propor a correção.
