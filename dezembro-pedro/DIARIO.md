@@ -318,3 +318,4 @@
   - Escolha das Clientes 330,20 → 297,18
 - O tema do Dia D continua com "12% OFF" nos kits, a pedido do Pedro.
 - Pendente: a descrição e o SEO dos 8 ainda dizem "12%" (aguarda OK), a ligação do estoque pelo Pedro no Shopify Bundles e a decisão sobre Vitamina Completa vs. Kit Imunidade.
+- **Textos dos kits corrigidos (OK do Pedro: "pode trocar os textos"):** na descrição e no SEO dos 8 kits, troquei "12%" por "10%", sem nenhum erro. Título, handle e metafields não foram mexidos.
