@@ -319,3 +319,10 @@
 - O tema do Dia D continua com "12% OFF" nos kits, a pedido do Pedro.
 - Pendente: a descrição e o SEO dos 8 ainda dizem "12%" (aguarda OK), a ligação do estoque pelo Pedro no Shopify Bundles e a decisão sobre Vitamina Completa vs. Kit Imunidade.
 - **Textos dos kits corrigidos (OK do Pedro: "pode trocar os textos"):** na descrição e no SEO dos 8 kits, troquei "12%" por "10%", sem nenhum erro. Título, handle e metafields não foram mexidos.
+
+### 09/12 · Cupom do direct criado (OK do Pedro: "pode criar o direct 10")
+- Antes de criar, confirmei pelo código exato que DIRECT10 não existia.
+- Criado: "[DIRECT] DIRECT10 — 10% site todo (ManyChat)", id 1606439043304, **ativo**.
+  - 10% no site todo, 1 uso por cliente, combina só com frete. Vale desde 09/12 às 15h, **sem data de fim**.
+- Ponto de atenção: sem data de fim, o cupom fica ativo durante o Dia D (12/12 e 13/12). Os outros cupons gerais terminam em 12/12 00h. Aguarda decisão do Pedro.
+- Alliance: a entrega e o fechamento da tarefa "Criar o cupom do direct" aguardam o OK do Pedro. A Sarah depende do cupom para programar os fluxos.
