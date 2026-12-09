@@ -294,3 +294,9 @@
 - **Coleções:** nenhum dos 8 está em "Combos e Kits" nem em "Kits com Desconto". Aparecem só nas coleções gerais.
 - Os cupons de site todo (ANOVA10, BOTANIKA, influenciadoras) também valem nos kits.
 - Aguarda o Pedro dizer qual é o % certo antes de propor a correção.
+
+### 09/12 · Kits: correção de preço e estoque (Pedro: "10% sobre a soma do valor cheio" e "pode ligar o estoque")
+- Ligar o estoque: **bloqueado pela integração**. Criar um bundle por aqui faria o conector virar dono do produto e travaria o produto no admin. Tem que ser feito pelo Pedro no app **Shopify Bundles**, no admin. Nada foi alterado.
+- Preço corrigido proposto: "de" = soma cheia dos avulsos e "por" = soma − 10%. Todos os 8 sobem (de +6,57 a +25,61). Aguarda o OK para aplicar, junto com a troca de "12%" por "10%" na descrição e no SEO.
+- Achado: Vitamina Completa (TetraVit D + Ômega 3 + Vitamina C) tem a mesma composição e o mesmo preço corrigido (351,83) do Kit Imunidade.
+- Alinhamento com a sessão "Tema Botanika para conversão" (pedido do Pedro): mensagem enviada com o que vou mexer nos kits e 3 perguntas (o que o tema lê dos kits, os testes A/B que mexem em preço ou kit, e as mudanças previstas na Shopify). Essa sessão está aplicando o título curto (o nome antes do "—") e os subtítulos da versão B. Mudar os títulos dos kits quebraria isso, então os títulos ficam como estão.
