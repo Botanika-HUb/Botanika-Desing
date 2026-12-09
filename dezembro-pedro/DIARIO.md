@@ -326,3 +326,7 @@
   - 10% no site todo, 1 uso por cliente, combina só com frete. Vale desde 09/12 às 15h, **sem data de fim**.
 - Ponto de atenção: sem data de fim, o cupom fica ativo durante o Dia D (12/12 e 13/12). Os outros cupons gerais terminam em 12/12 00h. Aguarda decisão do Pedro.
 - Alliance: a entrega e o fechamento da tarefa "Criar o cupom do direct" aguardam o OK do Pedro. A Sarah depende do cupom para programar os fluxos.
+- Alliance (OK do Pedro: "pode concluir a tarefa"):
+  - Entrega del-1796839555511 registrada para a Sarah Brito, em nome do Vitor.
+  - A tarefa "Criar o cupom do direct" está **feita**. A próxima é "Programar os fluxos com a copy e o cupom e testar", da Sarah, com prazo em 15/12.
+- Ainda em aberto: o DIRECT10 durante o Dia D (pausar ou deixar valendo).
