@@ -307,3 +307,14 @@
   - Os temas de campanha (Dia D) ainda dizem "12% OFF" nos kits. O Pedro pediu para não mexer.
   - O teste A/B dela mexe só no visual da versão B. O snippet `bk-ab-kits` está desligado.
   - Combinado: não mexo em título, handle nem metafields dos kits. A troca de preço só depois do OK do Pedro, com aviso a ela antes.
+- **Preços aplicados (OK do Pedro: "pode aplicar os preços, deixa o dia d como está"), com aviso prévio à sessão do tema.** Os 8 kits têm agora "de" = soma cheia dos avulsos e "por" = soma − 10%, sem nenhum erro (os 3 sabores do Treino que Rende também). Valores (de → por):
+  - Cabelo de Salão 293,02 → 263,72
+  - Cabeça no Travesseiro 341,20 → 307,08
+  - Corpo em Dia 396,20 → 356,58
+  - Vitamina Completa 390,92 → 351,83
+  - Treino que Rende 370,40 → 333,36
+  - O Joelho Agradece 371,30 → 334,17
+  - Energia o Dia Todo 296,10 → 266,49
+  - Escolha das Clientes 330,20 → 297,18
+- O tema do Dia D continua com "12% OFF" nos kits, a pedido do Pedro.
+- Pendente: a descrição e o SEO dos 8 ainda dizem "12%" (aguarda OK), a ligação do estoque pelo Pedro no Shopify Bundles e a decisão sobre Vitamina Completa vs. Kit Imunidade.
