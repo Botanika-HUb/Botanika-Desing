@@ -282,3 +282,7 @@
 - Padrão proposto: `utm_source=ig`, `utm_medium=social`, `utm_campaign=perpetuo` (trocar pelo nome da campanha nas ações), `utm_content` = stories, destaque ou link_in_bio, e `utm_term` = produto.
 - Os kits 22 a 29 estão ocultos na loja e aguardam a aprovação do Vitor.
 - Aguarda a resposta do social media às 5 perguntas e o retorno do Pedro.
+
+### 09/12 · Rascunho do pedido de anúncios dos kits (OK do Pedro: "pode seguir com o 2")
+- Rascunho em `dezembro-pedro/entregas/briefing-anuncios-kits.md`. Não foi enviado ao Otávio: aguarda a revisão do Pedro e a aprovação dos kits pelo Vitor.
+- **Achado:** os 8 kits por problema agora estão com status **ATIVO** na Shopify. De manhã ainda estavam ocultos (UNLISTED). O texto de cada página diz "12% de desconto sobre a soma dos produtos avulsos", e os preços mudaram em relação a 07/12. A tarefa "Definir composição e preço" continua aberta no Alliance. Falta confirmar se o Vitor já aprovou.
