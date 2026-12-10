@@ -353,3 +353,10 @@
 - Alliance: 47 de 49 tarefas feitas; abertas só "Reverter ao perpétuo" (14/12 12h) e "Pós-campanha" (15/12). Ficha v3 NÃO aprovada para execução; fim na ficha 13/12 20h × Shopify 23h59 (decisão do Pedro em 02/12).
 - OK: frete grátis agendado 12/12 00h → 13/12 23h59; 22 kits de potes e 16 cupons perpétuos terminam 12/12 00h; brinde Vit C (variante 68232738963688) estoque 100, DENY; agendamentos 11/12 23h05 (4 faixas), 12/12 00h05 (influenciadoras 2% + testes), 14/12 00h05 (saída) ativos.
 - Problemas: (1) DIRECT10 sem fim → vale no Dia D e ganha da faixa de 8% (10%). (2) Cupons de influenciadora criados depois de 02/12 (JULIANAROSA, 07/12) podem ficar fora da troca para 2%; NUTRIMICHELLE está a 15%. (3) Super Vitamina C com estoque 0 e Ômega 3 com 12; Kit Imunidade e Protocolos Dermocapilar/Imunidade vendem sem estoque (CONTINUE). (4) Kits Imunidade, Whey+Creatina, Sono e Completo já estão 10% abaixo do "de" e ainda entram nas faixas (10–15%) → passam de 15% no total. Kit Imunidade mudou de 382,41 para 351,83 (não fui eu). (5) Kits renomeados para "Protocolo …" (não fui eu). (6) Tema no ar é o "Testa a/b 09/12"; troca pelo Supreme não dá para conferir pela API; a saída de 14/12 volta ao 5b, não ao tema do teste.
+
+### 10/12 · Correções 1, 2 e 4 do Dia D (OK do Pedro)
+- Sessão do tema avisada antes (send_message), com as perguntas sobre os nomes "Protocolo …", o preço do Kit Imunidade e o Supreme.
+- 1) DIRECT10 (1606439043304): endsAt 2026-12-12T03:00:00Z (conferido). Volta pelos agendamentos: 14/12 até 16/12 00h, 22/12 até 24/12 00h, 26/12 sem fim (mesma regra dos cupons perpétuos).
+- 2) Agendamento das faixas (11/12 23h05) sem os kits Imunidade, Whey+Creatina+Taurato, Sono e Completo; teste de 12/12 ajustado (kit sem faixa).
+- 4) Influenciadoras: os agendamentos de abertura (12/12, 16/12, 24/12) levantam TODOS os cupons de creator (inclusive novos como JULIANAROSA e o NUTRIMICHELLE 15%), salvam o % original em entregas/influenciadoras-pct-original.csv e vão a 2%; as saídas (14/12, 22/12, 26/12) voltam cada um ao % original.
+- Ainda em aberto: estoque da Vit C (0) e do Ômega 3 (12) com o Vitor.
