@@ -340,3 +340,11 @@
 
 ### 09/12 · Mensagem única para o grupo "Gestão de Tráfego | Alliance"
 - Juntei kits (8, composição, de/por, links) + correções dos roteiros do Dr. William + pergunta de frete ao Vitor em `entregas/msg-grupo-trafego-kits-protocolo.txt`. Pedro cola no grupo (não enviei nada).
+
+### 10/12 · Checagem dos vídeos das UGCs fixas (rotina, tarefa rec-1796479709079-3x5tb)
+| Creator | Esperado/semana | Chegou desde 07/12 | Pasta |
+|---|---|---|---|
+| Anna Luiza | 15 | 0 | https://drive.google.com/drive/folders/1DrlXzOoHgDAlYJMKJ7KL1uv2in42_OdC |
+| Damaris | 5 | 0 | https://drive.google.com/drive/folders/1zCeuVN-1Sydd_t6EAma1XOim-n7cRh4S |
+- As pastas estão sem arquivo novo (última mudança em 25/11). Na busca por vídeos criados desde 07/12 só apareceram as pastas Naiana França e Victoria Miranda (em "Anúncios Influencers [Tráfego]/Dezembro") e os GAD do YouTube; nada das UGCs fixas.
+- Aviso para o Vitor entregue ao Pedro (precisa sair hoje). Nada enviado por mim.
