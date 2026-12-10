@@ -348,3 +348,8 @@
 | Damaris | 5 | 0 | https://drive.google.com/drive/folders/1zCeuVN-1Sydd_t6EAma1XOim-n7cRh4S |
 - As pastas estão sem arquivo novo (última mudança em 25/11). Na busca por vídeos criados desde 07/12 só apareceram as pastas Naiana França e Victoria Miranda (em "Anúncios Influencers [Tráfego]/Dezembro") e os GAD do YouTube; nada das UGCs fixas.
 - Aviso para o Vitor entregue ao Pedro (precisa sair hoje). Nada enviado por mim.
+
+### 10/12 · Conferência do Dia D (só leitura)
+- Alliance: 47 de 49 tarefas feitas; abertas só "Reverter ao perpétuo" (14/12 12h) e "Pós-campanha" (15/12). Ficha v3 NÃO aprovada para execução; fim na ficha 13/12 20h × Shopify 23h59 (decisão do Pedro em 02/12).
+- OK: frete grátis agendado 12/12 00h → 13/12 23h59; 22 kits de potes e 16 cupons perpétuos terminam 12/12 00h; brinde Vit C (variante 68232738963688) estoque 100, DENY; agendamentos 11/12 23h05 (4 faixas), 12/12 00h05 (influenciadoras 2% + testes), 14/12 00h05 (saída) ativos.
+- Problemas: (1) DIRECT10 sem fim → vale no Dia D e ganha da faixa de 8% (10%). (2) Cupons de influenciadora criados depois de 02/12 (JULIANAROSA, 07/12) podem ficar fora da troca para 2%; NUTRIMICHELLE está a 15%. (3) Super Vitamina C com estoque 0 e Ômega 3 com 12; Kit Imunidade e Protocolos Dermocapilar/Imunidade vendem sem estoque (CONTINUE). (4) Kits Imunidade, Whey+Creatina, Sono e Completo já estão 10% abaixo do "de" e ainda entram nas faixas (10–15%) → passam de 15% no total. Kit Imunidade mudou de 382,41 para 351,83 (não fui eu). (5) Kits renomeados para "Protocolo …" (não fui eu). (6) Tema no ar é o "Testa a/b 09/12"; troca pelo Supreme não dá para conferir pela API; a saída de 14/12 volta ao 5b, não ao tema do teste.
