@@ -438,3 +438,13 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Tema v2 (169637740776): contagem 12/12 00h → 13/12 23h59:59, "últimas horas" 13/12 20h, brinde ≥ R$ 550 (variante 68232738963688), banners v2. ✅
 - Brinde "Vitamina C · Brinde": R$ 0,00, 100 un, DENY, UNLISTED. ✅
 - Pendente Pedro: Supreme de 12/12 00h01 apontava para o "6 · DIA D (base Cyber)" antigo (fala em frete grátis); tem que ser o "6 · DIA D v2".
+
+### 11/12 16h34 · Dia D: frete grátis acima de R$ 249 (mensagem do Vitor, OK do Pedro)
+| Onde | Feito |
+|---|---|
+| Shopify | desconto automático "[DIA D 12/12] Frete grátis acima de R$ 249" (1607056589032), 12/12 00h → 13/12 23h59:59, SCHEDULED |
+| Tema DIA D v2 | mínimo do carrinho 349→249 (settings), hero e rotinas 24900, textos "R$349"→"R$ 249" (bk-pv-1111), tarja/gate/PDP com "frete grátis acima de R$ 249". Commit 2e2fd6e |
+| Copy | CSV e planilha copy-dia-d com "frete grátis acima de R$ 249" |
+| Artes | sem mudança (arte não leva R$) |
+| Gatilho 00h05 | testes ajustados para 249 |
+| Pendente | ficha da oferta (Vitor): frete 249 e fim 23h59 |
