@@ -14,8 +14,8 @@ DIAD=[
 ('creatina','lime green','DIA D BOTANIKA','Força que vira rotina',['Creatina + magnésio taurato','Até 15% OFF no Dia D','Só 12 e 13/12'],'Aproveitar o Dia D','navy lightning bolts'),
 ('kit','deep navy blue','DIA D BOTANIKA','Fim de ano sem descuidar da imunidade',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Só 12 e 13/12'],'Montar meu kit','coral and lime confetti'),
 ('omega','royal blue','DIA D BOTANIKA','O Dia D dura só 2 dias',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Sábado 12 e domingo 13/12'],'Aproveitar agora','a big lime calendar icon'),
-('hair','bright coral red','ÚLTIMA CHANCE','Acaba hoje às 20h',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Último dia do Dia D'],'Comprar antes que acabe','a big navy clock icon'),
-('flexia','deep navy blue','ÚLTIMA CHANCE','Últimas horas do Dia D',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Termina hoje, 13/12, às 20h'],'Garantir agora','a lime hourglass and sparkles'),
+('hair','bright coral red','ÚLTIMA CHANCE','Acaba hoje às 23h59',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Último dia do Dia D'],'Comprar antes que acabe','a big navy clock icon'),
+('flexia','deep navy blue','ÚLTIMA CHANCE','Últimas horas do Dia D',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Termina hoje, 13/12, às 23h59'],'Garantir agora','a lime hourglass and sparkles'),
 ]
 NAT=[
 ('hair','deep Christmas red','SEMANA NATALINA','Cabelo sem brilho no fim do ano?',['7% OFF a partir de 1 pote',FG,'De 16 a 21/12'],'Aproveitar agora','gold sparkles and a gift bow'),

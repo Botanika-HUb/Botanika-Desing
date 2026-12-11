@@ -426,3 +426,10 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 | Frete | nenhum frete grátis de Dia D; mínimo da loja 349 ✅ |
 | Cupons | perpétuos terminam 12/12 00h; influenciadoras 2% às 00h05 ✅ |
 | Estoque | Ômega 11 un (DENY) mas kits com Ômega vendem sem estoque; Vit C −1 (CONTINUE) ⚠️ |
+
+### 11/12 · Decisões do Pedro (auditoria Dia D)
+| # | Decisão | Feito |
+|---|---|---|
+| 1 | Fim **13/12 23h59** (ficha v4 diz 20h → Vitor corrige a ficha) | estáticos 09/10 voltaram para 23h59 (Drive, --replace), planilha e CSV 23h59, entrega e comentário no Alliance. Faixas (gatilho 23h05) e tema já estavam em 23h59 |
+| 2 | Kits ficam com 10% (sem faixa extra) | nada a fazer |
+| 3 | Vender sem estoque | Super Ômega 3 + CoQ10 → inventoryPolicy CONTINUE (11 un). Sessão do tema avisada |
