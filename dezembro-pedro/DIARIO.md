@@ -362,3 +362,8 @@
 - Ainda em aberto: estoque da Vit C (0) e do Ômega 3 (12) com o Vitor.
 - Resposta da sessão do tema (10/12): não renomeou os kits nem mudou o preço do Kit Imunidade; não agendou nada no Supreme. Teste A/B ligado no tema "Testa a/b 09/12" (169542385896) desde 11/12 00h, pausa automática 12/12 00h → 14/12 00h; só volta se esse tema for o publicado em 14/12 (se voltar o 5b, o teste para).
 - Supreme (print do Pedro, 10/12): Dia D 12/12 00h01 · 5b 14/12 · Natalina 16/12 · 5b 22/12 · Relâmpago 24/12 · 5b 26/12, todos 00h01. As 3 voltas vão para o 5b, não para o "Testa a/b 09/12" (o teste A/B para em 14/12). Aguarda decisão do Pedro.
+
+### 11/12 — Supreme reagendado + Super Vitamina C sem estoque
+- Supreme: Pedro apagou tudo e agendou só Dia D (tema "6 · DIA D (base Cyber)", 12/12 00h01) e a volta ao padrão em 14/12 00h01. Natalina e Relâmpago ficam para depois.
+- Trigger de saída 14/12 (trig_01H7uY3XWtKztfgMKCNPLPAr) ajustado: espera no ar o "Testa a/b 09/12" (169542385896); se estiver o 5b ou ainda o Dia D, só avisa o Pedro. Lembra de agendar Natalina (16/12) e a volta de 22/12.
+- Super Vitamina C (variante 48115368460520): inventoryPolicy DENY → CONTINUE, com OK do Pedro. Estoque 0, preço 89,52 inalterado. Sessão do tema avisada antes. Pedidos vão deixar o estoque negativo: precisa repor com Vitor/Gabriel.
