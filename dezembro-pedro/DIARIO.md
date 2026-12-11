@@ -448,3 +448,9 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 | Artes | sem mudança (arte não leva R$) |
 | Gatilho 00h05 | testes ajustados para 249 |
 | Pendente | ficha da oferta (Vitor): frete 249 e fim 23h59 |
+
+### 11/12 — Variações de ads com o frete 249
+- 4 estáticos novos gerados (Higgsfield, 4:5) com o frete como gancho; arte sem R$, mínimo só na copy.
+- Subidos na pasta Dia D do Drive: AD263 Hair, AD264 Whey, AD265 Kit (LOJA), AD266 Tri[Mg] (ângulo FRETE-GRATIS).
+- Planilha copy-dia-d: linhas 12–15 (Peças 11–14) com "frete grátis acima de R$ 249" no texto principal.
+- Arquivos locais: entregas/refacao-sem-preco/dia-d-frete/.

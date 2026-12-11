@@ -17,6 +17,12 @@ DIAD=[
 ('hair','bright coral red','ÚLTIMA CHANCE','Acaba hoje às 23h59',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Último dia do Dia D'],'Comprar antes que acabe','a big navy clock icon'),
 ('flexia','deep navy blue','ÚLTIMA CHANCE','Últimas horas do Dia D',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Termina hoje, 13/12, às 23h59'],'Garantir agora','a lime hourglass and sparkles'),
 ]
+DIADFRETE=[
+('hair','deep navy blue','DIA D BOTANIKA','Frete grátis no Dia D',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Só 12 e 13/12'],'Garantir o meu','gold sparkles and a small delivery truck icon'),
+('whey','royal blue','DIA D BOTANIKA','Seu whey com frete grátis',['Até 15% OFF no Dia D','Frete grátis no Dia D','Só 12 e 13/12'],'Aproveitar o Dia D','a small delivery truck icon and gold sparkles'),
+('kit','lime green','DIA D BOTANIKA','Monte seu kit com frete grátis',['Até 15% OFF no site todo','Frete grátis no Dia D','Brinde nos 100 primeiros pedidos'],'Montar meu kit','a small delivery truck icon and a gift box'),
+('trimg','bright coral orange','DIA D BOTANIKA','Até 15% OFF + frete grátis',['Só no Dia D, 12 e 13/12','Brinde nos 100 primeiros pedidos','3 formas de magnésio'],'Comprar agora','a small delivery truck icon and sparkles'),
+]
 NAT=[
 ('hair','deep Christmas red','SEMANA NATALINA','Cabelo sem brilho no fim do ano?',['7% OFF a partir de 1 pote',FG,'De 16 a 21/12'],'Aproveitar agora','gold sparkles and a gift bow'),
 ('whey','deep navy blue','SEMANA NATALINA','Proteína que cabe na correria de dezembro',['Até 12% OFF levando mais potes',FG,'De 16 a 21/12'],'Comprar agora','gold stars'),
@@ -85,7 +91,7 @@ P2=[ # perpétuo semana 11/12 (estilo BigBoom/Blessy, foco dor + benefício)
 ('vitc','tangerine','SUPER VITAMINA C','Imunidade que não tira férias',['Vitamina C 600 mg','Quercetina + própolis','Contribui para o sistema imune'],'Comprar agora','orange slices'),
 ('flexia','olive green','FLEXIA','Subir escada virou um desafio?',['7 ativos em 1 fórmula','Glucosamina + condroitina','Colágeno tipo II'],'Comprar agora','green leaves'),
 ]
-SETS=dict(diad=DIAD,natalina=NAT,relampago=REL,perp0212=P1,perp1112=P2)
+SETS=dict(diad=DIAD,diadfrete=DIADFRETE,natalina=NAT,relampago=REL,perp0212=P1,perp1112=P2)
 ANGULO=('Product angle like a clean e-commerce packshot: jar perfectly upright, front-facing and centered, shot straight-on at eye level with the camera only slightly above so just a thin sliver of the lid top shows; '
  'label fully facing the camera and sharp; no tilt, no rotation, no dramatic perspective; soft contact shadow and a subtle glow behind the jar. ')
 def prompt(p,bg,tag,h,pills,cta,dec,xmas,ang=''):
@@ -95,8 +101,8 @@ def prompt(p,bg,tag,h,pills,cta,dec,xmas,ang=''):
      f'Top-left small rounded tag: "{tag}". Huge bold rounded sans-serif headline, high contrast: "{h}". Three rounded pill badges with small check icons: "{pills[0]}", "{pills[1]}", "{pills[2]}". '
      f'Bottom rounded CTA button: "{cta}". {d}. No people, no hands, no faces, no Santa. No prices, no currency, no "R$". No other text. Correct Brazilian Portuguese spelling and accents.')
 def reqs(name):
-    xmas=name in('diad','natalina','relampago')
-    return [{'index':i+1,'params':{'model':'gpt_image_2_6','aspect_ratio':'4:5','quality':'high','resolution':'2k','medias':[{'value':M[x[0]],'role':'image_references'}],'prompt':prompt(*x,xmas,ANGULO if name=='diad' else '')}} for i,x in enumerate(SETS[name])]
+    xmas=name in('diad','diadfrete','natalina','relampago')
+    return [{'index':i+1,'params':{'model':'gpt_image_2_6','aspect_ratio':'4:5','quality':'high','resolution':'2k','medias':[{'value':M[x[0]],'role':'image_references'}],'prompt':prompt(*x,xmas,ANGULO if name in('diad','diadfrete') else '')}} for i,x in enumerate(SETS[name])]
 if __name__=='__main__':
     import json,sys,re
     for n,s in SETS.items():
