@@ -404,3 +404,13 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Sessão do tema avisada antes da mudança.
 - Fora do Dia D (não mexido): tema "6 · DIA D (base Cyber)" antigo ainda fala em frete grátis (reserva, não usar); Natalina (grátis ≥ R$ 249) e Relâmpago (≥ R$ 199,90) seguem as fichas delas.
 - Divergência antiga ainda aberta: ficha diz fim 13/12 20h; tema, artes e Alliance usam 23h59.
+
+### 11/12 · Dia D: estáticos v3 no Drive + Alliance (OK do Pedro)
+| Item | Feito |
+|---|---|
+| Drive (pasta Dia D estáticos) | 10 antigos (AD216–AD225, com frete grátis) na lixeira; 10 novos subidos com os mesmos nomes |
+| Peças 09 e 10 | refeitas com fim **20h** (ficha v4); antes diziam 23h59 |
+| Planilha copy-dia-d | sem frete grátis; 09 e 10 com 20h (CSV local igual) |
+| Alliance · entrega del-…15e5c17b | texto v3 (sem frete, pote de frente, 20h) |
+| Alliance · tarefa reverter (fc0f2) | comentário: ficha v4 sem frete; fim 20h × 23h59 + correção (tema ainda 23h59) |
+| **Pendente (OK do Pedro)** | tema DIA D v2 diz "até 23h59" (bk-1111.liquid :40 e :85); confirmar 20h e o fim dos descontos na Shopify |

@@ -12,7 +12,7 @@ COND=dict(
  relampago='Natal Relâmpago, só 24 e 25/12: 10% OFF no site todo. Frete grátis acima de R$ 199,90. Brinde: Super Vitamina C nos 100 primeiros pedidos acima de R$ 550.',
  perp0212='Primeira compra? Use o cupom BOTANIKA e ganhe 5% OFF. Kits: 2 potes com 5% OFF e 3 potes com 10% OFF. Frete grátis acima de R$ 349.',
  perp1112='Primeira compra? Use o cupom BOTANIKA e ganhe 5% OFF. Frete grátis acima de R$ 349.')
-FIM=dict(diad='Termina 13/12 às 23h59.',natalina='Termina 21/12 às 23h59.',relampago='Termina 25/12 às 23h59.')
+FIM=dict(diad='Termina 13/12 às 20h.',natalina='Termina 21/12 às 23h59.',relampago='Termina 25/12 às 23h59.')
 PRE=dict(diad='dia-d',natalina='natalina',relampago='natal-relampago',perp0212='perpetuo-0212',perp1112='perpetuo-1112')
 OFERTA=re.compile(r'OFF|Frete|/12|^Só|100 primeiros|Cupom|Site|Termina|23h59|Sábado|potes?:',re.I)
 for k,pecas in SETS.items():
