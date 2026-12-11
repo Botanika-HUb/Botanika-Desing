@@ -390,3 +390,17 @@
 | Depoimentos (judge.me) | máscara escurecia o topo dos cards | máscara removida, cards legíveis |
 - Ajuste só em `snippets/bk-pv-1111.liquid` do tema 169637740776 (commit no tema 51aa2fa). Conferido em print desktop e mobile: Quem usa, Autoridade médica, Categorias, Primeira compra e Lançamentos já estavam legíveis.
 - Print: `entregas/prints/diad-v2-contraste-kits-mobile.png`.
+
+### 11/12 — Dia D SEM frete grátis (ficha v4 do Vitor, 13h40; Pedro: "consertar tudo que fala de frete grátis")
+Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grátis só acima de R$ 349, regra padrão). Resto igual: até 15% OFF por produto + Super Vitamina C acima de R$ 550 (100 pedidos).
+| Onde | O que tinha | O que foi feito |
+|---|---|---|
+| Shopify | desconto automático "[DIA D 12/12] Frete grátis em todos os pedidos" (1603344367848) agendado 12/12 00h | **desativado** antes de começar (status EXPIRED). Nenhum outro desconto mexido |
+| Tema "6 · DIA D v2" (169637740776) | tarja, faixa da PDP, gaveta, fitas dos cartões de potes, texto do "complete sua rotina", alt dos banners | textos sem frete grátis; barra padrão "Faltam R$ X para o frete grátis" volta (≥ R$ 349). Commit no tema a2c795f. Conferido em print (PDP Hair) |
+| Banners da home/coleção (4 artes) | linha "Frete grátis em todos os pedidos · …" gravada na arte | linha refeita só com "Super Vitamina C de brinde acima de R$ 550"; novos arquivos dia-d-1212-*-v2.png na Shopify, tema apontando para eles |
+| Copy dos 10 anúncios (copy-dia-d.csv, gerar_copy.py) | "e frete grátis em todos os pedidos" | removido |
+| 10 estáticos do Dia D | pílula "Frete grátis…" em todas | refazendo no Higgsfield (jobs-diad-v2.txt), linha BigBoom com o pote de frente (pedido do Pedro, ref. Hair "fios brancos") |
+| Roteiro diad-1212-runbook.md e agendamento de entrada (12/12 00h05) | checava frete grátis ativo e "frete zerado em pedido pequeno" | agora checa que o frete do Dia D segue desligado e que pedido < R$ 349 paga frete |
+- Sessão do tema avisada antes da mudança.
+- Fora do Dia D (não mexido): tema "6 · DIA D (base Cyber)" antigo ainda fala em frete grátis (reserva, não usar); Natalina (grátis ≥ R$ 249) e Relâmpago (≥ R$ 199,90) seguem as fichas delas.
+- Divergência antiga ainda aberta: ficha diz fim 13/12 20h; tema, artes e Alliance usam 23h59.

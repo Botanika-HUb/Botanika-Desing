@@ -4,17 +4,18 @@ whey='31a2ec14-05cf-4444-84ae-046c3f66bd65',sleep='32d3fcd1-7cc2-4032-8848-d608d
 omega='76d3248d-bc7b-4645-b802-c9c449c1175e',vitc='85899cbe-308b-470c-8850-948d231be4dd',flexia='e86d5c77-44e4-4758-8205-096c4fece16b',kit='6cd8aab8-deed-458e-aa5d-3862566a25fb')
 FG='Frete grátis'
 # (prod, fundo, tag, título, [3 pílulas], botão, decoração)
+# 11/12: ficha v4 do Dia D sem frete grátis -> pílula de frete trocada (brinde ou data)
 DIAD=[
-('hair','deep navy blue','DIA D BOTANIKA','Cabelo fraco e unhas quebradiças?',['Até 15% OFF no Dia D','Frete grátis em todos os pedidos','Só 12 e 13/12'],'Garantir o meu','lime green sparkles'),
-('whey','royal blue','DIA D BOTANIKA','23 g de proteína + colágeno',['Até 15% OFF no Dia D','Frete grátis em todos os pedidos','Só 12 e 13/12'],'Aproveitar o Dia D','lime green and coral confetti'),
-('vitc','bright coral orange','BRINDE DIA D','Ganhe uma Super Vitamina C',['Nos 100 primeiros pedidos','Até 15% OFF no site todo','Frete grátis em todos os pedidos'],'Quero meu brinde','a navy gift ribbon and small stars'),
-('sleep','deep navy blue','DIA D BOTANIKA','Noites agitadas? Crie seu ritual do sono',['Até 15% OFF no Dia D','Frete grátis em todos os pedidos','Só 12 e 13/12'],'Comprar agora','a lime crescent moon and small stars'),
-('trimg','royal blue','DIA D BOTANIKA','Corpo tenso no fim do dia?',['3 formas de magnésio','Até 15% OFF no Dia D','Frete grátis em todos os pedidos'],'Garantir o meu','lime green sparkles'),
-('creatina','lime green','DIA D BOTANIKA','Força que vira rotina',['Creatina + magnésio taurato','Até 15% OFF no Dia D','Frete grátis em todos os pedidos'],'Aproveitar o Dia D','navy lightning bolts'),
-('kit','deep navy blue','DIA D BOTANIKA','Fim de ano sem descuidar da imunidade',['Até 15% OFF no site todo','Frete grátis em todos os pedidos','Só 12 e 13/12'],'Montar meu kit','coral and lime confetti'),
-('omega','royal blue','DIA D BOTANIKA','O Dia D dura só 2 dias',['Até 15% OFF no site todo','Frete grátis sem pedido mínimo','Sábado 12 e domingo 13/12'],'Aproveitar agora','a big lime calendar icon'),
-('hair','bright coral red','ÚLTIMA CHANCE','Acaba hoje às 23h59',['Até 15% OFF no site todo','Frete grátis em todos os pedidos','Brinde nos 100 primeiros pedidos'],'Comprar antes que acabe','a big navy clock icon'),
-('flexia','deep navy blue','ÚLTIMA CHANCE','Últimas horas do Dia D',['Até 15% OFF no site todo','Frete grátis em todos os pedidos','Termina hoje, 13/12, às 23h59'],'Garantir agora','a lime hourglass and sparkles'),
+('hair','deep navy blue','DIA D BOTANIKA','Cabelo fraco e unhas quebradiças?',['Até 15% OFF no Dia D','Brinde nos 100 primeiros pedidos','Só 12 e 13/12'],'Garantir o meu','lime green sparkles'),
+('whey','royal blue','DIA D BOTANIKA','23 g de proteína + colágeno',['Até 15% OFF no Dia D','Brinde nos 100 primeiros pedidos','Só 12 e 13/12'],'Aproveitar o Dia D','lime green and coral confetti'),
+('vitc','bright coral orange','BRINDE DIA D','Ganhe uma Super Vitamina C',['Nos 100 primeiros pedidos','Até 15% OFF no site todo','Só 12 e 13/12'],'Quero meu brinde','a navy gift ribbon and small stars'),
+('sleep','deep navy blue','DIA D BOTANIKA','Noites agitadas? Crie seu ritual do sono',['Até 15% OFF no Dia D','Brinde nos 100 primeiros pedidos','Só 12 e 13/12'],'Comprar agora','a lime crescent moon and small stars'),
+('trimg','royal blue','DIA D BOTANIKA','Corpo tenso no fim do dia?',['3 formas de magnésio','Até 15% OFF no Dia D','Só 12 e 13/12'],'Garantir o meu','lime green sparkles'),
+('creatina','lime green','DIA D BOTANIKA','Força que vira rotina',['Creatina + magnésio taurato','Até 15% OFF no Dia D','Só 12 e 13/12'],'Aproveitar o Dia D','navy lightning bolts'),
+('kit','deep navy blue','DIA D BOTANIKA','Fim de ano sem descuidar da imunidade',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Só 12 e 13/12'],'Montar meu kit','coral and lime confetti'),
+('omega','royal blue','DIA D BOTANIKA','O Dia D dura só 2 dias',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Sábado 12 e domingo 13/12'],'Aproveitar agora','a big lime calendar icon'),
+('hair','bright coral red','ÚLTIMA CHANCE','Acaba hoje às 23h59',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Último dia do Dia D'],'Comprar antes que acabe','a big navy clock icon'),
+('flexia','deep navy blue','ÚLTIMA CHANCE','Últimas horas do Dia D',['Até 15% OFF no site todo','Brinde nos 100 primeiros pedidos','Termina hoje, 13/12, às 23h59'],'Garantir agora','a lime hourglass and sparkles'),
 ]
 NAT=[
 ('hair','deep Christmas red','SEMANA NATALINA','Cabelo sem brilho no fim do ano?',['7% OFF a partir de 1 pote',FG,'De 16 a 21/12'],'Aproveitar agora','gold sparkles and a gift bow'),
@@ -85,15 +86,17 @@ P2=[ # perpétuo semana 11/12 (estilo BigBoom/Blessy, foco dor + benefício)
 ('flexia','olive green','FLEXIA','Subir escada virou um desafio?',['7 ativos em 1 fórmula','Glucosamina + condroitina','Colágeno tipo II'],'Comprar agora','green leaves'),
 ]
 SETS=dict(diad=DIAD,natalina=NAT,relampago=REL,perp0212=P1,perp1112=P2)
-def prompt(p,bg,tag,h,pills,cta,dec,xmas):
+ANGULO=('Product angle like a clean e-commerce packshot: jar perfectly upright, front-facing and centered, shot straight-on at eye level with the camera only slightly above so just a thin sliver of the lid top shows; '
+ 'label fully facing the camera and sharp; no tilt, no rotation, no dramatic perspective; soft contact shadow and a subtle glow behind the jar. ')
+def prompt(p,bg,tag,h,pills,cta,dec,xmas,ang=''):
     d=('Christmas decorative elements: '+dec) if xmas else ('Decorative elements: '+dec)
     return (f'Static Instagram feed ad, 4:5, bold Brazilian DTC supplement brand style: flat solid {bg} background, clean playful graphic layout. '
-     'The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent label text. Product large in the lower half with a soft shadow. '
+     'The product is EXACTLY the packaging from the reference image: keep shape, label, logo, text and colors identical, do not invent label text. Product large in the lower half with a soft shadow. '+ang+''
      f'Top-left small rounded tag: "{tag}". Huge bold rounded sans-serif headline, high contrast: "{h}". Three rounded pill badges with small check icons: "{pills[0]}", "{pills[1]}", "{pills[2]}". '
      f'Bottom rounded CTA button: "{cta}". {d}. No people, no hands, no faces, no Santa. No prices, no currency, no "R$". No other text. Correct Brazilian Portuguese spelling and accents.')
 def reqs(name):
     xmas=name in('diad','natalina','relampago')
-    return [{'index':i+1,'params':{'model':'gpt_image_2_6','aspect_ratio':'4:5','quality':'high','resolution':'2k','medias':[{'value':M[x[0]],'role':'image_references'}],'prompt':prompt(*x,xmas)}} for i,x in enumerate(SETS[name])]
+    return [{'index':i+1,'params':{'model':'gpt_image_2_6','aspect_ratio':'4:5','quality':'high','resolution':'2k','medias':[{'value':M[x[0]],'role':'image_references'}],'prompt':prompt(*x,xmas,ANGULO if name=='diad' else '')}} for i,x in enumerate(SETS[name])]
 if __name__=='__main__':
     import json,sys,re
     for n,s in SETS.items():

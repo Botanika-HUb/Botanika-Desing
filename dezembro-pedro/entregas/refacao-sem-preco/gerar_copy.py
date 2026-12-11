@@ -7,7 +7,7 @@ LINK=dict(hair=L+'hair-botanika',creatina=L+'creatina-monohidratada-magnesio-tau
 NOME=dict(hair='Hair Botanika',creatina='Creatina + Taurato',trimg='Tri[Mg] Complex',whey='Whey Balance',sleep='Sleep Inositol',tetra='TetraVit D',
  omega='Super Ômega 3 + CoQ10',vitc='Super Vitamina C',flexia='Flexia',kit='Kit / site todo')
 COND=dict(
- diad='Dia D Botanika, só 12 e 13/12: até 15% OFF no site todo e frete grátis em todos os pedidos. Brinde: Super Vitamina C nos 100 primeiros pedidos acima de R$ 550.',
+ diad='Dia D Botanika, só 12 e 13/12: até 15% OFF no site todo. Brinde: Super Vitamina C nos 100 primeiros pedidos acima de R$ 550.',
  natalina='Semana Natalina, de 16 a 21/12: 7% OFF a partir de 1 pote, 10% a partir de 3 e 12% a partir de 5. Frete grátis acima de R$ 249.',
  relampago='Natal Relâmpago, só 24 e 25/12: 10% OFF no site todo. Frete grátis acima de R$ 199,90. Brinde: Super Vitamina C nos 100 primeiros pedidos acima de R$ 550.',
  perp0212='Primeira compra? Use o cupom BOTANIKA e ganhe 5% OFF. Kits: 2 potes com 5% OFF e 3 potes com 10% OFF. Frete grátis acima de R$ 349.',
