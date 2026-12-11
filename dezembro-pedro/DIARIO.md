@@ -367,3 +367,10 @@
 - Supreme: Pedro apagou tudo e agendou só Dia D (tema "6 · DIA D (base Cyber)", 12/12 00h01) e a volta ao padrão em 14/12 00h01. Natalina e Relâmpago ficam para depois.
 - Trigger de saída 14/12 (trig_01H7uY3XWtKztfgMKCNPLPAr) ajustado: espera no ar o "Testa a/b 09/12" (169542385896); se estiver o 5b ou ainda o Dia D, só avisa o Pedro. Lembra de agendar Natalina (16/12) e a volta de 22/12.
 - Super Vitamina C (variante 48115368460520): inventoryPolicy DENY → CONTINUE, com OK do Pedro. Estoque 0, preço 89,52 inalterado. Sessão do tema avisada antes. Pedidos vão deixar o estoque negativo: precisa repor com Vitor/Gabriel.
+
+### 11/12 — Comparação tema no ar × tema Dia D (só leitura)
+- No ar: "Testa a/b 09/12" (169542385896). Dia D: "6 · DIA D (base Cyber)" (169325101288).
+- Iguais: settings_data, header, imagens (assets). Diferentes: home (kits novos no topo), templates de produto/kit, ~15 snippets/blocks novos da PDP.
+- Visual do Dia D = camada em 5 snippets (bk-1111, bk-1111-off, bk-1111-x, bk-pv-1111, bk-pv-5potes) chamada pelo botanika-campaign-css.
+- Divergência: bk-1111-off risca preço de 4 kits (imunidade 10, whey+creatina+taurato 10, sono 12, completo NAC 15), mas os kits saíram das faixas (OK de 10/12). Correção proposta: tirar os 4 da lista.
+- Plano proposto ao Pedro: duplicar o tema no ar → "6 · DIA D v2", aplicar a camada + correção, prints, sem publicar; Supreme precisaria apontar para o novo tema. Aguardando OK.
