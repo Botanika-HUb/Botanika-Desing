@@ -454,3 +454,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Subidos na pasta Dia D do Drive: AD263 Hair, AD264 Whey, AD265 Kit (LOJA), AD266 Tri[Mg] (ângulo FRETE-GRATIS).
 - Planilha copy-dia-d: linhas 12–15 (Peças 11–14) com "frete grátis acima de R$ 249" no texto principal.
 - Arquivos locais: entregas/refacao-sem-preco/dia-d-frete/.
+- Correção (Pedro): não existe frete grátis geral, só acima de R$ 249. As artes AD263–AD266 foram refeitas com "Frete grátis acima de R$ 249" escrito na arte (exceção autorizada à regra de não pôr R$) e substituídas no Drive (as antigas foram para a lixeira). Planilha E12:F15 ajustada.
