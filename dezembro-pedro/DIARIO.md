@@ -381,3 +381,12 @@
 - Correções: 4 kits fora do preço riscado (imunidade, whey+creatina+taurato, sono, completo NAC); preço riscado volta a aparecer (o installment-price novo não tem mais .ip-std); carrossel de kits novos usa a mesma classe .bks dos selos e ficava branco no branco (escopado); teste A/B da PDP com ATIVO=false (o render fica porque ele esconde a versão B).
 - Conferido nos prints: Hair 108,70 → 100,00 (-8%), Tri 94,80 → 87,22. Kits sem %. Commit 5d63ebf. NÃO publicado. Tema 6 antigo fica de reserva.
 - Pendente: Pedro trocar no Supreme o agendamento de 12/12 00h01 para o "DIA D v2"; volta de 14/12 = "Testa a/b 09/12".
+
+### 11/12 — DIA D v2: contraste dos textos na home preta (pedido do Pedro)
+| Onde | Antes | Agora |
+|---|---|---|
+| Kits 10% OFF: nome do kit | preto no fundo preto | branco (itens em cinza claro #c9c9d3) |
+| Mais Vendidos: subtítulo | cinza escuro | cinza claro #c9c9d3 |
+| Depoimentos (judge.me) | máscara escurecia o topo dos cards | máscara removida, cards legíveis |
+- Ajuste só em `snippets/bk-pv-1111.liquid` do tema 169637740776 (commit no tema 51aa2fa). Conferido em print desktop e mobile: Quem usa, Autoridade médica, Categorias, Primeira compra e Lançamentos já estavam legíveis.
+- Print: `entregas/prints/diad-v2-contraste-kits-mobile.png`.
