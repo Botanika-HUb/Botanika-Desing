@@ -414,3 +414,15 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 | Alliance · entrega del-…15e5c17b | texto v3 (sem frete, pote de frente, 20h) |
 | Alliance · tarefa reverter (fc0f2) | comentário: ficha v4 sem frete; fim 20h × 23h59 + correção (tema ainda 23h59) |
 | **Pendente (OK do Pedro)** | tema DIA D v2 diz "até 23h59" (bk-1111.liquid :40 e :85); confirmar 20h e o fim dos descontos na Shopify |
+
+### 11/12 · Auditoria Dia D (preços, %, kits, frete, cupons) — só leitura
+| Item | Situação |
+|---|---|
+| % por produto | tema (bk-1111-off) = gatilho das 23h05: 8% Hair/Tri/TetraVit/Ômega/VitC · 10% Whey910/Creatina/NAC/Sleep · 12% Whey455 x3/MSM · 15% Flexia/CoQ10/Cranberry/NAC xarope ✅ |
+| Faixas na Shopify | ainda não existem; criadas hoje 23h05 (trig_018x…). Vagas: 23 automáticos agora, 1 depois das 23h (só Upsell) ✅ |
+| Fim | gatilho cria faixas até 13/12 23h59; tema diz 23h59 (gate, home, contagem). Ficha v4 = 20h ❌ |
+| Preços | 21 produtos conferem com os preços novos de 03/12 (Gabriel). Kits = soma ×0,9 ✅ |
+| Kits | fora das faixas (OK 10/12). 4 kits ficam MAIS CAROS que avulso no Dia D: Performance Muscular, Articular, Kit Completo, Kit Whey+Creatina+Taurato ❌ |
+| Frete | nenhum frete grátis de Dia D; mínimo da loja 349 ✅ |
+| Cupons | perpétuos terminam 12/12 00h; influenciadoras 2% às 00h05 ✅ |
+| Estoque | Ômega 11 un (DENY) mas kits com Ômega vendem sem estoque; Vit C −1 (CONTINUE) ⚠️ |
