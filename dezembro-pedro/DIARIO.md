@@ -374,3 +374,4 @@
 - Visual do Dia D = camada em 5 snippets (bk-1111, bk-1111-off, bk-1111-x, bk-pv-1111, bk-pv-5potes) chamada pelo botanika-campaign-css.
 - Divergência: bk-1111-off risca preço de 4 kits (imunidade 10, whey+creatina+taurato 10, sono 12, completo NAC 15), mas os kits saíram das faixas (OK de 10/12). Correção proposta: tirar os 4 da lista.
 - Plano proposto ao Pedro: duplicar o tema no ar → "6 · DIA D v2", aplicar a camada + correção, prints, sem publicar; Supreme precisaria apontar para o novo tema. Aguardando OK.
+- Resposta da sessão do tema (11/12): não está mexendo nos temas. No "Testa a/b 09/12" ela fez: bk-ab-pdp (sorteio A/B da PDP, NÃO levar para o Dia D: tirar o render do theme.liquid), código só da versão B (inerte sem o bk-ab-pdp), correção do campo de newsletter no rodapé (pode ir) e "Quem comprou também levou" pausado (pode ir). Kits e home não foram ela. Em 14/12 o tema que volta tem que ser o "Testa a/b 09/12".
