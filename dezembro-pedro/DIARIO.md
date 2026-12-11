@@ -375,3 +375,9 @@
 - Divergência: bk-1111-off risca preço de 4 kits (imunidade 10, whey+creatina+taurato 10, sono 12, completo NAC 15), mas os kits saíram das faixas (OK de 10/12). Correção proposta: tirar os 4 da lista.
 - Plano proposto ao Pedro: duplicar o tema no ar → "6 · DIA D v2", aplicar a camada + correção, prints, sem publicar; Supreme precisaria apontar para o novo tema. Aguardando OK.
 - Resposta da sessão do tema (11/12): não está mexendo nos temas. No "Testa a/b 09/12" ela fez: bk-ab-pdp (sorteio A/B da PDP, NÃO levar para o Dia D: tirar o render do theme.liquid), código só da versão B (inerte sem o bk-ab-pdp), correção do campo de newsletter no rodapé (pode ir) e "Quem comprou também levou" pausado (pode ir). Kits e home não foram ela. Em 14/12 o tema que volta tem que ser o "Testa a/b 09/12".
+
+### 11/12 — Tema "6 · DIA D v2" montado (OK do Pedro)
+- Novo tema 169637740776 = cópia do "Testa a/b 09/12" (no ar) + camada do Dia D copiada do tema 6 antigo (bk-1111, bk-1111-off, bk-1111-x, bk-pv-1111, bk-pv-5potes; md5 conferido igual ao original), ligada no botanika-campaign-css. Banner do Dia D reaproveitado (pedido do Pedro).
+- Correções: 4 kits fora do preço riscado (imunidade, whey+creatina+taurato, sono, completo NAC); preço riscado volta a aparecer (o installment-price novo não tem mais .ip-std); carrossel de kits novos usa a mesma classe .bks dos selos e ficava branco no branco (escopado); teste A/B da PDP com ATIVO=false (o render fica porque ele esconde a versão B).
+- Conferido nos prints: Hair 108,70 → 100,00 (-8%), Tri 94,80 → 87,22. Kits sem %. Commit 5d63ebf. NÃO publicado. Tema 6 antigo fica de reserva.
+- Pendente: Pedro trocar no Supreme o agendamento de 12/12 00h01 para o "DIA D v2"; volta de 14/12 = "Testa a/b 09/12".
