@@ -467,3 +467,10 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Testes (draftOrderCalculate, sem pedido): Hair 8% ✅ · Flexia 15% ✅ · Whey 455 12% ✅ · Kit Imunidade sem faixa ✅ · Hair + VICTORIA = 8% + 2% ✅ · BOTANIKA não aplica ✅ · Hair (R$ 100) paga frete ✅ · 2 Whey (R$ 259) frete zerado ✅.
 - Site (iPhone, renderizado): barra "até 15% OFF · frete grátis acima de R$ 249 · Vitamina C de brinde acima de R$ 550", contador ok, selos -8%/-10% ok, 0× "R$ 349" na tela (o HTML bruto ainda tem 349, trocado pelo script do tema).
 - Pendente: brinde acima de R$ 550 só dá pra testar num carrinho real; o aviso à sessão do tema antes das faixas ficou travado em aprovação.
+
+### 12/12 manhã — Conferência e correção das faixas
+- Até ~8h30: 16 pedidos (3 Pix vencidos), R$ 5.468, ticket R$ 337, 655 sessões (conv. 2,3%). Top: Hair (17 un, R$ 1.714).
+- Frete 249 ✅, brinde > R$ 550 ✅ (#9548, #9549, #9560), cupons de influenciadora 2% ✅, kits sem faixa ✅.
+- **Erro achado:** as 4 faixas foram criadas com productDiscounts:false. Num carrinho misturado, o Shopify aplicava só uma faixa. Pedidos pagos afetados: #9548, #9554, #9557, #9560 (cliente pagou ~R$ 66 a mais no total). Pix vencidos #9549 e #9562 também saíram sem o desconto todo.
+- **Corrigido com OK do Pedro:** as 4 faixas agora combinam entre si (productDiscounts:true). A sessão do tema foi avisada. Teste com carrinho misturado (Hair, Flexia, Sleep, NAC, MSM, Whey 455) deu 8/15/10/10/12/12% ✅; com VICTORIA soma mais 2% ✅.
+- Pendente com o Pedro: decidir se devolve a diferença dos 4 pedidos pagos.
