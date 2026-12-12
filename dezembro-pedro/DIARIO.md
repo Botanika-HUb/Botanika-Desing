@@ -455,3 +455,15 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Planilha copy-dia-d: linhas 12–15 (Peças 11–14) com "frete grátis acima de R$ 249" no texto principal.
 - Arquivos locais: entregas/refacao-sem-preco/dia-d-frete/.
 - Correção (Pedro): não existe frete grátis geral, só acima de R$ 249. As artes AD263–AD266 foram refeitas com "Frete grátis acima de R$ 249" escrito na arte (exceção autorizada à regra de não pôr R$) e substituídas no Drive (as antigas foram para a lixeira). Planilha E12:F15 ajustada.
+
+### 12/12 00h05 — Entrada do Dia D (passos 6 e 7)
+- **Passo 6 (23h05) não rodou**: a sessão reiniciou antes da criação. Às 00h06 as faixas não existiam; criei na hora (OK prévio do Pedro), válidas 12/12 03:00Z → 14/12 02:59:59Z, combinam com pedido e frete, sem kits:
+  - 8% (1607137820904): hair, tri-mg, tetravit, ômega, vitamina C
+  - 10% (1607137853672): whey 910, creatina, NAC, sleep
+  - 12% (1607137919208): whey 455 chocolate/sem sabor/cappuccino, MSM
+  - 15% (1607137951976): flexia, CoQ10, cranberry, NAC xarope
+- Conferido: tema no ar = "6 · DIA D v2" (169637740776); frete 249 ATIVO (mín. 249); frete "em todos" EXPIRADO; kits de 2/3 potes expirados; nenhum cupom da loja ativo (BOTANIKA etc. expirados).
+- Influenciadoras: 62 cupons → 2% (lista com % original em entregas/influenciadoras-pct-original.csv: 61 eram 5%, NUTRIMICHELLE 15%). Conferido por query: 62/62 em 2%, escopo e acúmulo iguais.
+- Testes (draftOrderCalculate, sem pedido): Hair 8% ✅ · Flexia 15% ✅ · Whey 455 12% ✅ · Kit Imunidade sem faixa ✅ · Hair + VICTORIA = 8% + 2% ✅ · BOTANIKA não aplica ✅ · Hair (R$ 100) paga frete ✅ · 2 Whey (R$ 259) frete zerado ✅.
+- Site (iPhone, renderizado): barra "até 15% OFF · frete grátis acima de R$ 249 · Vitamina C de brinde acima de R$ 550", contador ok, selos -8%/-10% ok, 0× "R$ 349" na tela (o HTML bruto ainda tem 349, trocado pelo script do tema).
+- Pendente: brinde acima de R$ 550 só dá pra testar num carrinho real; o aviso à sessão do tema antes das faixas ficou travado em aprovação.
