@@ -52,6 +52,9 @@
 - **Status:** em construção (falta o vídeo e definir onde publicar)
 
 <!-- PRÓXIMOS PRODUTOS (modelo — copiar ao criar):
+
+- **Página da loja:** https://botanikabrasil.com.br/pages/protocolo-ciclo (Page 173753499880, modelo `page.protocolo-ciclo`, fora do menu). Arquivo fonte: `landing-protocolo-ciclo/shopify/page.protocolo-ciclo.liquid` (layout none + content_for_header, imagens no CDN do Shopify). Para atualizar, regere a partir do index.html e reenvie o template para os temas 8, 9 e 7.
+
 ### N. <Nome do produto>
 - **Pasta:** `landing-<slug>/`
 - **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-<slug>/index.html
