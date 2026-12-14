@@ -474,3 +474,13 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - **Erro achado:** as 4 faixas foram criadas com productDiscounts:false. Num carrinho misturado, o Shopify aplicava só uma faixa. Pedidos pagos afetados: #9548, #9554, #9557, #9560 (cliente pagou ~R$ 66 a mais no total). Pix vencidos #9549 e #9562 também saíram sem o desconto todo.
 - **Corrigido com OK do Pedro:** as 4 faixas agora combinam entre si (productDiscounts:true). A sessão do tema foi avisada. Teste com carrinho misturado (Hair, Flexia, Sleep, NAC, MSM, Whey 455) deu 8/15/10/10/12/12% ✅; com VICTORIA soma mais 2% ✅.
 - Pendente com o Pedro: decidir se devolve a diferença dos 4 pedidos pagos.
+
+### 14/12 00h05 — Saída do Dia D (passo 8), entrando na antecipação da Natalina
+- Resultado do Dia D (12 e 13/12): R$ 62.840, 162 pedidos, ticket médio R$ 383, descontos de R$ 5.843, 4.784 sessões (conversão de 3,3%). Mais vendidos: Hair (135 un, R$ 13,4 mil), Tri[Mg] (103 un, R$ 8,9 mil), TetraVit, Ômega, Whey 910.
+- Brindes: o estoque do "Vitamina C · Brinde" está em 56, então saíram 44 de 100.
+- Expirados: as 4 faixas e o frete 249 ✅. Tema no ar: "Testa a/b 09/12" (169542385896) ✅.
+- Influenciadoras: as 62 voltaram ao % original (61 em 5%, NUTRIMICHELLE em 15%), conferido por query ✅.
+- 22 kits de 2/3 potes reativados com endsAt 2026-12-16T02:00Z ✅.
+- 17 cupons reativados com endsAt 2026-12-16T03:00Z: BOTANIKA, LIVE8, RECUPERA10/10MAIL/10ZAP, RECUPERA5, VOLTA5/10, ANOVA10, AVALIAY646RF, Recompra ML, Nova Saúde 15% e frete, ORTOP, JOELHO5, DIRECT10 e Pesquisa ICP ✅.
+- Descontos automáticos: 23 ativos (Upsell + 22 kits). Às 23h00 de 15/12 os kits saem, sobra 1 e há vaga para a Natalina ✅.
+- Testes (draftOrderCalculate): Hair ×3 = 10% ✅ · BOTANIKA 5% ✅ · DIRECT10 10% ✅ · VICTORIA 5% ✅ · R$ 293 paga frete, R$ 384 sai grátis (≥ R$ 349) ✅. A home já não mostra Dia D nem brinde.
