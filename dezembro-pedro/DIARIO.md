@@ -506,3 +506,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Sem promessa de resultado; prazos citados são os da própria página dos produtos (magnésio 30 dias; Hair 60–90 dias).
 - Validado: node --check ok, tags balanceadas, sem erro no navegador, sem rolagem lateral no celular, botão do 90 dias → /cart/68727960731880:1.
 - Pendente: vídeo do Dr. William; onde publicar (push 403 impede a branch `lp`); conferir o "Garantia de 7 dias" (a página do Hair diz 14 dias).
+- 14/12 · Hero trocado a pedido do Pedro: só 1 pote de Hair + 1 de Tri[Mg] (pote do Hair recortado da foto principal da Shopify).
