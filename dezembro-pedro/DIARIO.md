@@ -507,3 +507,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Validado: node --check ok, tags balanceadas, sem erro no navegador, sem rolagem lateral no celular, botão do 90 dias → /cart/68727960731880:1.
 - Pendente: vídeo do Dr. William; onde publicar (push 403 impede a branch `lp`); conferir o "Garantia de 7 dias" (a página do Hair diz 14 dias).
 - 14/12 · Hero trocado a pedido do Pedro: só 1 pote de Hair + 1 de Tri[Mg] (pote do Hair recortado da foto principal da Shopify).
+- **Hero LP protocolo · recorte refeito:** Pedro reprovou as bordas brancas. Refiz o recorte do Hair por cor (sem sombra cinza, contorno suavizado e sem halo claro) e reaproveitei o Tri do PNG transparente da LP Tri. hero.webp agora tem 878×900. Prints em `entregas/lp-protocolo/hero-*.png`. As imagens da oferta (p30/p60/p90) seguem com a caixa e ficam para depois ("ainda não").
