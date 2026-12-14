@@ -509,3 +509,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - 14/12 · Hero trocado a pedido do Pedro: só 1 pote de Hair + 1 de Tri[Mg] (pote do Hair recortado da foto principal da Shopify).
 - **Hero LP protocolo · recorte refeito:** Pedro reprovou as bordas brancas. Refiz o recorte do Hair por cor (sem sombra cinza, contorno suavizado e sem halo claro) e reaproveitei o Tri do PNG transparente da LP Tri. hero.webp agora tem 878×900. Prints em `entregas/lp-protocolo/hero-*.png`. As imagens da oferta (p30/p60/p90) seguem com a caixa e ficam para depois ("ainda não").
 - **Oferta LP protocolo com potes cilíndricos (OK do Pedro):** refiz p30 (1 Hair + 1 Tri), p60 (1 Hair + 2 Tri) e p90 (2 Hair + 3 Tri) com os potes, em duas fileiras com sombra suave. Atualizei width/height no HTML. Prints em `entregas/lp-protocolo/oferta-*.png`.
+- **Garantia LP protocolo:** Pedro decidiu 14 dias (igual à página do Hair). Selo atualizado.
