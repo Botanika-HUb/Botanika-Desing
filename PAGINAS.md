@@ -42,6 +42,15 @@
 - **Pote:** render SVG estilizado (trocar por PNG transparente quando disponível)
 - **Status:** ✅ pronta (pendente: VARIANT_ID + preços reais da loja)
 
+### 4. Protocolo Ciclo Fisiológico — Hair + Tri[Mg] (30/60/90 dias)
+- **Pasta:** `landing-protocolo-ciclo/`
+- **Link:** https://raw.githack.com/BotanikaHub/Botanika-Desing/lp/landing-protocolo-ciclo/index.html (quando publicar na `lp`)
+- **Shopify:** 3 produtos tipo Kit · **VARIANT_IDs** 30 dias `68727960469736` · 60 dias `68727960666344` · 90 dias `68727960731880`
+- **Preço:** 30 dias R$ 183,15 (de 203,50, -10%) · 60 dias R$ 253,56 (de 298,30, -15%, frete grátis) · 90 dias R$ 411,48 (de 501,80, -18%, frete grátis)
+- **Identidade:** "Ciclo · Amanhecer" — areia quente + ameixa profunda + coral/sol · fundo canvas "anel do ciclo" (partículas que se completam com a rolagem e desviam do mouse, marcos 30/60/90) · DM Serif Display + Figtree
+- **Funil:** anúncio do Dr. William → esta LP (não vai para a home). Vídeo do Dr. William: espaço reservado (gravação 16/12, edição até 21/12).
+- **Status:** em construção (falta o vídeo e definir onde publicar)
+
 <!-- PRÓXIMOS PRODUTOS (modelo — copiar ao criar):
 ### N. <Nome do produto>
 - **Pasta:** `landing-<slug>/`

@@ -499,3 +499,10 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Agendamentos da Natalina ajustados: faixas só na coleção [ESCADA] Suplementos (sem kits/protocolos); teste de 16/12 confere protocolo sem faixa e 60 dias com frete grátis.
 - Pendente: fotos próprias e página (tarefa "Criar as fotos e as páginas dos kits"), comentário/conclusão no Alliance (aguarda OK).
 - Alliance (OK do Pedro): comentário com preços, links e teste, em nome do Vitor; tarefa do protocolo marcada como **feita**.
+
+### 14/12 · LP do Protocolo Ciclo Fisiológico (tarefas "Escrever a copy" 16/12 e "Montar a LP" 22/12, OK do Pedro)
+- Pasta `landing-protocolo-ciclo/` (index.html autocontido + imagens webp montadas a partir das fotos do Hair e do Tri da branch `lp`).
+- Seções: hero (dor) · vídeo do Dr. William (reservado) · problema · os 2 produtos (dados do rótulo/Shopify) · rotina manhã/noite · por que 30/60/90 · oferta com os 3 protocolos (botão muda o carrinho) · selos · FAQ · CTA final · rodapé com aviso legal · barra fixa no celular · WhatsApp.
+- Sem promessa de resultado; prazos citados são os da própria página dos produtos (magnésio 30 dias; Hair 60–90 dias).
+- Validado: node --check ok, tags balanceadas, sem erro no navegador, sem rolagem lateral no celular, botão do 90 dias → /cart/68727960731880:1.
+- Pendente: vídeo do Dr. William; onde publicar (push 403 impede a branch `lp`); conferir o "Garantia de 7 dias" (a página do Hair diz 14 dias).

@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Protocolo Ciclo Fisiológico | Botanika</title>
+<meta name="description" content="Protocolo Ciclo Fisiológico Botanika: Hair + Tri[Mg] em 30, 60 ou 90 dias. Uma rotina simples de manhã e à noite, com desconto progressivo e frete grátis a partir de 60 dias.">
+<meta name="theme-color" content="#2b1530">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f7efe6; --sand-2:#f1e4d6; --paper:#fffaf4;
+  --plum:#2b1530; --plum-2:#4a2448; --plum-soft:rgba(43,21,48,.68);
+  --coral:#e0694a; --coral-2:#f08a62; --sun:#f2b65a; --rose:#e9a7a0;
+  --line:rgba(43,21,48,.12); --glass:rgba(255,250,244,.72);
+  --shadow:0 24px 60px -28px rgba(74,36,72,.45);
+  --r:26px; --maxw:1160px;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Figtree',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;background:var(--sand);color:var(--plum);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.coral{color:var(--coral)} .it{font-style:italic}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+
+/* ===== Fundo-assinatura: o ciclo ===== */
+#ciclo{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.veil{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(1200px 600px at 85% -10%,rgba(242,182,90,.28),transparent 60%),
+  radial-gradient(900px 700px at -10% 30%,rgba(233,167,160,.30),transparent 60%),
+  radial-gradient(900px 700px at 110% 90%,rgba(224,105,74,.14),transparent 60%)}
+main,header,footer{position:relative;z-index:1}
+
+/* ===== Header ===== */
+.hd{position:fixed;top:0;left:0;right:0;z-index:50;padding:14px 0;transition:background .3s,box-shadow .3s}
+.hd.on{background:rgba(247,239,230,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
+.logo b{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--plum),var(--plum-2));color:var(--sun);display:grid;place-items:center;font-family:var(--serif);font-size:20px;font-weight:400}
+.nav{display:flex;gap:4px;padding:5px;border-radius:99px;background:var(--glass);border:1px solid var(--line)}
+.nav a{text-decoration:none;font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;color:var(--plum-soft)}
+.nav a:hover{background:#fff;color:var(--plum)}
+@media(max-width:860px){.nav{display:none}}
+
+/* ===== Botões ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font-family:var(--sans);font-weight:800;font-size:16px;letter-spacing:.01em;padding:17px 30px;border-radius:99px;transition:transform .25s,box-shadow .25s;will-change:transform}
+.btn-main{background:linear-gradient(135deg,var(--coral),var(--coral-2));color:#fff;box-shadow:0 16px 34px -14px rgba(224,105,74,.75)}
+.btn-main:hover{box-shadow:0 22px 44px -14px rgba(224,105,74,.9)}
+.btn-ghost{background:transparent;color:var(--plum);border:1.5px solid rgba(43,21,48,.25)}
+.btn-sm{padding:11px 20px;font-size:14px}
+.btn svg{width:18px;height:18px}
+
+/* ===== Seções ===== */
+.section{padding:110px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--coral)}
+.eyebrow::before{content:"";width:26px;height:2px;border-radius:2px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,56px);margin:16px 0 14px}
+.lead{font-size:clamp(17px,1.8vw,19px);color:var(--plum-soft);max-width:640px}
+.center{text-align:center}.center .lead{margin:0 auto}
+.head{margin-bottom:54px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+.stag>*:nth-child(2){transition-delay:.08s}.stag>*:nth-child(3){transition-delay:.16s}.stag>*:nth-child(4){transition-delay:.24s}.stag>*:nth-child(5){transition-delay:.32s}.stag>*:nth-child(6){transition-delay:.4s}
+
+/* card base com glow que segue o cursor */
+.card{position:relative;background:linear-gradient(160deg,#fffdf9,rgba(255,250,244,.82));border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;box-shadow:var(--shadow);overflow:hidden;transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(242,182,90,.30),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card .wm{position:absolute;right:14px;bottom:-26px;font-family:var(--serif);font-size:140px;line-height:1;color:rgba(224,105,74,.09);pointer-events:none;transition:color .35s,transform .35s}
+.card:hover .wm{color:rgba(224,105,74,.18);transform:scale(1.06)}
+.grid{display:grid;gap:22px;perspective:1200px}
+.g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g3,.g2{grid-template-columns:1fr}}
+.ico{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,var(--plum),var(--plum-2));box-shadow:0 12px 24px -10px rgba(43,21,48,.6);margin-bottom:20px}
+.ico svg{width:24px;height:24px;stroke:var(--sun);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:26px;margin-bottom:10px}
+.card p{color:var(--plum-soft);font-size:16px}
+
+/* ===== Hero ===== */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:99px;background:var(--glass);border:1px solid var(--line);font-size:13.5px;font-weight:700;margin-bottom:26px}
+.badge i{font-style:normal;background:var(--plum);color:var(--sun);border-radius:99px;padding:4px 10px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,6.6vw,84px);margin-bottom:22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.loaded .hero h1 .ln>span{transform:none}
+.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}.hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
+.hero .lead{margin-bottom:30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.from{font-size:14.5px;color:var(--plum-soft);margin-top:18px}
+.from b{color:var(--plum);font-size:17px}
+.hero-stats{display:flex;gap:30px;margin-top:34px;flex-wrap:wrap}
+.hero-stats div{font-size:13.5px;color:var(--plum-soft);line-height:1.3}
+.hero-stats strong{display:block;font-family:var(--serif);font-weight:400;font-size:36px;color:var(--plum);font-variant-numeric:tabular-nums}
+.hero-vis{position:relative;display:grid;place-items:center;aspect-ratio:1/1}
+.orbit{position:absolute;inset:4%;border-radius:50%;border:1.5px dashed rgba(43,21,48,.18);animation:spin 60s linear infinite}
+.orbit::after{content:"";position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 6px rgba(224,105,74,.18)}
+.sun{position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe2b0,var(--sun) 45%,var(--coral) 100%);filter:blur(2px);opacity:.55}
+.hero-vis img{position:relative;width:92%;filter:drop-shadow(0 40px 50px rgba(43,21,48,.35));animation:float 6s ease-in-out infinite}
+.tag{position:absolute;background:#fff;border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:var(--shadow);display:flex;align-items:center;gap:8px;animation:float 7s ease-in-out infinite}
+.tag em{font-style:normal;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;background:var(--sand-2);font-size:14px}
+.tag.t1{left:-2%;top:18%}.tag.t2{right:-2%;bottom:16%;animation-delay:-2.5s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media(max-width:900px){.hero{padding-top:100px}.hero .wrap{grid-template-columns:1fr}.hero-vis{order:-1;max-width:330px;margin:0 auto;width:100%}.tag.t1{left:0;top:auto;bottom:6%}.tag.t2{right:0;bottom:-2%}}
+
+/* ===== Faixa de chips ===== */
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:rgba(255,250,244,.6);padding:16px 0}
+.marquee .tr{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite}
+.marquee span{font-weight:700;font-size:14.5px;white-space:nowrap;display:flex;align-items:center;gap:44px;color:var(--plum-soft)}
+.marquee span::after{content:"✦";color:var(--coral)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ===== Vídeo Dr. William ===== */
+.video{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.vbox{position:relative;aspect-ratio:9/14;max-height:620px;border-radius:30px;overflow:hidden;background:linear-gradient(160deg,var(--plum),#5d2c55);box-shadow:var(--shadow);display:grid;place-items:center;text-align:center;color:#fbeee4;padding:30px}
+.vbox video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;margin:0 auto 18px;animation:pulse 2.4s ease-in-out infinite}
+.play svg{width:30px;height:30px;fill:var(--sun);margin-left:4px}
+@keyframes pulse{50%{box-shadow:0 0 0 18px rgba(242,182,90,.08)}}
+.vbox small{display:block;opacity:.7;font-size:13px;margin-top:6px}
+.quote{font-family:var(--serif);font-size:clamp(26px,3vw,34px);line-height:1.25;margin:18px 0 22px}
+.sig{display:flex;align-items:center;gap:14px}
+.sig .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--sun),var(--coral));display:grid;place-items:center;color:#fff;font-family:var(--serif);font-size:22px}
+.sig b{display:block}.sig span{font-size:14px;color:var(--plum-soft)}
+@media(max-width:900px){.video{grid-template-columns:1fr}.vbox{max-width:380px;margin:0 auto;width:100%}}
+
+/* ===== Problema ===== */
+.dor-list{display:grid;gap:14px;margin-top:30px}
+.dor{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:rgba(255,250,244,.7);border:1px solid var(--line);font-weight:600}
+.dor i{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(224,105,74,.14);color:var(--coral);display:grid;place-items:center;font-style:normal;font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:34px}}
+.bigq{font-family:var(--serif);font-size:clamp(30px,3.6vw,46px);line-height:1.15}
+.bigq em{color:var(--coral)}
+
+/* ===== Os dois produtos ===== */
+.prod{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center}
+.prod img{width:150px;filter:drop-shadow(0 24px 26px rgba(43,21,48,.3));transition:transform .5s}
+.card:hover .prod img{transform:translateY(-8px) rotate(-3deg)}
+.pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:99px;background:var(--sand-2);color:var(--plum-2);margin-bottom:12px}
+.facts{list-style:none;margin-top:16px;display:grid;gap:9px}
+.facts li{display:flex;gap:10px;font-size:15.5px;color:var(--plum-soft)}
+.facts li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--coral)}
+.facts b{color:var(--plum)}
+@media(max-width:560px){.prod{grid-template-columns:1fr}.prod img{width:130px}}
+
+/* ===== Rotina (dia) ===== */
+.day{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:760px){.day{grid-template-columns:1fr}}
+.moment{display:flex;gap:20px;align-items:center}
+.moment .t{font-family:var(--serif);font-size:58px;line-height:1;color:var(--coral)}
+.moment.night{background:linear-gradient(160deg,var(--plum),#4a2448);color:#fbeee4;border-color:transparent}
+.moment.night p{color:rgba(251,238,228,.75)} .moment.night .t{color:var(--sun)}
+.moment.night .wm{color:rgba(242,182,90,.1)}
+.caps{display:flex;gap:6px;margin-top:12px}
+.caps span{width:30px;height:14px;border-radius:99px;background:linear-gradient(90deg,var(--coral) 50%,var(--sun) 50%)}
+.night .caps span{background:linear-gradient(90deg,#c9b7e6 50%,#fff 50%)}
+
+/* ===== Linha do ciclo ===== */
+.timeline{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.timeline::before{content:"";position:absolute;left:8%;right:8%;top:38px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--rose),var(--coral),var(--sun));transform-origin:left;transform:scaleX(var(--tl,0));transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.step .dot{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1.5px solid var(--line);box-shadow:var(--shadow);font-family:var(--serif);font-size:24px;margin-bottom:22px;position:relative;z-index:1}
+.step .dot small{font-family:var(--sans);font-size:9.5px;font-weight:800;letter-spacing:.14em;display:block;margin-top:4px;color:var(--plum-soft)}
+.step .dot div{text-align:center;line-height:1}
+@media(max-width:900px){.timeline{grid-template-columns:1fr}.timeline::before{left:37px;right:auto;top:8%;bottom:8%;width:3px;height:auto;transform:scaleY(var(--tl,0));transform-origin:top}}
+
+/* ===== Oferta ===== */
+.offer{background:linear-gradient(180deg,transparent,rgba(241,228,214,.85) 18%,rgba(241,228,214,.85) 82%,transparent)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;perspective:1200px}
+@media(max-width:960px){.plans{grid-template-columns:1fr;max-width:480px;margin:0 auto}}
+.plan{cursor:pointer;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;padding:26px 24px 24px}
+.plan.sel{border:2px solid var(--coral);box-shadow:0 30px 70px -30px rgba(224,105,74,.65)}
+.plan .flag{position:absolute;top:16px;right:16px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:99px;background:var(--plum);color:var(--sun)}
+.plan .flag.c{background:var(--coral);color:#fff}
+.plan .ttl{font-family:var(--serif);font-size:34px;line-height:1}
+.plan .sub{font-size:14px;color:var(--plum-soft);margin:6px 0 10px}
+.plan img{height:190px;width:auto;max-width:100%;object-fit:contain;margin:6px auto 14px;filter:drop-shadow(0 22px 24px rgba(43,21,48,.28));transition:transform .5s}
+.plan:hover img,.plan.sel img{transform:translateY(-6px) scale(1.03)}
+.plan .de{font-size:14.5px;color:var(--plum-soft);text-decoration:line-through}
+.plan .por{font-family:var(--serif);font-size:44px;line-height:1.05;font-variant-numeric:tabular-nums}
+.plan .por small{font-family:var(--sans);font-size:15px;font-weight:700}
+.plan .off{display:inline-block;margin-left:8px;font-size:13px;font-weight:800;color:#fff;background:var(--coral);padding:3px 9px;border-radius:8px;vertical-align:middle}
+.plan .dia{font-size:14px;color:var(--plum-soft);margin-top:4px}
+.plan ul{list-style:none;margin:16px 0 0;display:grid;gap:8px;font-size:14.5px}
+.plan li{display:flex;gap:9px}
+.plan li::before{content:"✓";color:var(--coral);font-weight:800}
+.plan li.no::before{content:"–";color:var(--plum-soft)}
+.plan .radio{position:absolute;top:18px;left:18px;width:22px;height:22px;border-radius:50%;border:2px solid rgba(43,21,48,.25)}
+.plan.sel .radio{border-color:var(--coral);background:radial-gradient(circle,var(--coral) 45%,transparent 50%)}
+.plan .ttl{margin-left:32px}.plan .sub{margin-left:32px}
+.buybox{margin:34px auto 0;max-width:720px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.buybox .btn{width:100%;max-width:460px;font-size:18px;padding:20px 30px}
+.chips{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:14px;background:#fff;border:1px dashed rgba(43,21,48,.3);font-size:14px;font-weight:600;cursor:default}
+.chip.cp{cursor:pointer;border-color:var(--coral)}
+.chip b{font-weight:800;letter-spacing:.06em;color:var(--coral)}
+.secure{font-size:13.5px;color:var(--plum-soft);display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+
+/* ===== Selos ===== */
+.seals{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;perspective:1200px}
+@media(max-width:900px){.seals{grid-template-columns:repeat(2,1fr)}}
+.seals .card{padding:24px 20px;text-align:center}
+.seals .ico{margin:0 auto 14px}
+.seals h3{font-family:var(--sans);font-size:16px;font-weight:800;margin-bottom:4px}
+.seals p{font-size:14px}
+
+/* ===== FAQ ===== */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:rgba(255,250,244,.85);border:1px solid var(--line);border-radius:20px;padding:0 24px;transition:box-shadow .3s}
+.faq details[open]{box-shadow:var(--shadow);background:#fff}
+.faq summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--sand-2);display:grid;place-items:center;font-size:20px;color:var(--coral);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--plum-soft);font-size:16px}
+
+/* ===== CTA final ===== */
+.final{text-align:center;padding:120px 0}
+.final .box{background:linear-gradient(160deg,var(--plum),#55264f);color:#fbeee4;border-radius:36px;padding:70px 30px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.final .box::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-160px;top:-200px;background:radial-gradient(circle,rgba(242,182,90,.45),transparent 65%)}
+.final h2{color:#fff}.final .lead{color:rgba(251,238,228,.78);margin:0 auto 30px}
+.final .ring{position:absolute;left:-120px;bottom:-160px;width:380px;height:380px;border-radius:50%;border:1.5px dashed rgba(242,182,90,.35);animation:spin 50s linear infinite}
+
+/* ===== Rodapé ===== */
+.ft{padding:60px 0 120px;border-top:1px solid var(--line);font-size:14.5px;color:var(--plum-soft)}
+.ft .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;margin-bottom:34px}
+@media(max-width:760px){.ft .cols{grid-template-columns:1fr}}
+.ft h4{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);margin-bottom:12px}
+.ft a{text-decoration:none}.ft a:hover{color:var(--coral)}
+.ft ul{list-style:none;display:grid;gap:7px}
+.pay{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pay span{font-size:11px;font-weight:800;letter-spacing:.08em;padding:6px 10px;border-radius:8px;background:#fff;border:1px solid var(--line);color:var(--plum)}
+.legal{font-size:12.5px;line-height:1.55;border-top:1px solid var(--line);padding-top:22px}
+
+/* ===== Barra fixa mobile + WhatsApp ===== */
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;align-items:center;gap:12px;padding:10px 10px 10px 18px;border-radius:22px;background:rgba(43,21,48,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fbeee4;box-shadow:0 20px 40px -14px rgba(0,0,0,.45);transform:translateY(130%);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.sticky.show{transform:none}
+.sticky .tx{flex:1;line-height:1.2;font-size:13px}
+.sticky .tx b{display:block;font-size:17px;color:#fff}
+.sticky .btn{padding:13px 18px;font-size:15px}
+@media(max-width:760px){.sticky{display:flex}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.7);transition:transform .25s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:30px;height:30px;fill:#fff}
+@media(max-width:760px){.wa{bottom:92px;width:52px;height:52px}}
+.toast{position:fixed;left:50%;top:22px;visibility:hidden;transform:translate(-50%,-220%);z-index:80;background:var(--plum);color:#fff;padding:12px 20px;border-radius:14px;font-weight:700;font-size:14px;transition:transform .35s}
+.toast.show{visibility:visible;transform:translate(-50%,0)}
+
+@media(max-width:760px){.section{padding:80px 0}.head{margin-bottom:38px}.card{padding:26px 22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero h1 .ln>span{transform:none}}
+</style>
+</head>
+<body>
+<canvas id="ciclo" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite">Cupom copiado!</div>
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="logo" href="https://botanikabrasil.com.br" aria-label="Botanika"><b>B</b>Botanika</a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#protocolo">O protocolo</a>
+      <a href="#rotina">Rotina</a>
+      <a href="#ciclo-dias">30 · 60 · 90</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-main btn-sm mag" href="#oferta">Escolher meu protocolo</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="badge reveal"><i>Novo</i> Protocolo Ciclo Fisiológico · Hair + Tri[Mg]</div>
+      <h1>
+        <span class="ln"><span>Cansada antes</span></span>
+        <span class="ln"><span>do meio-dia<span class="coral">?</span></span></span>
+        <span class="ln"><span class="it" style="color:var(--plum-2)">Comece pela base.</span></span>
+      </h1>
+      <p class="lead reveal">Quando a rotina pesa, o corpo sente primeiro: menos disposição, mais tensão, e cabelo, unha e pele ficando pra depois. O Protocolo Ciclo Fisiológico junta o <b>Hair</b> e o <b>Tri[Mg]</b> numa rotina simples, de manhã e à noite, pelo tempo que o corpo leva para responder.</p>
+      <div class="cta-row reveal">
+        <a class="btn btn-main mag" href="#oferta">Escolher meu protocolo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost mag" href="#protocolo">Entender o protocolo</a>
+      </div>
+      <p class="from reveal">A partir de <b>R$ 183,15</b> · frete grátis nos protocolos de 60 e 90 dias</p>
+      <div class="hero-stats reveal">
+        <div><strong><span class="num" data-target="14">0</span></strong>ativos no Hair</div>
+        <div><strong><span class="num" data-target="3">0</span></strong>formas de magnésio</div>
+        <div><strong><span class="num" data-target="3">0</span> cáps.</strong>por dia, no total</div>
+      </div>
+    </div>
+    <div class="hero-vis reveal">
+      <div class="sun"></div><div class="orbit"></div>
+      <img src="p60.webp" alt="Protocolo Ciclo Fisiológico: Hair Botanika e Tri[Mg] Complex" width="799" height="700" fetchpriority="high">
+      <div class="tag t1"><em>☀︎</em>Manhã: 1 Hair</div>
+      <div class="tag t2"><em>☾</em>Noite: 2 Tri[Mg]</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="tr">
+  <span>Biotina 45 mcg</span><span>Malato + bisglicinato + citrato</span><span>232 mg de magnésio por dia</span><span>Cisteína e metionina</span><span>Sem adição de açúcares</span><span>Sem glúten</span><span>Notificado na ANVISA</span>
+  <span>Biotina 45 mcg</span><span>Malato + bisglicinato + citrato</span><span>232 mg de magnésio por dia</span><span>Cisteína e metionina</span><span>Sem adição de açúcares</span><span>Sem glúten</span><span>Notificado na ANVISA</span>
+</div></div>
+
+<!-- VÍDEO DR. WILLIAM -->
+<section class="section" id="video">
+  <div class="wrap video">
+    <div class="vbox reveal" id="vbox">
+      <!-- VÍDEO DO DR. WILLIAM (gravação 16/12, edição até 21/12): troque este bloco por
+           <video src="dr-william.mp4" poster="dr-william.jpg" playsinline controls preload="metadata"></video> -->
+      <div>
+        <div class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></div>
+        <b>O Dr. William explica o protocolo</b>
+        <small>Vídeo em breve</small>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Quem montou</span>
+      <p class="quote">“Constância importa mais que intensidade. O protocolo é simples de propósito: para caber no seu dia e durar o tempo que o corpo precisa.”</p>
+      <div class="sig"><div class="av">W</div><div><b>Dr. William Araújo</b><span>Curadoria Botanika · @drwilliamaraujo</span></div></div>
+      <p class="lead" style="margin-top:24px">Nos próximos minutos você vai entender por que o protocolo junta esses dois produtos, como tomar e qual duração faz mais sentido para você.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="section" id="problema">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Você se reconhece?</span>
+      <h2>Não é falta de <span class="coral it">força de vontade</span>.</h2>
+      <p class="lead">Trabalho, casa, filhos, treino, tela até tarde. O dia acaba e você também. Aos poucos o corpo dá sinais, e eles costumam aparecer juntos.</p>
+      <div class="dor-list stag">
+        <div class="dor reveal"><i>1</i>Acorda cansada, mesmo depois de dormir.</div>
+        <div class="dor reveal"><i>2</i>Termina o dia com o corpo tenso e a cabeça cheia.</div>
+        <div class="dor reveal"><i>3</i>Percebe o cabelo mais fraco, a unha lascando, a pele sem viço.</div>
+        <div class="dor reveal"><i>4</i>Já tentou um suplemento aqui, outro ali, e não manteve.</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="bigq">O corpo prioriza o que é essencial. <em>Cabelo, unha e pele</em> ficam por último na fila dos nutrientes, e a disposição depende de minerais que a alimentação corrida nem sempre entrega.</p>
+      <p class="lead" style="margin-top:22px">Por isso o protocolo cuida das duas frentes ao mesmo tempo, todos os dias, por um ciclo inteiro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- O PROTOCOLO -->
+<section class="section" id="protocolo">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">O protocolo</span>
+      <h2>Dois produtos. <span class="coral it">Uma rotina.</span></h2>
+      <p class="lead">Cada um cuida de uma frente. Juntos, formam a base do seu dia.</p>
+    </div>
+    <div class="grid g2 stag">
+      <article class="card tilt reveal">
+        <span class="wm">01</span>
+        <div class="prod">
+          <img src="hair.webp" alt="Hair Botanika" width="439" height="700" loading="lazy">
+          <div>
+            <span class="pill">De manhã · 1 cápsula</span>
+            <h3>Hair Botanika</h3>
+            <p>14 ativos que contribuem para a manutenção de cabelos, unhas e pele normais.</p>
+            <ul class="facts">
+              <li><span><b>Biotina 45 mcg</b>, zinco, selênio e ferro</span></li>
+              <li><span><b>Cisteína e metionina</b>, aminoácidos que formam a queratina</span></li>
+              <li><span><b>Vitaminas A, E, B1, B2 e B5</b> + licopeno</span></li>
+              <li><span>O pote rende <b>60 dias</b></span></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="card tilt reveal">
+        <span class="wm">02</span>
+        <div class="prod">
+          <img src="tri.webp" alt="Tri[Mg] Complex" width="372" height="700" loading="lazy">
+          <div>
+            <span class="pill">À noite · 2 cápsulas</span>
+            <h3>Tri[Mg] Complex</h3>
+            <p>Três formas de magnésio que contribuem para o relaxamento muscular e o metabolismo energético.</p>
+            <ul class="facts">
+              <li><span><b>Malato</b>, ligado ao metabolismo energético</span></li>
+              <li><span><b>Bisglicinato</b>, gentil com o sistema digestivo</span></li>
+              <li><span><b>Citrato</b>, de boa absorbância · <b>232 mg</b> por dia</span></li>
+              <li><span>O pote rende <b>30 dias</b></span></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ROTINA -->
+<section class="section" id="rotina">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Como tomar</span>
+      <h2>Dois momentos. <span class="coral it">Três cápsulas.</span></h2>
+      <p class="lead">Sem pó, sem preparo, sem sabor. Deixe os dois potes no mesmo lugar para não esquecer.</p>
+    </div>
+    <div class="day stag">
+      <div class="card tilt moment reveal">
+        <span class="wm">☀︎</span>
+        <div class="t">07h</div>
+        <div>
+          <h3>Manhã</h3>
+          <p><b>1 cápsula de Hair</b> com água, junto com o café da manhã.</p>
+          <div class="caps" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+      <div class="card tilt moment night reveal">
+        <span class="wm">☾</span>
+        <div class="t">21h</div>
+        <div>
+          <h3>Noite</h3>
+          <p><b>2 cápsulas de Tri[Mg]</b> com água. Muita gente prefere à noite, mas você pode ajustar ao seu horário.</p>
+          <div class="caps" aria-hidden="true"><span></span><span></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="lead center reveal" style="margin:30px auto 0;font-size:16px">Esqueceu um dia? Retome no dia seguinte, sem dobrar a dose. O que conta é a constância.</p>
+  </div>
+</section>
+
+<!-- 30 / 60 / 90 -->
+<section class="section" id="ciclo-dias">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Por que um ciclo</span>
+      <h2>Cabelo e unha respondem <span class="coral it">em meses</span>, não em dias.</h2>
+      <p class="lead">Cabelos, unhas e pele têm ciclos de renovação que vão de semanas a meses. Por isso a recomendação é usar o Hair por pelo menos 60 a 90 dias, e o magnésio de forma contínua, todo dia.</p>
+    </div>
+    <div class="timeline" id="tl">
+      <div class="step reveal">
+        <div class="dot"><div>30<small>DIAS</small></div></div>
+        <div class="card tilt"><span class="wm">30</span><h3>Criar o hábito</h3><p>O primeiro mês é para a rotina entrar no automático: manhã e noite, sem pular. É o tempo mínimo recomendado para o magnésio.</p></div>
+      </div>
+      <div class="step reveal">
+        <div class="dot"><div>60<small>DIAS</small></div></div>
+        <div class="card tilt"><span class="wm">60</span><h3>Manter a constância</h3><p>Um pote inteiro de Hair e dois de Tri[Mg]. É o mínimo recomendado para o Hair, porque fio e unha têm ciclo longo.</p></div>
+      </div>
+      <div class="step reveal">
+        <div class="dot"><div>90<small>DIAS</small></div></div>
+        <div class="card tilt"><span class="wm">90</span><h3>Fechar o ciclo</h3><p>O ciclo completo, com o maior desconto. Para quem quer dar ao corpo o tempo inteiro que ele leva para responder.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="section offer" id="oferta">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Escolha seu protocolo</span>
+      <h2>Quanto maior o ciclo, <span class="coral it">maior o desconto</span>.</h2>
+      <p class="lead">A quantidade de potes já vem certa para cada duração. Você só escolhe por quanto tempo quer cuidar de você.</p>
+    </div>
+    <div class="plans stag" role="radiogroup" aria-label="Duração do protocolo">
+      <button type="button" class="card plan tilt reveal" role="radio" aria-checked="false" data-v="68727960469736" data-n="30 dias" data-p="183,15">
+        <span class="radio" aria-hidden="true"></span>
+        <div class="ttl">30 dias</div>
+        <div class="sub">1 Hair + 1 Tri[Mg]</div>
+        <img src="p30.webp" alt="1 Hair Botanika e 1 Tri[Mg] Complex" width="642" height="700" loading="lazy">
+        <div class="de">De R$ 203,50</div>
+        <div class="por"><small>R$</small> 183,15 <span class="off">-10%</span></div>
+        <div class="dia">R$ 6,11 por dia</div>
+        <ul><li>Para começar o hábito</li><li class="no">Frete calculado no carrinho</li></ul>
+      </button>
+      <button type="button" class="card plan tilt reveal sel" role="radio" aria-checked="true" data-v="68727960666344" data-n="60 dias" data-p="253,56">
+        <span class="flag c">Menor custo por dia</span>
+        <span class="radio" aria-hidden="true"></span>
+        <div class="ttl">60 dias</div>
+        <div class="sub">1 Hair + 2 Tri[Mg]</div>
+        <img src="p60.webp" alt="1 Hair Botanika e 2 Tri[Mg] Complex" width="799" height="700" loading="lazy">
+        <div class="de">De R$ 298,30</div>
+        <div class="por"><small>R$</small> 253,56 <span class="off">-15%</span></div>
+        <div class="dia">R$ 4,23 por dia</div>
+        <ul><li>Tempo mínimo recomendado para o Hair</li><li><b>Frete grátis</b></li></ul>
+      </button>
+      <button type="button" class="card plan tilt reveal" role="radio" aria-checked="false" data-v="68727960731880" data-n="90 dias" data-p="411,48">
+        <span class="flag">Ciclo completo</span>
+        <span class="radio" aria-hidden="true"></span>
+        <div class="ttl">90 dias</div>
+        <div class="sub">2 Hair + 3 Tri[Mg]</div>
+        <img src="p90.webp" alt="2 Hair Botanika e 3 Tri[Mg] Complex" width="1000" height="645" loading="lazy">
+        <div class="de">De R$ 501,80</div>
+        <div class="por"><small>R$</small> 411,48 <span class="off">-18%</span></div>
+        <div class="dia">R$ 4,57 por dia</div>
+        <ul><li>O maior desconto do protocolo</li><li><b>Frete grátis</b></li></ul>
+      </button>
+    </div>
+    <div class="buybox reveal">
+      <a class="btn btn-main mag" id="buy" href="https://botanikabrasil.com.br/cart/68727960666344:1">Quero o protocolo de 60 dias · R$ 253,56</a>
+      <div class="chips">
+        <button type="button" class="chip cp" id="cupom" aria-label="Copiar cupom BOTANIKA">🏷️ Cupom <b>BOTANIKA</b>: +5% OFF · toque para copiar</button>
+        <span class="chip">🚚 Frete grátis nos protocolos de 60 e 90 dias</span>
+      </div>
+      <div class="secure"><span>🔒 Compra segura</span><span>PIX, cartão e boleto</span><span>Envio com rastreamento para todo o Brasil</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SELOS -->
+<section class="section" id="seguranca">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Qualidade</span>
+      <h2>Feito com <span class="coral it">cuidado</span>, do rótulo ao pote.</h2>
+    </div>
+    <div class="seals stag">
+      <div class="card tilt reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Notificado na ANVISA</h3><p>Suplemento alimentar regularizado.</p></div>
+      <div class="card tilt reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.3 2.3 4.7-5"/></svg></div><h3>Certificação GMP</h3><p>Boas práticas de fabricação, by GSA.</p></div>
+      <div class="card tilt reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/></svg></div><h3>Testado em laboratório</h3><p>Lotes rastreáveis.</p></div>
+      <div class="card tilt reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg></div><h3>Garantia de 7 dias</h3><p>Não gostou? Fale com a gente.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="duvidas">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas <span class="coral it">frequentes</span></h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Por que a quantidade de Hair e de Tri[Mg] não é igual?</summary><p>Porque cada pote rende um tempo diferente. O Hair tem 60 cápsulas e se toma 1 por dia, então rende 60 dias. O Tri[Mg] tem 60 cápsulas e se toma 2 por dia, então rende 30 dias. Por isso: 30 dias = 1 Hair + 1 Tri[Mg]; 60 dias = 1 Hair + 2 Tri[Mg]; 90 dias = 2 Hair + 3 Tri[Mg].</p></details>
+      <details class="reveal"><summary>Em quanto tempo vou perceber diferença?</summary><p>Cada organismo responde de um jeito. Para o magnésio, a recomendação é uso contínuo por pelo menos 30 dias. Para cabelos, unhas e pele, pelo menos 60 a 90 dias, porque eles têm ciclos de renovação longos. Não prometemos resultado em prazo fixo.</p></details>
+      <details class="reveal"><summary>Qual duração devo escolher?</summary><p>Se quer só começar o hábito, o de 30 dias. Se quer o tempo mínimo recomendado para o Hair, o de 60 dias, que tem o menor custo por dia e frete grátis. Se quer o ciclo completo com o maior desconto, o de 90 dias.</p></details>
+      <details class="reveal"><summary>Posso tomar junto com outros suplementos?</summary><p>Em geral, sim. Se você já usa ferro, iodo, zinco ou magnésio, consulte um profissional de saúde para ajustar as doses.</p></details>
+      <details class="reveal"><summary>Gestantes e lactantes podem usar?</summary><p>Só com orientação de um médico ou nutricionista. A suplementação nesse período deve ser sempre acompanhada por um profissional.</p></details>
+      <details class="reveal"><summary>Tem glúten, açúcar ou lactose?</summary><p>Os dois não contêm glúten e não têm adição de açúcares. Alérgicos: podem conter traços de leite e soja.</p></details>
+      <details class="reveal"><summary>O cupom BOTANIKA vale no protocolo?</summary><p>Vale: são mais 5% de desconto sobre o preço do protocolo. É só aplicar o cupom no carrinho.</p></details>
+      <details class="reveal"><summary>Como funciona o frete?</summary><p>Os protocolos de 60 e 90 dias têm frete grátis para todo o Brasil. No de 30 dias, o frete é calculado no carrinho pelo seu CEP. O envio tem rastreamento.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <div class="box reveal">
+      <div class="ring" aria-hidden="true"></div>
+      <span class="eyebrow" style="color:var(--sun)">Seu próximo ciclo começa hoje</span>
+      <h2>Manhã, noite, <span class="it" style="color:var(--sun)">repete</span>.</h2>
+      <p class="lead">Três cápsulas por dia, dois potes no mesmo lugar e um ciclo inteiro para o corpo responder no tempo dele.</p>
+      <a class="btn btn-main mag" href="#oferta">Escolher meu protocolo</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="https://botanikabrasil.com.br"><b>B</b>Botanika</a>
+        <p style="margin-top:14px">Suplementos com fórmula clara, dose de verdade e curadoria do Dr. William Araújo.</p>
+        <div class="pay"><span>PIX</span><span>VISA</span><span>MASTER</span><span>ELO</span><span>AMEX</span><span>BOLETO</span></div>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <ul>
+          <li><a href="mailto:contato@botanikabrasil.com.br">contato@botanikabrasil.com.br</a></li>
+          <li><a href="https://wa.me/5531972679362" target="_blank" rel="noopener">WhatsApp (31) 97267-9362</a></li>
+          <li>Seg a Sex, das 9h às 18h</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <ul>
+          <li><a href="https://instagram.com/botanikabrasil" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://youtube.com/@BotanikaBrasil" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://botanikabrasil.com.br" target="_blank" rel="noopener">Loja Botanika</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">Suplementos alimentares. Não substituem uma alimentação equilibrada e hábitos de vida saudáveis. Este produto não é um medicamento e não se destina a diagnosticar, tratar, curar ou prevenir doenças. Não exceder a recomendação diária de consumo indicada na embalagem. Mantenha fora do alcance de crianças. Gestantes, lactantes e crianças: somente sob orientação de profissional de saúde. Alérgicos: podem conter traços de leite e soja. Em caso de dúvida, consulte um médico ou nutricionista. © <span id="yr">2026</span> Botanika.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <div class="tx">Protocolo <span id="stN">60 dias</span><b>R$ <span id="stP">253,56</span></b></div>
+  <a class="btn btn-main" id="stBuy" href="https://botanikabrasil.com.br/cart/68727960666344:1">Comprar</a>
+</div>
+<a class="wa" href="https://wa.me/5531972679362?text=Oi!%20Quero%20saber%20mais%20sobre%20o%20Protocolo%20Ciclo%20Fisiol%C3%B3gico." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg></a>
+
+<script>
+(function(){
+  'use strict';
+  var doc=document.documentElement, body=document.body;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  requestAnimationFrame(function(){ body.classList.add('loaded'); });
+
+  /* ---------- Fundo-assinatura: o ciclo (anel de partículas que se completa com a rolagem) ---------- */
+  var cv=document.getElementById('ciclo'), cx=cv.getContext('2d');
+  var W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,2), P=[], N=0, mouse={x:-9999,y:-9999}, prog=0, progT=0, t0=performance.now();
+  var cols=['224,105,74','242,182,90','233,167,160','74,36,72'];
+  function size(){
+    W=cv.clientWidth; H=cv.clientHeight; cv.width=W*DPR; cv.height=H*DPR; cx.setTransform(DPR,0,0,DPR,0,0);
+    N=W<700?110:210; P=[];
+    for(var i=0;i<N;i++){ P.push({a:i/N*Math.PI*2, r:(Math.random()-.5)*2, s:.6+Math.random()*1.8, c:cols[i%4], o:Math.random()*Math.PI*2, ox:0, oy:0}); }
+  }
+  function frame(now){
+    var t=(now-t0)/1000; cx.clearRect(0,0,W,H);
+    prog+= (progT-prog)*.06;
+    var R=Math.min(W,H)*(W<700?.46:.38), CX=W*(W<700?.5:.72), CY=H*.5;
+    // trilho do ciclo
+    cx.lineWidth=1; cx.strokeStyle='rgba(43,21,48,.07)'; cx.beginPath(); cx.arc(CX,CY,R,0,Math.PI*2); cx.stroke();
+    // arco de progresso 0→360 (30/60/90)
+    var g=cx.createLinearGradient(CX-R,CY,CX+R,CY); g.addColorStop(0,'rgba(233,167,160,.55)'); g.addColorStop(.5,'rgba(224,105,74,.55)'); g.addColorStop(1,'rgba(242,182,90,.6)');
+    cx.lineWidth=2.4; cx.strokeStyle=g; cx.beginPath(); cx.arc(CX,CY,R,-Math.PI/2,-Math.PI/2+prog*Math.PI*2); cx.stroke();
+    for(var k=1;k<=3;k++){ var ang=-Math.PI/2+k/3*Math.PI*2, on=prog>=k/3-.004; cx.fillStyle=on?'rgba(224,105,74,.75)':'rgba(43,21,48,.14)'; cx.beginPath(); cx.arc(CX+Math.cos(ang)*R,CY+Math.sin(ang)*R,on?5:3.5,0,Math.PI*2); cx.fill(); }
+    for(var i=0;i<N;i++){
+      var p=P[i], a=p.a+t*.035, wob=Math.sin(t*.8+p.o)*10, rr=R+p.r*26+wob;
+      var x=CX+Math.cos(a)*rr, y=CY+Math.sin(a)*rr;
+      var dx=x-mouse.x, dy=y-mouse.y, d2=dx*dx+dy*dy;
+      if(d2<16000){ var f=(1-d2/16000)*26, d=Math.sqrt(d2)||1; p.ox+=(dx/d*f-p.ox)*.12; p.oy+=(dy/d*f-p.oy)*.12; } else { p.ox*=.92; p.oy*=.92; }
+      var lit=((a+Math.PI/2)%(Math.PI*2)+Math.PI*2)%(Math.PI*2) <= prog*Math.PI*2;
+      cx.fillStyle='rgba('+p.c+','+(lit?.55:.16)+')';
+      cx.beginPath(); cx.arc(x+p.ox,y+p.oy,p.s*(lit?1.25:1),0,Math.PI*2); cx.fill();
+    }
+    if(!reduce) requestAnimationFrame(frame);
+  }
+  size(); window.addEventListener('resize',function(){ clearTimeout(size.t); size.t=setTimeout(size,150); });
+  if(fine) window.addEventListener('mousemove',function(e){ mouse.x=e.clientX; mouse.y=e.clientY; },{passive:true});
+  requestAnimationFrame(frame);
+
+  /* ---------- Rolagem: header, progresso do ciclo, reveal, count-up, barra fixa ---------- */
+  var hd=document.getElementById('hd'), sticky=document.getElementById('sticky'), offer=document.getElementById('oferta'), tl=document.getElementById('tl');
+  var revs=[].slice.call(document.querySelectorAll('.reveal')), nums=[].slice.call(document.querySelectorAll('.num'));
+  function countUp(el){
+    if(el.dataset.done) return; el.dataset.done=1;
+    var to=+el.dataset.target, st=performance.now(), dur=1200;
+    (function step(n){ var k=Math.min(1,(n-st)/dur), v=Math.round(to*(1-Math.pow(1-k,3))); el.textContent=v.toLocaleString('pt-BR'); if(k<1) requestAnimationFrame(step); })(st);
+  }
+  function onScroll(){
+    var y=window.scrollY||doc.scrollTop, vh=window.innerHeight, max=(doc.scrollHeight-vh)||1;
+    hd.classList.toggle('on',y>20);
+    progT=Math.min(1,y/max*1.08);
+    for(var i=revs.length-1;i>=0;i--){ var r=revs[i].getBoundingClientRect(); if(r.top<vh*.9){ revs[i].classList.add('visible'); revs.splice(i,1); } }
+    nums.forEach(function(n){ if(n.getBoundingClientRect().top<vh*.95) countUp(n); });
+    var tr=tl.getBoundingClientRect(); tl.style.setProperty('--tl', Math.max(0,Math.min(1,(vh*.85-tr.top)/(tr.height||1))));
+    var o=offer.getBoundingClientRect(); sticky.classList.toggle('show', y>vh*.7 && !(o.top<vh && o.bottom>0));
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); window.addEventListener('load',onScroll); onScroll();
+  if(reduce){ revs.forEach(function(r){ r.classList.add('visible'); }); }
+
+  /* ---------- Tilt 3D + glow que segue o cursor + botões magnéticos (desktop) ---------- */
+  if(fine && !reduce){
+    [].forEach.call(document.querySelectorAll('.tilt'),function(c){
+      c.addEventListener('mousemove',function(e){
+        var b=c.getBoundingClientRect(), px=(e.clientX-b.left)/b.width, py=(e.clientY-b.top)/b.height;
+        c.style.setProperty('--mx',(px*100)+'%'); c.style.setProperty('--my',(py*100)+'%');
+        c.style.transform='perspective(1000px) rotateX('+((.5-py)*7)+'deg) rotateY('+((px-.5)*9)+'deg) translateY(-8px) scale(1.02)';
+      });
+      c.addEventListener('mouseleave',function(){ c.style.transform=''; });
+    });
+    [].forEach.call(document.querySelectorAll('.mag'),function(b){
+      b.addEventListener('mousemove',function(e){ var r=b.getBoundingClientRect(); b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'; });
+      b.addEventListener('mouseleave',function(){ b.style.transform=''; });
+    });
+  }
+
+  /* ---------- Oferta: seleção do protocolo muda o link do carrinho ---------- */
+  var SHOP='https://botanikabrasil.com.br/cart/';
+  var plans=[].slice.call(document.querySelectorAll('.plan')), buy=document.getElementById('buy'), stBuy=document.getElementById('stBuy');
+  function pick(p){
+    plans.forEach(function(x){ x.classList.toggle('sel',x===p); x.setAttribute('aria-checked',x===p?'true':'false'); });
+    var href=SHOP+p.dataset.v+':1';
+    buy.href=href; stBuy.href=href;
+    buy.textContent='Quero o protocolo de '+p.dataset.n+' · R$ '+p.dataset.p;
+    document.getElementById('stN').textContent=p.dataset.n; document.getElementById('stP').textContent=p.dataset.p;
+  }
+  plans.forEach(function(p){ p.addEventListener('click',function(){ pick(p); }); });
+
+  /* ---------- Cupom: toque para copiar ---------- */
+  var toast=document.getElementById('toast');
+  document.getElementById('cupom').addEventListener('click',function(){
+    var done=function(){ toast.classList.add('show'); setTimeout(function(){ toast.classList.remove('show'); },1800); };
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText('BOTANIKA').then(done,done); }
+    else { var ta=document.createElement('textarea'); ta.value='BOTANIKA'; body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(_){} body.removeChild(ta); done(); }
+  });
+})();
+</script>
+</body>
+</html>
