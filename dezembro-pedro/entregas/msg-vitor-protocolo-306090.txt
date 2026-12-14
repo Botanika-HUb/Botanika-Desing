@@ -1,0 +1,20 @@
+@Vitor, preciso de 3 OKs seus pra subir hoje o *Protocolo Ciclo Fisiológico* (Hair + Tri[Mg]) na Shopify 👇
+
+*Como fica:*
+• 30 dias = 1 Hair + 1 Tri[Mg]: de R$ 203,50 por *R$ 183,15* (10%)
+• 60 dias = 1 Hair + 2 Tri[Mg]: de R$ 298,30 por *R$ 253,56* (15%)
+• 90 dias = 2 Hair + 3 Tri[Mg]: de R$ 501,80 por *R$ 411,48* (18%)
+_(O Hair rende 60 dias e o Tri[Mg] rende 30, por isso a quantidade não é igual)_
+
+*1) Frete*
+Pela regra atual (grátis acima de R$ 349), só o de 90 dias sai com frete grátis. O de 30 e o de 60 pagam frete.
+Sugestão: *frete grátis nas 3 durações*, com um frete próprio a R$ 0 só pra esses 3 produtos. Assim não depende de cupom nem de campanha. Pode ser?
+
+*2) Semana Natalina (16 a 21/12)*
+As faixas de 7/10/12% valem pra todos os produtos. Sem ajuste, o protocolo de 90 dias chega a *30% de desconto* (18% + 12%).
+Sugestão: *tirar o protocolo e os kits das faixas*, como fizemos no Dia D. Pode ser?
+
+*3) Pedido de teste*
+Eu simulo as 3 durações na Shopify, sem gerar pedido. Precisamos de pedido real de teste também? Se sim, quem faz?
+
+Com o OK, eu subo hoje. Os anúncios e a LP (22/12) já podem apontar pra esses links.
