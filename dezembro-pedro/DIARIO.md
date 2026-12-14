@@ -484,3 +484,17 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - 17 cupons reativados com endsAt 2026-12-16T03:00Z: BOTANIKA, LIVE8, RECUPERA10/10MAIL/10ZAP, RECUPERA5, VOLTA5/10, ANOVA10, AVALIAY646RF, Recompra ML, Nova Saúde 15% e frete, ORTOP, JOELHO5, DIRECT10 e Pesquisa ICP ✅.
 - Descontos automáticos: 23 ativos (Upsell + 22 kits). Às 23h00 de 15/12 os kits saem, sobra 1 e há vaga para a Natalina ✅.
 - Testes (draftOrderCalculate): Hair ×3 = 10% ✅ · BOTANIKA 5% ✅ · DIRECT10 10% ✅ · VICTORIA 5% ✅ · R$ 293 paga frete, R$ 384 sai grátis (≥ R$ 349) ✅. A home já não mostra Dia D nem brinde.
+
+### 14/12 · Protocolo Ciclo Fisiológico 30/60/90 (tarefa mcp-1796232621947-9-be643, OK do Pedro)
+- Decisões do Pedro: frete grátis a partir do de 60 dias; protocolo e kits fora das faixas da Natalina; teste por simulação (sem pedido real).
+- Sessão do tema avisada antes (send_message).
+- Criados e publicados na Loja virtual (tipo Kit, tags kit/protocolo, CONTINUE, coleções "Todos os produtos"; fotos provisórias = Hair + Tri):
+  | Produto | Variante | De | Por |
+  |---|---|---|---|
+  | 30 dias (1 Hair + 1 Tri) · /products/protocolo-ciclo-fisiologico-30-dias | 68727960469736 | 203,50 | 183,15 (10%) |
+  | 60 dias (1 Hair + 2 Tri) · /products/protocolo-ciclo-fisiologico-60-dias | 68727960666344 | 298,30 | 253,56 (15%) |
+  | 90 dias (2 Hair + 3 Tri) · /products/protocolo-ciclo-fisiologico-90-dias | 68727960731880 | 501,80 | 411,48 (18%) |
+- Perfil de envio "Protocolo · frete grátis (60 e 90 dias)" (DeliveryProfile 118408741096): Brasil, R$ 0, só as variantes de 60 e 90.
+- Simulação (draftOrderCalculate, sem pedido): 30 dias 183,15 + frete (SEDEX 8,45 / PAC 13,60) ✅ · 60 dias 253,56 frete grátis ✅ · 90 dias 411,48 frete grátis ✅ · 60 dias + Tri avulso: cobra frete só do Tri (8,45) · BOTANIKA soma 5% no protocolo (como nos outros kits).
+- Agendamentos da Natalina ajustados: faixas só na coleção [ESCADA] Suplementos (sem kits/protocolos); teste de 16/12 confere protocolo sem faixa e 60 dias com frete grátis.
+- Pendente: fotos próprias e página (tarefa "Criar as fotos e as páginas dos kits"), comentário/conclusão no Alliance (aguarda OK).
