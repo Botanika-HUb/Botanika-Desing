@@ -498,3 +498,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Simulação (draftOrderCalculate, sem pedido): 30 dias 183,15 + frete (SEDEX 8,45 / PAC 13,60) ✅ · 60 dias 253,56 frete grátis ✅ · 90 dias 411,48 frete grátis ✅ · 60 dias + Tri avulso: cobra frete só do Tri (8,45) · BOTANIKA soma 5% no protocolo (como nos outros kits).
 - Agendamentos da Natalina ajustados: faixas só na coleção [ESCADA] Suplementos (sem kits/protocolos); teste de 16/12 confere protocolo sem faixa e 60 dias com frete grátis.
 - Pendente: fotos próprias e página (tarefa "Criar as fotos e as páginas dos kits"), comentário/conclusão no Alliance (aguarda OK).
+- Alliance (OK do Pedro): comentário com preços, links e teste, em nome do Vitor; tarefa do protocolo marcada como **feita**.
