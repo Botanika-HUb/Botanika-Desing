@@ -590,3 +590,17 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 | LP com os vídeos do Dr. William | edição dos vídeos (gravação 16/12) | aguardando |
 | 4 páginas stories (Hair, Tri, TetraVit, Ômega) | vídeo vertical (Otávio, prazo hoje 15/12) | aguardando; dá para adiantar a faixa normal de início de carrinho (3 meses, sem campanha) |
 | Mãe OTIMIZAÇÕES · CRIATIVOS | filhas | fecha junto |
+
+### 15/12 · Faixa normal de início de carrinho (páginas stories)
+- Só leitura, Shopify (relatório de sessões por página de entrada). Sessões que entraram na página do produto e adicionaram algo ao carrinho.
+- Período 15/09 a 14/12, só dias sem campanha (41 dias): 20–21/09, 23/09, 29/09–09/10, 12–18/10, 26/10–01/11, 29/11, 01–11/12, 14/12. Fora: Semana do Cliente, Dias D, Lançamento, Semana Rosa, 02–28/11, Cyber, Dia D 12–13/12.
+- Faixa normal = metade central das semanas (semanas com ≥100 sessões).
+
+| Produto | Sessões | Com carrinho | Média | Faixa normal |
+|---|---|---|---|---|
+| Hair | 22.638 | 797 | 3,5% | 3,2% a 3,7% |
+| Tri[Mg] Complex | 7.827 | 258 | 3,3% | 2,6% a 3,7% |
+| TetraVit D | 3.026 | 124 | 4,1% | 2,6% a 5,9% |
+| Super Ômega 3 | 1.263 | 48 | 3,8% | 3,4% a 4,2% (só 4 semanas com volume) |
+
+- Escrever nas 4 tarefas do Alliance: aguarda OK do Pedro.
