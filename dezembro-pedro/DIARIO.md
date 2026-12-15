@@ -657,3 +657,9 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Conferido no celular: Hair (stories → galeria → caixa B → vídeos → avaliações → FAQ).
 - Conferidos no celular também Tri, TetraVit e Ômega: stories → título → caixa B (1/2/3 potes, cupom, Comprar, garantia) → vídeos → avaliações → FAQ. A galeria sai em branco na captura também na página B normal (?ab_pdp=b), então é carregamento da ferramenta de captura, não erro das páginas stories.
 - Com OK do Pedro, limpei o tema 7 (169314255080): apaguei sections/bk-stories.liquid e os 4 product.stories-*.json (commit do tema 13033d7). Nada mais usava esses arquivos. Agora as páginas stories só existem no tema "7 + teste A/B" (169780510952). Sessão do tema avisada.
+- Stories sem repetir o carrossel "Veja quem já usa" (OK do Pedro). 11 de 20 vídeos repetiam. Trocas:
+  - Hair: JRHAIR01 → JRHAIR02; Rayssa HAIR 1 → Hair BOTANIKA1 (Aline); Dra. Naiana "cabelo bonito" → Hair 3.MP4.
+  - Tri: Lucca → JRTRI01 (corte em 38s, antes de "vai lá no Instagram"); TriMgComplex → TriMgComplex2; JRTRI02 → trimg-video-1; Tri Mg (Dhara) → MGTRI03. MGTRI01 fica.
+  - TetraVit: TetraVitD → TetraVitD2; Tetra Vit D (Dhara) → MGTETRA02.
+  - Ômega: saem Dra. Cley e "Omega 3 1"; ficam 2 vídeos (7 sinais e Top 3 da rotina). Não há outro vídeo de Ômega no banco.
+  - Vídeos novos que citam cupom falam do 5OFF, que existe (5%). Todos conferidos como READY nos Arquivos.
