@@ -664,3 +664,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - Ômega: saem Dra. Cley e "Omega 3 1"; ficam 2 vídeos (7 sinais e Top 3 da rotina). Não há outro vídeo de Ômega no banco.
   - Vídeos novos que citam cupom falam do 5OFF, que existe (5%). Todos conferidos como READY nos Arquivos.
 - Botão Comprar dos stories agora rola até a galeria de fotos do produto (pedido do Pedro). Destino: `.main-product .product-detail__media` (reserva: slide-with-thumbs, #bkh). Nas 4 páginas, no tema 169780510952.
+
+### 15/12 · Vídeos das creators (18/12): situação
+- Drive conferido de novo: nenhum vídeo novo desde 14/12 (Victoria vazia; Suzana, Julia Colares e Leonardo sem pasta). Naiana já editada em 09/12.
+- Pedro já cobrou a Fátima. Reconferir o Drive em 16/12 e 17/12; se chegar vídeo, editar no mesmo dia.
+- Em aberto: decidir se os 2 editados da Naiana vão já para o Otávio.
