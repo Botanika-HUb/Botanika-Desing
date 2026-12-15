@@ -569,3 +569,13 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - A ocorrência começa em 18/12. As UGCs sobem os vídeos na quinta (17/12).
 - Busca no Drive desde 10/12: não há vídeo novo de Anna Luiza ou Damaris na Botanika. O único da Brenda é do Revita (NANORETINAL), fora do escopo.
 - Nada a fazer hoje. Conferir o Drive na quinta 17/12 e, se faltar vídeo, avisar o Vitor no mesmo dia.
+
+### 15/12 · Tarefas de 21/12: protocolo (só leitura)
+- **Editar os vídeos do protocolo:** depende da gravação do Vitor com o Dr. William, marcada para **16/12**. Começa em 17/12.
+- **Criar os estáticos do protocolo:** já está liberada (os roteiros do Otávio foram concluídos em 09/12). Mas o doc do Otávio só define vídeo (4 vídeos × 3 ganchos = 12 anúncios); **não diz a quantidade de estáticos.**
+- **A/B rotina de 21/12:** existe (rec-1797337776541-16fxf). A dúvida de recriar a ocorrência está resolvida.
+- **O roteiro ainda diverge da Shopify, e a gravação é amanhã:**
+  1. Vídeo 3: "60 dias vem com dois potes de cada; 90 com três potes de cada". Na Shopify é 60 = 1 Hair + 2 Tri e 90 = 2 Hair + 3 Tri.
+  2. Vídeo 3: "o de 30 dias… com 10% de desconto e frete grátis". Na Shopify o frete grátis é só no 60 e no 90 (decisão do Pedro); o de 30 paga frete (simulação de hoje).
+  3. Vídeo 2: "O Hair reúne quatro nutrientes". O Hair tem 14 ativos.
+- Rascunho da mensagem ao Vitor/Otávio entregue ao Pedro. Nada foi enviado.
