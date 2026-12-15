@@ -655,3 +655,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - A seção stories força a versão B só nessas páginas (não sorteia nem marca o carrinho). Comprar rola até a caixa B (#bkh).
 - Arquivos novos: sections/bk-stories.liquid + templates/product.stories-{hair,tri,tetravit,omega}.json. Commit do tema 15524b9. Sessão do tema avisada.
 - Conferido no celular: Hair (stories → galeria → caixa B → vídeos → avaliações → FAQ).
+- Conferidos no celular também Tri, TetraVit e Ômega: stories → título → caixa B (1/2/3 potes, cupom, Comprar, garantia) → vídeos → avaliações → FAQ. A galeria sai em branco na captura também na página B normal (?ab_pdp=b), então é carregamento da ferramenta de captura, não erro das páginas stories.
