@@ -647,3 +647,11 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Stories Hair: 2º vídeo trocado de novo, agora pelo JRHAIR01 ("tomei biotina e nada mudou"), para não repetir a Rayssa e sem Lissia. Commit tema 5cdd7ba.
 - Stories (4 páginas): o "Comprar" agora rola até o seletor de potes do tema, com a seta para baixo. Sem o seletor na página, abre a gaveta. Commit tema 1a875f5.
 - Stories (4 páginas): ocultados a galeria de fotos, o título, as avaliações/"clientes satisfeitos", o preço/"sai por", ingredientes e alérgenos, "pessoas vendo agora" e compartilhar. Depois dos stories vêm direto os potes. Só nos modelos stories; o produto padrão não mudou. Commit tema 00569f3.
+
+### 15/12 · Stories + PDP B (pedido do Pedro)
+- Pedro não gostou da versão sem galeria. Novo formato: stories no topo e, abaixo, a página completa da **PDP B** do teste A/B.
+- O tema 7 (169314255080) não tem a PDP B. Montei no tema **"7 · BASE PADRÃO · sem campanhas + teste A/B" (169780510952)**, cópia do tema do teste, sem publicar.
+- Os 4 produtos usam o modelo padrão `product.json` (é ele que tem a caixa de compra B). Cada `product.stories-*.json` = seção stories + `product.json` inteiro. Galeria e títulos voltaram.
+- A seção stories força a versão B só nessas páginas (não sorteia nem marca o carrinho). Comprar rola até a caixa B (#bkh).
+- Arquivos novos: sections/bk-stories.liquid + templates/product.stories-{hair,tri,tetravit,omega}.json. Commit do tema 15524b9. Sessão do tema avisada.
+- Conferido no celular: Hair (stories → galeria → caixa B → vídeos → avaliações → FAQ).
