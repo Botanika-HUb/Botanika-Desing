@@ -663,3 +663,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - TetraVit: TetraVitD → TetraVitD2; Tetra Vit D (Dhara) → MGTETRA02.
   - Ômega: saem Dra. Cley e "Omega 3 1"; ficam 2 vídeos (7 sinais e Top 3 da rotina). Não há outro vídeo de Ômega no banco.
   - Vídeos novos que citam cupom falam do 5OFF, que existe (5%). Todos conferidos como READY nos Arquivos.
+- Botão Comprar dos stories agora rola até a galeria de fotos do produto (pedido do Pedro). Destino: `.main-product .product-detail__media` (reserva: slide-with-thumbs, #bkh). Nas 4 páginas, no tema 169780510952.
