@@ -603,4 +603,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 | TetraVit D | 3.026 | 124 | 4,1% | 2,6% a 5,9% |
 | Super Ômega 3 | 1.263 | 48 | 3,8% | 3,4% a 4,2% (só 4 semanas com volume) |
 
-- Escrever nas 4 tarefas do Alliance: aguarda OK do Pedro.
+- OK do Pedro: faixas escritas como comentário nas 4 tarefas do Alliance (aparece em nome do Vitor). Tarefas seguem abertas, aguardando os vídeos verticais do Otávio.
