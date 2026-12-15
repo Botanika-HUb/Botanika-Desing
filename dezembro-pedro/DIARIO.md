@@ -656,3 +656,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Arquivos novos: sections/bk-stories.liquid + templates/product.stories-{hair,tri,tetravit,omega}.json. Commit do tema 15524b9. Sessão do tema avisada.
 - Conferido no celular: Hair (stories → galeria → caixa B → vídeos → avaliações → FAQ).
 - Conferidos no celular também Tri, TetraVit e Ômega: stories → título → caixa B (1/2/3 potes, cupom, Comprar, garantia) → vídeos → avaliações → FAQ. A galeria sai em branco na captura também na página B normal (?ab_pdp=b), então é carregamento da ferramenta de captura, não erro das páginas stories.
+- Com OK do Pedro, limpei o tema 7 (169314255080): apaguei sections/bk-stories.liquid e os 4 product.stories-*.json (commit do tema 13033d7). Nada mais usava esses arquivos. Agora as páginas stories só existem no tema "7 + teste A/B" (169780510952). Sessão do tema avisada.
