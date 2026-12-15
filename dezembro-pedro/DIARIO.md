@@ -524,3 +524,7 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - "Montar a LP com os vídeos do Dr. William" (22/12): comentário de andamento, segue aberta porque faltam o vídeo, o pedido de teste e a conferência do pixel pelo Otávio.
   - A mãe "Criar a LP do protocolo" (23/12) segue aberta.
 - **Pedido #8641 (pergunta da Lissia, 2 Cranberry brinde):** a Week (24/11) dava 1 Cranberry acima de R$ 400. O 2º entrou duplicado numa edição feita pela rotina de checagem de brindes, 37 min depois. Os 2 estão lançados no Shopify e a Olist marcou 8 itens. Decisão do Pedro: explicar à cliente que a promoção era de 1. Mensagem para a Lissia redigida; nada alterado no pedido.
+- **Teste A/B da PDP (rotina de segunda, atrasada 14/12), dados da sessão do tema:** página atual (A) x página nova (B: carrossel de vídeos e prints, avaliações em cards, sem "Quem comprou também levou"), 50/50, medido pelo atributo ab_pdp do pedido.
+  - Desde 14/12: A 17 × B 13 pedidos. Acumulado sem o Dia D: A 40 × B 34. Sem significância (o painel pede 100 por versão).
+  - Leitura pela regra: ainda não dá para dizer. O intervalo acaba hoje, porque a Natalina tira o tema do ar e o teste para.
+  - Para voltar em 22/12, o código do teste precisa ir para o tema 7 (snippet bk-ab-pdp + 3 blocos da B). Aguarda o OK do Pedro.
