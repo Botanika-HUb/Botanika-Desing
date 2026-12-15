@@ -532,3 +532,10 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - **Kits por problema e do protocolo (OK do Pedro):** sessão do tema avisada antes. Coleção manual "Combos e Kits" (444249571560) passou de 4 para 15: entraram os 8 "Protocolo …" e os 3 do Ciclo Fisiológico.
   - Alliance: tarefa comentada e marcada como **feita**, em nome do Vitor.
   - Pontas soltas no comentário: Kit Imunidade duplicado com o Protocolo Imunidade; 5 kits sem estoque ligado (Shopify Bundles, ação do Pedro); o par Tri + TetraVit só existe dentro dos trios.
+
+### 15/12 · Fotos e páginas dos kits — diagnóstico (só leitura)
+- Fotos: os 8 kits "Protocolo …" têm 1 foto cada (gerada por IA). A composição de todas confere com o kit. Os 3 do Ciclo têm 2 fotos.
+- Descrição: os 8 usam um texto genérico ("Kit com 3 produtos…"), sem explicar para que serve. **Falta esse texto.**
+- Simulação de pedido (draftOrderCalculate, nada criado, endereço genérico de SP): os preços batem com a tabela. O frete fica grátis a partir de R$349 (Longevidade e Imunidade) e no Ciclo 60/90. Abaixo disso: SEDEX R$8,45 / PAC R$13,60.
+- **Erro:** Protocolo Longevidade (kit-corpo-em-dia) está com estoque 0 e política DENY, então não dá para comprar na loja. Correção proposta: CONTINUE (como os outros) ou ajustar o estoque.
+- Aguardando o OK do Pedro.
