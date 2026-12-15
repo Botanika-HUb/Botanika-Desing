@@ -563,3 +563,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - **Suzana, Julia Colares e Leonardo:** sem pasta e sem vídeo.
 - A Fátima marcou "receber os vídeos gravados" como feito em 14/12, mas no Drive só há material da Naiana.
 - Aguardando a decisão do Pedro: cobrar a Fátima e decidir se a Naiana já vai para o Otávio.
+- Rascunho da mensagem para a Fátima pedindo os vídeos da Victoria, Suzana, Julia e Leonardo, entregue ao Pedro para ele enviar. Nada foi enviado por mim.
