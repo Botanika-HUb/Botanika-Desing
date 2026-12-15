@@ -529,3 +529,6 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - Leitura pela regra: ainda não dá para dizer. O intervalo acaba hoje, porque a Natalina tira o tema do ar e o teste para.
   - Para voltar em 22/12, o código do teste precisa ir para o tema 7 (snippet bk-ab-pdp + 3 blocos da B). Aguarda o OK do Pedro.
 - Decisão do Pedro: **não** levar o teste A/B para o tema 7. Rotina "Conferir o teste A/B" comentada e marcada como **feita**, em nome do Vitor. A sessão do tema foi avisada. Atenção: o Alliance não gerou a próxima ocorrência da rotina (deveria ser 21/12).
+- **Kits por problema e do protocolo (OK do Pedro):** sessão do tema avisada antes. Coleção manual "Combos e Kits" (444249571560) passou de 4 para 15: entraram os 8 "Protocolo …" e os 3 do Ciclo Fisiológico.
+  - Alliance: tarefa comentada e marcada como **feita**, em nome do Vitor.
+  - Pontas soltas no comentário: Kit Imunidade duplicado com o Protocolo Imunidade; 5 kits sem estoque ligado (Shopify Bundles, ação do Pedro); o par Tri + TetraVit só existe dentro dos trios.
