@@ -646,3 +646,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Stories Hair: 2º vídeo (Botanika "44 anos") trocado pelo da Rayssa "biotina pura" (corte aos 62 s, antes do ZINCOOFF). Commit tema 292eef7.
 - Stories Hair: 2º vídeo trocado de novo, agora pelo JRHAIR01 ("tomei biotina e nada mudou"), para não repetir a Rayssa e sem Lissia. Commit tema 5cdd7ba.
 - Stories (4 páginas): o "Comprar" agora rola até o seletor de potes do tema, com a seta para baixo. Sem o seletor na página, abre a gaveta. Commit tema 1a875f5.
+- Stories (4 páginas): ocultados a galeria de fotos, o título, as avaliações/"clientes satisfeitos", o preço/"sai por", ingredientes e alérgenos, "pessoas vendo agora" e compartilhar. Depois dos stories vêm direto os potes. Só nos modelos stories; o produto padrão não mudou. Commit tema 00569f3.
