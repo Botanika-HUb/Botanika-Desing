@@ -635,3 +635,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Conferido com a Shopify: 232 mg de magnésio e 300 doses/10 meses batem com a ficha.
 - ⚠️ Divergência: vários vídeos falam "cupom 5OFF" / "ZINCOOFF". Nenhum dos dois existe na Shopify. Os 3 escolhidos que falam isso foram cortados antes do cupom. Proposta: criar 5OFF (5%) ou reeditar os vídeos (decisão do Pedro).
 - Não usei (promessa forte ou cupom no meio): TriMgComplex2 ("menos dor"), trimg-video-1 ("ansiedade, intestino"), Lissia Tri ("garantindo imunidade").
+- ✅ Com OK do Pedro, criado o cupom **5OFF** (sessão do tema avisada antes). Regras iguais às do BOTANIKA: 5% em tudo, 1 uso por cliente, todos os clientes, combina com outros descontos. Ativo desde 15/12, **sem data de fim**, porque é falado nos vídeos UGC. O ZINCOOFF (citado num vídeo da Rayssa) continua sem existir, e esse vídeo segue cortado.
