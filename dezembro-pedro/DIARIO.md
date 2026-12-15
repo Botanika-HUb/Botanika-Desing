@@ -523,3 +523,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - "Escrever a copy da LP do protocolo" (16/12): comentário com o resumo e o link, marcada como **feita**.
   - "Montar a LP com os vídeos do Dr. William" (22/12): comentário de andamento, segue aberta porque faltam o vídeo, o pedido de teste e a conferência do pixel pelo Otávio.
   - A mãe "Criar a LP do protocolo" (23/12) segue aberta.
+- **Pedido #8641 (pergunta da Lissia, 2 Cranberry brinde):** a Week (24/11) dava 1 Cranberry acima de R$ 400. O 2º entrou duplicado numa edição feita pela rotina de checagem de brindes, 37 min depois. Os 2 estão lançados no Shopify e a Olist marcou 8 itens. Decisão do Pedro: explicar à cliente que a promoção era de 1. Mensagem para a Lissia redigida; nada alterado no pedido.
