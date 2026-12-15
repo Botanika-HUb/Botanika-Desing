@@ -519,3 +519,7 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - 63 tarefas abertas do Pedro na Botanika, todas lidas: 6 atrasadas, 15 até 23/12 e o resto de 26/12 a abril.
 - Marcadas como **feitas**, em nome do Vitor: "Confirmar com a logística o horário de corte e os prazos" (11/12) e "ROTINA — Editar os vídeos das UGCs fixas" (11/12). A rotina gerou a próxima ocorrência, com prazo em 18/12.
 - Atenção: "Montar a versão com contador, CEP e frete grátis" (08/01) dependia do horário de corte da logística, que segue sem dado.
+- Tarefas da LP (OK do Pedro), em nome do Vitor:
+  - "Escrever a copy da LP do protocolo" (16/12): comentário com o resumo e o link, marcada como **feita**.
+  - "Montar a LP com os vídeos do Dr. William" (22/12): comentário de andamento, segue aberta porque faltam o vídeo, o pedido de teste e a conferência do pixel pelo Otávio.
+  - A mãe "Criar a LP do protocolo" (23/12) segue aberta.
