@@ -579,3 +579,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   2. Vídeo 3: "o de 30 dias… com 10% de desconto e frete grátis". Na Shopify o frete grátis é só no 60 e no 90 (decisão do Pedro); o de 30 paga frete (simulação de hoje).
   3. Vídeo 2: "O Hair reúne quatro nutrientes". O Hair tem 14 ativos.
 - Rascunho da mensagem ao Vitor/Otávio entregue ao Pedro. Nada foi enviado.
+- O Pedro vai mandar ao Vitor e ao Otávio, hoje (15/12), a mensagem com as 3 correções do roteiro e a pergunta sobre a quantidade de estáticos.
