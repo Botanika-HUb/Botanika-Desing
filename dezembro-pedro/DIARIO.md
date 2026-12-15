@@ -528,3 +528,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - Desde 14/12: A 17 × B 13 pedidos. Acumulado sem o Dia D: A 40 × B 34. Sem significância (o painel pede 100 por versão).
   - Leitura pela regra: ainda não dá para dizer. O intervalo acaba hoje, porque a Natalina tira o tema do ar e o teste para.
   - Para voltar em 22/12, o código do teste precisa ir para o tema 7 (snippet bk-ab-pdp + 3 blocos da B). Aguarda o OK do Pedro.
+- Decisão do Pedro: **não** levar o teste A/B para o tema 7. Rotina "Conferir o teste A/B" comentada e marcada como **feita**, em nome do Vitor. A sessão do tema foi avisada. Atenção: o Alliance não gerou a próxima ocorrência da rotina (deveria ser 21/12).
