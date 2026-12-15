@@ -514,3 +514,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - Não instalado no tema atual (Testa a/b): só entraria publicando o tema, o que é proibido. Até 16/12 00h a URL mostra a versão simples, com links para os 3 produtos.
   - Não instalado no 5b: a gravação não entrou e o tema tem uma edição pendente de outra pessoa (`bk-ab-pdp`), então não mexi.
 - **Volta 22/12 = tema 7 Base padrão** (resposta do Pedro). O modelo page.protocolo-ciclo já está nele, com checksum conferido. Cobertura da página: 16–21/12 tema 8, 22–23/12 tema 7, 24–25/12 tema 9, depois tema 7.
+
+### 15/12 · Revisão do Alliance + conclusões (OK do Pedro)
+- 63 tarefas abertas do Pedro na Botanika, todas lidas: 6 atrasadas, 15 até 23/12 e o resto de 26/12 a abril.
+- Marcadas como **feitas**, em nome do Vitor: "Confirmar com a logística o horário de corte e os prazos" (11/12) e "ROTINA — Editar os vídeos das UGCs fixas" (11/12). A rotina gerou a próxima ocorrência, com prazo em 18/12.
+- Atenção: "Montar a versão com contador, CEP e frete grátis" (08/01) dependia do horário de corte da logística, que segue sem dado.
