@@ -604,3 +604,12 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 | Super Ômega 3 | 1.263 | 48 | 3,8% | 3,4% a 4,2% (só 4 semanas com volume) |
 
 - OK do Pedro: faixas escritas como comentário nas 4 tarefas do Alliance (aparece em nome do Vitor). Tarefas seguem abertas, aguardando os vídeos verticais do Otávio.
+
+### 15/12 · Modelo da página stories (adiantado, OK do Pedro)
+- Tema 7 · BASE PADRÃO (169314255080, não publicado). Commit de tema aaed332.
+- Nova seção `bk-stories`: vídeo vertical em tela cheia (mudo, loop, autoplay, botões de pausar e de som), nome, nota Judge.me e preço por cima, "Ver detalhes" e barra fixa no rodapé com "Comprar" (adiciona ao carrinho). Embaixo, a página de produto padrão inteira.
+- 4 modelos, abertos por `?view=`: `/products/hair-botanika?view=stories-hair`, `/products/tri-mg-complex?view=stories-tri`, `/products/tetravit-d?view=stories-tetravit`, `/products/super-omega-3-coq10?view=stories-omega`. Nenhum produto teve o modelo trocado (sem mudança de dado de loja).
+- Vídeos provisórios (UGCs já no tema): LissiaHair, TriMgComplex, LissiaTetraVitD, larissaOmega3. Trocar pelo vídeo do Otávio no editor (campo "Vídeo vertical").
+- Conferido no celular nos 4 produtos.
+- ⚠️ Achado: **Super Ômega 3 está esgotado** (estoque 0, venda sem estoque bloqueada); não dá para comprar na loja. Não mexi. Aguarda decisão do Pedro.
+- O tema 7 só vai ao ar em 22/12 (Supreme). O teste A/B da página stories depende de o Otávio dividir o tráfego.
