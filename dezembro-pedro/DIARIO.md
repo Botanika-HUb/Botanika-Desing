@@ -539,3 +539,5 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Simulação de pedido (draftOrderCalculate, nada criado, endereço genérico de SP): os preços batem com a tabela. O frete fica grátis a partir de R$349 (Longevidade e Imunidade) e no Ciclo 60/90. Abaixo disso: SEDEX R$8,45 / PAC R$13,60.
 - **Erro:** Protocolo Longevidade (kit-corpo-em-dia) está com estoque 0 e política DENY, então não dá para comprar na loja. Correção proposta: CONTINUE (como os outros) ou ajustar o estoque.
 - Aguardando o OK do Pedro.
+- **Executado com o OK do Pedro:** a sessão do tema foi avisada antes. Os 8 kits ganharam o bloco "Para que serve", com claims tiradas das páginas dos produtos avulsos (sem promessa de cura ou resultado), e a frase "Suplementos alimentares não substituem…". Título, handle, preço, fotos e metafields ficaram como estavam.
+- Longevidade: a política da variante mudou de DENY para CONTINUE e conferi que `availableForSale` está true. O estoque segue em 0, então a montagem precisa ser combinada com a logística (próxima tarefa).
