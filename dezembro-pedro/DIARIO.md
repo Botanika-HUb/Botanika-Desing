@@ -580,3 +580,13 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   3. Vídeo 2: "O Hair reúne quatro nutrientes". O Hair tem 14 ativos.
 - Rascunho da mensagem ao Vitor/Otávio entregue ao Pedro. Nada foi enviado.
 - O Pedro vai mandar ao Vitor e ao Otávio, hoje (15/12), a mensagem com as 3 correções do roteiro e a pergunta sobre a quantidade de estáticos.
+
+### 15/12 · Tarefas de 22/12 (só leitura)
+| Tarefa | Depende de | Situação |
+|---|---|---|
+| Natalina: reverter ao perpétuo (12h) | fim da oferta em 21/12 23h59 | só em 22/12 |
+| Estáticos dos kits | roteiros dos kits (Otávio, prazo 14/12) | **Otávio com 1 dia de atraso** |
+| Vídeos dos kits | gravação da Mafe (17/12) | aguardando |
+| LP com os vídeos do Dr. William | edição dos vídeos (gravação 16/12) | aguardando |
+| 4 páginas stories (Hair, Tri, TetraVit, Ômega) | vídeo vertical (Otávio, prazo hoje 15/12) | aguardando; dá para adiantar a faixa normal de início de carrinho (3 meses, sem campanha) |
+| Mãe OTIMIZAÇÕES · CRIATIVOS | filhas | fecha junto |
