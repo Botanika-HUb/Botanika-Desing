@@ -555,3 +555,11 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Nenhuma divergência. "Julia" foi lida como Julia Colares: a outra Júlia (JUCASTRO) não tem contrato e não vende há 66 dias.
 - Observação: o cupom BOTANIKA acaba às 00h de 16/12 (endsAt 03Z).
 - Alliance: a tarefa "Revisar o cupom de cada creator" foi concluída com comentário, com o OK do Pedro.
+
+### 15/12 · Editar os vídeos das creators (prazo 18/12): diagnóstico, só leitura
+- Pasta no Drive: "Anúncios Influencers [Tráfego]/Dezembro".
+  - **Naiana França:** brutos (Gancho A, Gancho B, Corpo) de 09/12. Já foram editados em 09/12 na pasta "Editados" (Botanika_Ad_VarA_GanchoA.mp4 e VarB_GanchoB.mp4, pela conta operacional).
+  - **Victoria Miranda:** pasta vazia.
+  - **Suzana, Julia Colares e Leonardo:** sem pasta e sem vídeo.
+- A Fátima marcou "receber os vídeos gravados" como feito em 14/12, mas no Drive só há material da Naiana.
+- Aguardando a decisão do Pedro: cobrar a Fátima e decidir se a Naiana já vai para o Otávio.
