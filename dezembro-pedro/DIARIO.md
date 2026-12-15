@@ -613,3 +613,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Conferido no celular nos 4 produtos.
 - ⚠️ Achado: **Super Ômega 3 estava esgotado** (estoque 0, DENY). OK do Pedro: variante 48115368034536 DENY→CONTINUE, conferido availableForSale=true (estoque segue 0). Sessão do tema avisada antes.
 - O tema 7 só vai ao ar em 22/12 (Supreme). O teste A/B da página stories depende de o Otávio dividir o tráfego.
+
+### 15/12 · Próxima tarefa: regras de janeiro (29/12)
+- "Revisar as regras do mês para janeiro na Shopify" (mcp-1795709330895-30-72c2b, prazo 29/12 18h): o Alliance ainda não tem nenhuma campanha da Botanika para 2027-01. Sem o planejamento não dá para programar a virada; reconferir quando sair (por volta de 20/12). Se não sair até 29/12, a tarefa manda registrar e manter as regras de dezembro.
+- Leitura da Shopify: os cupons gerais de dezembro, as faixas de 2/3 potes e a régua de recuperação terminam em 16/12 00h para a Natalina; a volta em 22/12 fica com o agendamento "Natalina · saída". Os cupons de influenciadora e creator não têm data de fim.
+- Fora isso, todas as tarefas da Botanika até 23/12 estão encaminhadas e esperando outras pessoas. A próxima própria é o quiz (início 04/01).
