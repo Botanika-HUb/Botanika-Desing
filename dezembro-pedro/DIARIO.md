@@ -541,3 +541,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Aguardando o OK do Pedro.
 - **Executado com o OK do Pedro:** a sessão do tema foi avisada antes. Os 8 kits ganharam o bloco "Para que serve", com claims tiradas das páginas dos produtos avulsos (sem promessa de cura ou resultado), e a frase "Suplementos alimentares não substituem…". Título, handle, preço, fotos e metafields ficaram como estavam.
 - Longevidade: a política da variante mudou de DENY para CONTINUE e conferi que `availableForSale` está true. O estoque segue em 0, então a montagem precisa ser combinada com a logística (próxima tarefa).
+- Alliance: a tarefa "Criar as fotos e as páginas dos kits…" foi concluída, com comentário e OK do Pedro. A tarefa "Passar à logística a montagem…" o próprio Pedro já tinha marcado como feita às 09h30. Falta só avisar a logística do estoque 0 do Longevidade.
