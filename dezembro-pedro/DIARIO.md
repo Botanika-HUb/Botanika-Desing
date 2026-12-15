@@ -564,3 +564,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - A Fátima marcou "receber os vídeos gravados" como feito em 14/12, mas no Drive só há material da Naiana.
 - Aguardando a decisão do Pedro: cobrar a Fátima e decidir se a Naiana já vai para o Otávio.
 - Rascunho da mensagem para a Fátima pedindo os vídeos da Victoria, Suzana, Julia e Leonardo, entregue ao Pedro para ele enviar. Nada foi enviado por mim.
+
+### 15/12 · UGC rotina (18/12)
+- A ocorrência começa em 18/12. As UGCs sobem os vídeos na quinta (17/12).
+- Busca no Drive desde 10/12: não há vídeo novo de Anna Luiza ou Damaris na Botanika. O único da Brenda é do Revita (NANORETINAL), fora do escopo.
+- Nada a fazer hoje. Conferir o Drive na quinta 17/12 e, se faltar vídeo, avisar o Vitor no mesmo dia.
