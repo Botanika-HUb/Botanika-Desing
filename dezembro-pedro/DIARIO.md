@@ -644,3 +644,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - TetraVit: Dra. Cley com o exame de vitamina D, Dra. Cley D3+K2, Jack, Lissia 300 doses, Dhara.
   - Ômega: Dra. Cley EPA/DHA/CoQ10, Larissa ×2, top 3.
 - Stories Hair: 2º vídeo (Botanika "44 anos") trocado pelo da Rayssa "biotina pura" (corte aos 62 s, antes do ZINCOOFF). Commit tema 292eef7.
+- Stories Hair: 2º vídeo trocado de novo, agora pelo JRHAIR01 ("tomei biotina e nada mudou"), para não repetir a Rayssa e sem Lissia. Commit tema 5cdd7ba.
