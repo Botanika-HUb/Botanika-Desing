@@ -618,3 +618,20 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - "Revisar as regras do mês para janeiro na Shopify" (mcp-1795709330895-30-72c2b, prazo 29/12 18h): o Alliance ainda não tem nenhuma campanha da Botanika para 2027-01. Sem o planejamento não dá para programar a virada; reconferir quando sair (por volta de 20/12). Se não sair até 29/12, a tarefa manda registrar e manter as regras de dezembro.
 - Leitura da Shopify: os cupons gerais de dezembro, as faixas de 2/3 potes e a régua de recuperação terminam em 16/12 00h para a Natalina; a volta em 22/12 fica com o agendamento "Natalina · saída". Os cupons de influenciadora e creator não têm data de fim.
 - Fora isso, todas as tarefas da Botanika até 23/12 estão encaminhadas e esperando outras pessoas. A próxima própria é o quiz (início 04/01).
+
+### 15/12 — Stories de verdade (direção 1) no tema 7
+- Assisti e transcrevi os 64 vídeos da Shopify (novos do Insta + os que já existiam). Escolhi por dor → objeção → prova → praticidade.
+- Seção `bk-stories` refeita: barras de progresso, cabeçalho tipo Insta, toque avança/volta, segurar pausa, frase-adesivo + etiqueta, card do produto, "Comprar" abre gaveta 1/2/3 potes. Campo novo "Avançar no segundo" corta o fim do vídeo.
+- Escondida a barra fixa do tema (cobria o Comprar) e o WhatsApp saiu de cima do card.
+- Commit no tema 7: b5872d7 (tema não publicado).
+
+| Produto | Vídeos (ordem) |
+|---|---|
+| Hair | Rayssa escova cheia · Rayssa biotina pura · Ana antes/depois 3 semanas · Dhara depois dos 30 · Ana "não é milagre" |
+| Tri[Mg] | Lissia acorda cansada · "magnésio não é tudo igual" (3 formas) · Dhara rotina corrida · "vale o investimento?" · pós-treino |
+| TetraVit D | Jack exame deficiência D · Dra. Cley D3+K2 · Lissia 300 doses/10 meses · Dhara disposição · 2 gotas na bolsa |
+| Ômega | Larissa 7 sinais · Dra. Cley alimentação não basta · Larissa benefícios · top 3 rotina |
+
+- Conferido com a Shopify: 232 mg de magnésio e 300 doses/10 meses batem com a ficha.
+- ⚠️ Divergência: vários vídeos falam "cupom 5OFF" / "ZINCOOFF". Nenhum dos dois existe na Shopify. Os 3 escolhidos que falam isso foram cortados antes do cupom. Proposta: criar 5OFF (5%) ou reeditar os vídeos (decisão do Pedro).
+- Não usei (promessa forte ou cupom no meio): TriMgComplex2 ("menos dor"), trimg-video-1 ("ansiedade, intestino"), Lissia Tri ("garantindo imunidade").
