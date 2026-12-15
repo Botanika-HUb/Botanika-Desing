@@ -611,5 +611,5 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - 4 modelos, abertos por `?view=`: `/products/hair-botanika?view=stories-hair`, `/products/tri-mg-complex?view=stories-tri`, `/products/tetravit-d?view=stories-tetravit`, `/products/super-omega-3-coq10?view=stories-omega`. Nenhum produto teve o modelo trocado (sem mudança de dado de loja).
 - Vídeos provisórios (UGCs já no tema): LissiaHair, TriMgComplex, LissiaTetraVitD, larissaOmega3. Trocar pelo vídeo do Otávio no editor (campo "Vídeo vertical").
 - Conferido no celular nos 4 produtos.
-- ⚠️ Achado: **Super Ômega 3 está esgotado** (estoque 0, venda sem estoque bloqueada); não dá para comprar na loja. Não mexi. Aguarda decisão do Pedro.
+- ⚠️ Achado: **Super Ômega 3 estava esgotado** (estoque 0, DENY). OK do Pedro: variante 48115368034536 DENY→CONTINUE, conferido availableForSale=true (estoque segue 0). Sessão do tema avisada antes.
 - O tema 7 só vai ao ar em 22/12 (Supreme). O teste A/B da página stories depende de o Otávio dividir o tráfego.
