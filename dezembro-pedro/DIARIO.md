@@ -637,3 +637,9 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Não usei (promessa forte ou cupom no meio): TriMgComplex2 ("menos dor"), trimg-video-1 ("ansiedade, intestino"), Lissia Tri ("garantindo imunidade").
 - ✅ Com OK do Pedro, criado o cupom **5OFF** (sessão do tema avisada antes). Regras iguais às do BOTANIKA: 5% em tudo, 1 uso por cliente, todos os clientes, combina com outros descontos. Ativo desde 15/12, **sem data de fim**, porque é falado nos vídeos UGC. O ZINCOOFF (citado num vídeo da Rayssa) continua sem existir, e esse vídeo segue cortado.
 - Pedro decidiu manter os cortes dos stories como estão (vídeos não falam o cupom).
+- Ajuste do Pedro nos stories (commit tema cb53bf4): tirados o "Patrocinado", a etiqueta, a frase, o nome, o card do produto e o "Ver detalhes". Ficou só o vídeo e o botão "Comprar" (abre o seletor de potes), com a seção de fotos logo abaixo.
+- Vídeos refeitos priorizando os novos do Insta (subidos em 08/12 e hoje):
+  - Hair: Botanika pós-parto, Botanika "44 anos / escova cheia", Ludi (corte antes da Black), Dra. Naiana ×2, Rayssa escova.
+  - Tri: Lucca "dormi mal por anos" + Lissia, 3 formas, "vale a pena?", Dhara.
+  - TetraVit: Dra. Cley com o exame de vitamina D, Dra. Cley D3+K2, Jack, Lissia 300 doses, Dhara.
+  - Ômega: Dra. Cley EPA/DHA/CoQ10, Larissa ×2, top 3.
