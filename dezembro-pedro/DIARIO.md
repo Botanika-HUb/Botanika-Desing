@@ -554,3 +554,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Todos os cupons somam com o desconto de produto, então valem nos kits. Teste: VICTORIA no Kit Dermocapilar deu −R$13,18 (5%).
 - Nenhuma divergência. "Julia" foi lida como Julia Colares: a outra Júlia (JUCASTRO) não tem contrato e não vende há 66 dias.
 - Observação: o cupom BOTANIKA acaba às 00h de 16/12 (endsAt 03Z).
+- Alliance: a tarefa "Revisar o cupom de cada creator" foi concluída com comentário, com o OK do Pedro.
