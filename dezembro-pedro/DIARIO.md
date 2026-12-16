@@ -697,3 +697,7 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 
 ## 16/12 10h · Reconferência do Drive (creators, 18/12)
 - Nenhum vídeo novo da Victoria, Suzana, Julia Colares ou Leonardo. Único vídeo recente é do Revita (fora do escopo). Próxima conferência: 17/12.
+
+## 16/12 · A/B (21/12) e árvore de links
+- Alliance (OK do Pedro): A/B de 21/12 marcado como feito, com comentário de pausa pela Natalina (próxima ocorrência 28/12).
+- Árvore de links da bio (social.botanikabrasil.com.br) = projeto Vercel "botanika-social" (equipe GestaoAlliance). Levantados os 7 links atuais; aguardando o Pedro dizer quais trocar.
