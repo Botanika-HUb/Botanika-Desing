@@ -681,3 +681,7 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - No ar: tema "Testa a/b 09/12" (MAIN). O tema "8 · SEMANA NATALINA" (169387000040) NÃO está publicado → avisado ao Pedro (publicação via Supreme).
 - Descontos ativos: 4 [NATALINA] (7/10/12% + frete > R$249) até 21/12 23h59; Upsell.com; 62 influenciadoras a 2%; 5OFF e PRIMEIRACOMPRA a 5% (aguardando decisão). VOLTA 06-10/01 agendado.
 - Alliance: nenhuma tarefa do Pedro vence hoje nem está atrasada. Próximas: 18/12 (creators; UGC rotina).
+
+## 16/12 · Tema Natalina publicado
+- Pedro publicou o tema "8 · SEMANA NATALINA" (169387000040), confirmado como MAIN. O teste A/B da PDP fica pausado até a reversão (decisão do Pedro: não levar o A/B para o tema 8).
+- Drive: nenhum vídeo novo da Botanika desde 14/12 (só um Revita, fora do escopo). UGCs fixas sobem na quinta 17/12.
