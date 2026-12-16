@@ -669,3 +669,10 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Drive conferido de novo: nenhum vídeo novo desde 14/12 (Victoria vazia; Suzana, Julia Colares e Leonardo sem pasta). Naiana já editada em 09/12.
 - Pedro já cobrou a Fátima. Reconferir o Drive em 16/12 e 17/12; se chegar vídeo, editar no mesmo dia.
 - Em aberto: decidir se os 2 editados da Naiana vão já para o Otávio.
+
+## 16/12 — Natalina passo 2 (gatilho agendado, OK 04/12 + ajustes 10/12 e 14/12)
+- Faixas automáticas criadas (~12:00Z): 7% (1+ pote), 10% (3+), 12% (5+), frete grátis BR acima de R$ 249. Vigência até 22/12 02:59Z. **Ficaram fora do ar de ~03:00Z a ~12:00Z de 16/12** (reinício da sessão).
+- 62 cupons de influenciadora alterados para 2% (só o valor); % originais em `entregas/influenciadoras-pct-original.csv` (todos 5%, NUTRIMICHELLE 15%). Conferido: 62/62 em 0.02.
+- Testes (draftOrderCalculate com descontos automáticos): 1 pote 7% ✅ · 2 potes 7% ✅ · 3 produtos diferentes 10% + frete grátis ✅ · 5 potes 12% ✅ · LUDI soma 2% sobre a faixa ✅ · BOTANIKA recusado ✅ · Protocolo 60 dias sem faixa (253,56, frete grátis) ✅ · Protocolo 30 dias sem faixa ✅.
+- ⚠️ Tema ao vivo é "Testa a/b 09/12", não "8 · SEMANA NATALINA" (barra "até 12% OFF" não aparece). Agendamento é do Pedro (Supreme).
+- ⚠️ Divergência: 5OFF e PRIMEIRACOMPRA (5%) seguem ativos durante a Natalina; o runbook pausa cupons perpétuos. Aguardando OK.
