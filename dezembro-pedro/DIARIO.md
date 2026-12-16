@@ -692,3 +692,5 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - 07 refeito (rótulo do Tri saiu 38g; certo 33g). Rótulos conferidos nas 8.
 - Arquivos: `entregas/protocolo-estaticos/` (protocolo-01..08.jpg, copy-protocolo-estaticos.csv, previa-protocolo.jpg). Link da LP fica pendente (LP sai 22/12).
 - Drive e Alliance: aguardando OK.
+- Drive (OK do Pedro): Estaticos > "Protocolo ciclo fisiológico (Hair + Tri[Mg], sem preço)" 1eWSoI6FtJvaJ6v47nBEtra9OntVxti_8 — 8 JPG + copy CSV.
+- Alliance (OK do Pedro): entrega del-1797425662295-6e6ee27a (Vitor → Otávio, próxima "Subir o funil próprio do protocolo"); tarefa marcada como feita.
