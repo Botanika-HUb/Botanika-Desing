@@ -711,3 +711,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Efeito colateral: 11do11.botanikabrasil.com.br (alias Vercel do mesmo projeto, que mostrava a página antiga do 11/11) agora mostra a árvore nova. Perguntado ao Pedro se volta (deploy anterior dpl_Es2ADShE5EzjcDqxyfriPh3XaBah).
 - Pedro decidiu: 11do11.botanikabrasil.com.br fica com a árvore nova (não voltar a página do 11/11). Pendente: subir index.html no Cloudflare Pages ou trocar o CNAME para a Vercel.
 - Pedro: era só trocar os links. Entregável refeito = página do ar idêntica, só os 3 href trocados. Oferecido desfazer o extra (3 arquivos no Files do Shopify + deploy Vercel/11do11).
+- Extra desfeito (OK do Pedro): Vercel voltou para o deploy anterior dpl_Es2ADShE5EzjcDqxyfriPh3XaBah (11do11 conferido com a página do 11/11) e os 3 arquivos do Files do Shopify foram apagados. Sobrou só o index.html com os 3 links trocados, para o Pedro subir no Cloudflare Pages.
