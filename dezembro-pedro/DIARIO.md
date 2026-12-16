@@ -701,3 +701,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 ## 16/12 · A/B (21/12) e árvore de links
 - Alliance (OK do Pedro): A/B de 21/12 marcado como feito, com comentário de pausa pela Natalina (próxima ocorrência 28/12).
 - Árvore de links da bio (social.botanikabrasil.com.br) = projeto Vercel "botanika-social" (equipe GestaoAlliance). Levantados os 7 links atuais; aguardando o Pedro dizer quais trocar.
+
+### 16/12 · Árvore de links (social.botanikabrasil.com.br) · proposta de UTMs
+- Lida a planilha RedTrack "Links Instagram Orgânico" (cmpid 6af329351b72ea4a0fa524d0, utm_source=insta_org).
+- Proposta enviada ao Pedro (nada alterado): Loja → link fixo Bio (link_in_bio); Kits → coleção combos-e-kits com medium=bio, content=colecao-kits; Grupo VIP → trocar utm_source=ig por insta_org; WhatsApp, Rastreio, Instagram e YouTube sem mudança.
+- Aguardando OK para editar o HTML ao vivo e publicar na Vercel (projeto botanika-social).
