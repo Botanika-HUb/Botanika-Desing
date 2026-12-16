@@ -706,3 +706,6 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Lida a planilha RedTrack "Links Instagram Orgânico" (cmpid 6af329351b72ea4a0fa524d0, utm_source=insta_org).
 - Proposta enviada ao Pedro (nada alterado): Loja → link fixo Bio (link_in_bio); Kits → coleção combos-e-kits com medium=bio, content=colecao-kits; Grupo VIP → trocar utm_source=ig por insta_org; WhatsApp, Rastreio, Instagram e YouTube sem mudança.
 - Aguardando OK para editar o HTML ao vivo e publicar na Vercel (projeto botanika-social).
+- 16/12 ~13h45 (com OK do Pedro): logo, foto e fonte subidas para o Files do Shopify (CDN). index.html novo com as 3 UTMs publicado na Vercel (botanika-social, dpl_3E3su1GfPvwwzH8zaoKoJJUH18BU). Cópia em entregas/arvore-links/index.html.
+- ACHADO: social.botanikabrasil.com.br NÃO é servido pela Vercel. O DNS (Cloudflare) aponta para botanika-social.pages.dev (Cloudflare Pages), por isso o ar continua com os links antigos. Falta subir o index.html no Cloudflare Pages ou apontar o CNAME para a Vercel.
+- Efeito colateral: 11do11.botanikabrasil.com.br (alias Vercel do mesmo projeto, que mostrava a página antiga do 11/11) agora mostra a árvore nova. Perguntado ao Pedro se volta (deploy anterior dpl_Es2ADShE5EzjcDqxyfriPh3XaBah).
