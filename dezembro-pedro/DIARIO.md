@@ -712,3 +712,9 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Pedro decidiu: 11do11.botanikabrasil.com.br fica com a árvore nova (não voltar a página do 11/11). Pendente: subir index.html no Cloudflare Pages ou trocar o CNAME para a Vercel.
 - Pedro: era só trocar os links. Entregável refeito = página do ar idêntica, só os 3 href trocados. Oferecido desfazer o extra (3 arquivos no Files do Shopify + deploy Vercel/11do11).
 - Extra desfeito (OK do Pedro): Vercel voltou para o deploy anterior dpl_Es2ADShE5EzjcDqxyfriPh3XaBah (11do11 conferido com a página do 11/11) e os 3 arquivos do Files do Shopify foram apagados. Sobrou só o index.html com os 3 links trocados, para o Pedro subir no Cloudflare Pages.
+
+### 16/12 — Vídeos curva A (tarefa 2 do Otávio)
+- Otávio entregou: Hair AD004, Tri AD010, TetraVit AD011 (só no Meta) e Ômega AD069 (Drive, pasta SUBIDOS).
+- Meta Ads: os 3 vídeos estão na conta CA 01 - Botanika JUN/26, mas a API não libera o arquivo (download_hd_url nulo). Pedro vai baixar pelo Gerenciador.
+- AD069 baixado do Drive (720x1280, 59 s): é o mesmo vídeo da Larissa ("7 sinais", larissaOmega3.mov), que já é o 1º story da página stories do Ômega no tema 7 (169780510952). Nada alterado.
+- Download direto do Drive (drive.usercontent.google.com) funciona daqui.
