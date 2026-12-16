@@ -685,3 +685,10 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 ## 16/12 · Tema Natalina publicado
 - Pedro publicou o tema "8 · SEMANA NATALINA" (169387000040), confirmado como MAIN. O teste A/B da PDP fica pausado até a reversão (decisão do Pedro: não levar o A/B para o tema 8).
 - Drive: nenhum vídeo novo da Botanika desde 14/12 (só um Revita, fora do escopo). UGCs fixas sobem na quinta 17/12.
+
+## 16/12 · Estáticos do protocolo (21/12) — OK do Pedro: "Fazer os 8"
+- Roteiro do Otávio não define a quantidade de estáticos → 8 (2 por vídeo, ganchos do roteiro). Higgsfield (gpt_image_2_6, 4:5, 2k), potes oficiais Hair + Tri[Mg], 1080×1350, sem R$.
+- Correções vs roteiro aplicadas: 60 dias = 1 Hair + 2 Tri, 90 = 2 Hair + 3 Tri; frete grátis só no 60 e 90; Hair = 14 ativos (não "4 nutrientes").
+- 07 refeito (rótulo do Tri saiu 38g; certo 33g). Rótulos conferidos nas 8.
+- Arquivos: `entregas/protocolo-estaticos/` (protocolo-01..08.jpg, copy-protocolo-estaticos.csv, previa-protocolo.jpg). Link da LP fica pendente (LP sai 22/12).
+- Drive e Alliance: aguardando OK.
