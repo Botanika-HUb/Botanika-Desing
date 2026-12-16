@@ -676,3 +676,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Testes (draftOrderCalculate com descontos automáticos): 1 pote 7% ✅ · 2 potes 7% ✅ · 3 produtos diferentes 10% + frete grátis ✅ · 5 potes 12% ✅ · LUDI soma 2% sobre a faixa ✅ · BOTANIKA recusado ✅ · Protocolo 60 dias sem faixa (253,56, frete grátis) ✅ · Protocolo 30 dias sem faixa ✅.
 - ⚠️ Tema ao vivo é "Testa a/b 09/12", não "8 · SEMANA NATALINA" (barra "até 12% OFF" não aparece). Agendamento é do Pedro (Supreme).
 - ⚠️ Divergência: 5OFF e PRIMEIRACOMPRA (5%) seguem ativos durante a Natalina; o runbook pausa cupons perpétuos. Aguardando OK.
+
+## 16/12 · Conferência da manhã
+- No ar: tema "Testa a/b 09/12" (MAIN). O tema "8 · SEMANA NATALINA" (169387000040) NÃO está publicado → avisado ao Pedro (publicação via Supreme).
+- Descontos ativos: 4 [NATALINA] (7/10/12% + frete > R$249) até 21/12 23h59; Upsell.com; 62 influenciadoras a 2%; 5OFF e PRIMEIRACOMPRA a 5% (aguardando decisão). VOLTA 06-10/01 agendado.
+- Alliance: nenhuma tarefa do Pedro vence hoje nem está atrasada. Próximas: 18/12 (creators; UGC rotina).
