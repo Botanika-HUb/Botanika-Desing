@@ -694,3 +694,6 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Drive e Alliance: aguardando OK.
 - Drive (OK do Pedro): Estaticos > "Protocolo ciclo fisiológico (Hair + Tri[Mg], sem preço)" 1eWSoI6FtJvaJ6v47nBEtra9OntVxti_8 — 8 JPG + copy CSV.
 - Alliance (OK do Pedro): entrega del-1797425662295-6e6ee27a (Vitor → Otávio, próxima "Subir o funil próprio do protocolo"); tarefa marcada como feita.
+
+## 16/12 10h · Reconferência do Drive (creators, 18/12)
+- Nenhum vídeo novo da Victoria, Suzana, Julia Colares ou Leonardo. Único vídeo recente é do Revita (fora do escopo). Próxima conferência: 17/12.
