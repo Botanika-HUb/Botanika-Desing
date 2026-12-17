@@ -753,3 +753,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Kits lidos no Shopify (coleção Combos e Kits): 8 renomeados para "Protocolo …" + Kit Imunidade + Kit Sono. Divergência: Kit Imunidade (kit-da-imunidade) e Protocolo Imunidade (kit-vitamina-completa) têm a mesma composição e preço.
 - Rascunho para Otávio: entregas/msg-otavio-roteiros-protocolo-kits.txt (não enviado).
 - Depende de nós: brutos do Dr. William no Drive (edição 21/12, trechos LP 22/12); OK do Vitor sobre quais kits vão para anúncio.
+- Conferência (só leitura) para a msg do Otávio:
+  - Kits aprovados: as tarefas "Definir composição e preço" e "Criar os kits" estão **feitas** no Alliance (pede aprovação do Vitor). Não há registro do OK do Vitor sobre quais vão para anúncio; a tarefa mãe diz "todo kit novo ganha criativos e anúncio próprio".
+  - Roteiros dos kits (Otávio, 14/12) atrasados; gravação da Mafe vence hoje.
+  - **Erro:** 5 kits estão esgotados no site (estoque 0 + DENY): Kit Imunidade, Protocolo Imunidade, Longevidade, Articular, Neuroenergia. O Ômega 3 está -2 e também voltou para DENY (Ômega 3 e os 2 kits de Imunidade tinham sido liberados com CONTINUE). Correção proposta: CONTINUE nos 5 kits e no Ômega 3, ou ajustar estoque. Nada alterado.
+  - Duplicado: Kit Imunidade (jul/26, já vendia) × Protocolo Imunidade (02/12). Sugestão: anunciar só o Kit Imunidade.
