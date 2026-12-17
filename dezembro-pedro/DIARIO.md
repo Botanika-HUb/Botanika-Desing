@@ -728,3 +728,12 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Caso: cliente com cupom autorizado para o Dia D 12/12 que não foi enviado. Com OK do Pedro, vale na Semana Natalina.
 - Criado NATAL15CLI (id 1608675098856): 15% no site todo, 1 uso no total, 17/12 14h30 → 21/12 23h59. Não soma com outros cupons nem com as faixas da Natalina (vale o maior desconto). Soma com o frete grátis da Natalina acima de R$ 249 (o automático aceita somar com desconto de pedido). Sessão do tema avisada.
 - Texto de regras redigido para a Lissia enviar.
+
+### 17/12 · Checagem dos vídeos das UGCs fixas (rotina rec-1797337172980-6e0dd56a, entrega sex 18/12 18h)
+| Creator | Esperado/semana | Chegou | Pasta |
+|---|---|---|---|
+| Anna Luiza | 15 | 0 | 1DrlXzOoHgDAlYJMKJ7KL1uv2in42_OdC |
+| Damaris | 5 | 0 | 1zCeuVN-1Sydd_t6EAma1XOim-n7cRh4S |
+- Pastas sem mudança desde 25/11 (3ª semana seguida sem vídeo: 04/12, 10/12, 17/12). Nenhum vídeo criado no Drive desde 14/12.
+- Conferência da Natalina (só leitura): tema 8 no ar, 4 descontos [NATALINA] ativos até 21/12 23h59, Alliance com tudo feito exceto as 2 tarefas de reversão (22/12 12h). 5OFF/PRIMEIRACOMPRA ainda ativos (fora da ficha, aguardando decisão).
+- Aviso ao Vitor redigido para o Pedro enviar. Nada enviado por mim.
