@@ -745,3 +745,5 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - ⚠️ Cupons Creator Club criados hoje (INGRYD, GESSICA) estão a 5% durante a Natalina (ficha: 2%) e não estão no CSV do % original. INSTA (ManyChat, 5%) também ativo, junto com 5OFF e PRIMEIRACOMPRA.
 - Brinde "Vitamina C · Brinde" com estoque 55 (o passo de 22/12 volta para 100). Vit C real com 791.
 - Lembrete do monitor de templates da Sarah: broadcast do Relâmpago 24/12 10h (INT-CORACAO) usava template em marketing.
+- 17/12 (OK do Pedro: "Recriar VOLTA em 26/12"): os 4 automáticos [VOLTA 06-10/01] (5/10/15/20% a partir de R$ 150/250/350/450) foram apagados, conferido por query. Configuração salva em `entregas/volta-0601-config.md`. Sessão do tema avisada. Com isso, em 22/12 ficam 1 Upsell + 22 kits + 2 Relâmpago = 25 (no limite).
+- ⚠️ Em 26/12 a recriação não cabe: os kits voltam (Upsell + 22 = 23) e +4 da VOLTA = 27. Aguardando decisão do Pedro sobre os kits na VOLTA.
