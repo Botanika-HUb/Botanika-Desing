@@ -723,3 +723,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - A pedido do Pedro: Super Ômega 3 + CoQ10 (variant 48115368034536) passou de DENY para CONTINUE (vende sem estoque). Estoque atual: -2. Sessão do tema avisada.
 - Kit Imunidade (48769157300456) e Protocolo Imunidade (68536288805096) também liberados para vender sem estoque (CONTINUE), com OK do Pedro. Estoque 0 nos dois.
 - Pendente de OK (16/12): quiz mostra o cupom BOTANIKA, expirado em 16/12 0h; proposta trocar para PRIMEIRACOMPRA.
+
+### 17/12 — Cupom de exceção NATAL15CLI (pedido da Lissia, autorizado pelo Gabriel)
+- Caso: cliente com cupom autorizado para o Dia D 12/12 que não foi enviado. Com OK do Pedro, vale na Semana Natalina.
+- Criado NATAL15CLI (id 1608675098856): 15% no site todo, 1 uso no total, 17/12 14h30 → 21/12 23h59. Não soma com outros cupons nem com as faixas da Natalina (vale o maior desconto). Soma com o frete grátis da Natalina acima de R$ 249 (o automático aceita somar com desconto de pedido). Sessão do tema avisada.
+- Texto de regras redigido para a Lissia enviar.
