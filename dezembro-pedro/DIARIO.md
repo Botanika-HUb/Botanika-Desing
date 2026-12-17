@@ -718,3 +718,8 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Meta Ads: os 3 vídeos estão na conta CA 01 - Botanika JUN/26, mas a API não libera o arquivo (download_hd_url nulo). Pedro vai baixar pelo Gerenciador.
 - AD069 baixado do Drive (720x1280, 59 s): é o mesmo vídeo da Larissa ("7 sinais", larissaOmega3.mov), que já é o 1º story da página stories do Ômega no tema 7 (169780510952). Nada alterado.
 - Download direto do Drive (drive.usercontent.google.com) funciona daqui.
+
+### 17/12 — Ômega 3 liberado sem estoque
+- A pedido do Pedro: Super Ômega 3 + CoQ10 (variant 48115368034536) passou de DENY para CONTINUE (vende sem estoque). Estoque atual: -2. Sessão do tema avisada.
+- Não alterado: Kit Imunidade e Protocolo Imunidade (têm Ômega, estoque 0, DENY).
+- Pendente de OK (16/12): quiz mostra o cupom BOTANIKA, expirado em 16/12 0h; proposta trocar para PRIMEIRACOMPRA.
