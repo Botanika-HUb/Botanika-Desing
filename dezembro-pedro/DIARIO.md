@@ -749,7 +749,7 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - ⚠️ Em 26/12 a recriação não cabe: os kits voltam (Upsell + 22 = 23) e +4 da VOLTA = 27. Aguardando decisão do Pedro sobre os kits na VOLTA.
 
 ### 17/12 — Roteiros Protocolo Ciclo (Otávio) + kits
-- PDF do Otávio conferido. Faltam 4 ajustes (de 09/12): potes "1/2/3 de cada" no vídeo 3 (real 1H+1T / 1H+2T / 2H+3T); % e "frete grátis" no 30 dias (só 60/90 têm); "quatro nutrientes" → 14 ativos; frases regulatórias + typo.
+- PDF do Otávio conferido (Pedro ainda não tinha passado retorno; as correções de 09/12 nunca chegaram a ele). 4 ajustes: potes "1/2/3 de cada" no vídeo 3 (real 1H+1T / 1H+2T / 2H+3T); % e "frete grátis" no 30 dias (só 60/90 têm); "quatro nutrientes" → 14 ativos; frases regulatórias + typo.
 - Kits lidos no Shopify (coleção Combos e Kits): 8 renomeados para "Protocolo …" + Kit Imunidade + Kit Sono. Divergência: Kit Imunidade (kit-da-imunidade) e Protocolo Imunidade (kit-vitamina-completa) têm a mesma composição e preço.
 - Rascunho para Otávio: entregas/msg-otavio-roteiros-protocolo-kits.txt (não enviado).
 - Depende de nós: brutos do Dr. William no Drive (edição 21/12, trechos LP 22/12); OK do Vitor sobre quais kits vão para anúncio.
