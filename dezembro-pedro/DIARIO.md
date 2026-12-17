@@ -721,5 +721,5 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 
 ### 17/12 — Ômega 3 liberado sem estoque
 - A pedido do Pedro: Super Ômega 3 + CoQ10 (variant 48115368034536) passou de DENY para CONTINUE (vende sem estoque). Estoque atual: -2. Sessão do tema avisada.
-- Não alterado: Kit Imunidade e Protocolo Imunidade (têm Ômega, estoque 0, DENY).
+- Kit Imunidade (48769157300456) e Protocolo Imunidade (68536288805096) também liberados para vender sem estoque (CONTINUE), com OK do Pedro. Estoque 0 nos dois.
 - Pendente de OK (16/12): quiz mostra o cupom BOTANIKA, expirado em 16/12 0h; proposta trocar para PRIMEIRACOMPRA.
