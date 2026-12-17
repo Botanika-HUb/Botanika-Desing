@@ -737,3 +737,11 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Pastas sem mudança desde 25/11 (3ª semana seguida sem vídeo: 04/12, 10/12, 17/12). Nenhum vídeo criado no Drive desde 14/12.
 - Conferência da Natalina (só leitura): tema 8 no ar, 4 descontos [NATALINA] ativos até 21/12 23h59, Alliance com tudo feito exceto as 2 tarefas de reversão (22/12 12h). 5OFF/PRIMEIRACOMPRA ainda ativos (fora da ficha, aguardando decisão).
 - Aviso ao Vitor redigido para o Pedro enviar. Nada enviado por mim.
+
+### 17/12 · Conferência do Natal Relâmpago (só leitura)
+- Ficha v3: 10% no site todo, frete grátis > R$ 199,90, Vit C nos 100 primeiros > R$ 550, 24/12 00h → 25/12 23h59. **Ainda não aprovada para execução.**
+- Agendamentos ativos: Natalina saída 22/12 00h05; Relâmpago criar 10% e frete 22/12 00h30; abertura 24/12 00h05; saída 26/12 00h05. Tema "9 · NATAL RELÂMPAGO" (169393225960) existe, sem publicação agendada conhecida (Pedro tirou os agendamentos do Supreme em 10/12).
+- ❌ **Limite de 25 automáticos:** hoje há 9 ativos/agendados (Upsell + 4 NATALINA + 4 [VOLTA 06-10/01]). Os 4 da VOLTA foram criados depois dos agendamentos, que contavam com 23. Em 22/12 a saída da Natalina reativa 22 kits → 1 + 4 + 22 = 27, e o Relâmpago ainda cria 2 → 29. Vai estourar.
+- ⚠️ Cupons Creator Club criados hoje (INGRYD, GESSICA) estão a 5% durante a Natalina (ficha: 2%) e não estão no CSV do % original. INSTA (ManyChat, 5%) também ativo, junto com 5OFF e PRIMEIRACOMPRA.
+- Brinde "Vitamina C · Brinde" com estoque 55 (o passo de 22/12 volta para 100). Vit C real com 791.
+- Lembrete do monitor de templates da Sarah: broadcast do Relâmpago 24/12 10h (INT-CORACAO) usava template em marketing.
