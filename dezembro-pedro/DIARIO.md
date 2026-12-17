@@ -747,3 +747,9 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Lembrete do monitor de templates da Sarah: broadcast do Relâmpago 24/12 10h (INT-CORACAO) usava template em marketing.
 - 17/12 (OK do Pedro: "Recriar VOLTA em 26/12"): os 4 automáticos [VOLTA 06-10/01] (5/10/15/20% a partir de R$ 150/250/350/450) foram apagados, conferido por query. Configuração salva em `entregas/volta-0601-config.md`. Sessão do tema avisada. Com isso, em 22/12 ficam 1 Upsell + 22 kits + 2 Relâmpago = 25 (no limite).
 - ⚠️ Em 26/12 a recriação não cabe: os kits voltam (Upsell + 22 = 23) e +4 da VOLTA = 27. Aguardando decisão do Pedro sobre os kits na VOLTA.
+
+### 17/12 — Roteiros Protocolo Ciclo (Otávio) + kits
+- PDF do Otávio conferido. Faltam 4 ajustes (de 09/12): potes "1/2/3 de cada" no vídeo 3 (real 1H+1T / 1H+2T / 2H+3T); % e "frete grátis" no 30 dias (só 60/90 têm); "quatro nutrientes" → 14 ativos; frases regulatórias + typo.
+- Kits lidos no Shopify (coleção Combos e Kits): 8 renomeados para "Protocolo …" + Kit Imunidade + Kit Sono. Divergência: Kit Imunidade (kit-da-imunidade) e Protocolo Imunidade (kit-vitamina-completa) têm a mesma composição e preço.
+- Rascunho para Otávio: entregas/msg-otavio-roteiros-protocolo-kits.txt (não enviado).
+- Depende de nós: brutos do Dr. William no Drive (edição 21/12, trechos LP 22/12); OK do Vitor sobre quais kits vão para anúncio.
