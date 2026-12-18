@@ -759,3 +759,11 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
   - **Erro:** 5 kits estão esgotados no site (estoque 0 + DENY): Kit Imunidade, Protocolo Imunidade, Longevidade, Articular, Neuroenergia. O Ômega 3 está -2 e também voltou para DENY (Ômega 3 e os 2 kits de Imunidade tinham sido liberados com CONTINUE). Correção proposta: CONTINUE nos 5 kits e no Ômega 3, ou ajustar estoque. Nada alterado.
   - Duplicado: Kit Imunidade (jul/26, já vendia) × Protocolo Imunidade (02/12). Sugestão: anunciar só o Kit Imunidade.
 - **Feito (OK do Pedro: "Liberar os 6"):** sessão do tema avisada antes. CONTINUE em Super Ômega 3 (48115368034536), Kit Imunidade (48769157300456), Protocolo Longevidade (68536288772328), Protocolo Imunidade (68536288805096), Protocolo Articular (68536289001704) e Protocolo Neuroenergia (68536289034472). Todos confirmados. Atenção: Ômega 3 e Imunidade já tinham sido liberados antes e voltaram para DENY; vale conferir de novo amanhã.
+
+## 18/12 (sexta)
+### Conferência da manhã (só leitura)
+- Natalina no ar: tema 8 MAIN; 4 descontos [NATALINA] ativos até 21/12 23h59; NATAL15CLI ativo, 0 usos.
+- Pedidos: 16/12 = 52 · 17/12 = 49 · 18/12 até agora = 11. Referência sem campanha (09 e 10/12): 37 e 36/dia (≈ +38%).
+- **Erro repetido:** os 6 itens liberados ontem (Ômega 3, Kit Imunidade, Protocolos Imunidade/Longevidade/Articular/Neuroenergia) voltaram para DENY durante a noite. Algo reverte a política (provável sincronização de estoque da Olist). Nada alterado hoje.
+- Drive: nenhum vídeo novo desde 15/12 (brutos do Dr. William e UGCs não chegaram).
+- Alliance: gravação com o Dr. William (Vitor, 16/12) segue aberta; roteiros dos kits (Otávio, 14/12) atrasados; gravação dos kits (Mafe, 17/12) aberta.
