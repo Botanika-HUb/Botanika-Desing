@@ -767,3 +767,6 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - **Erro repetido:** os 6 itens liberados ontem (Ômega 3, Kit Imunidade, Protocolos Imunidade/Longevidade/Articular/Neuroenergia) voltaram para DENY durante a noite. Algo reverte a política (provável sincronização de estoque da Olist). Nada alterado hoje.
 - Drive: nenhum vídeo novo desde 15/12 (brutos do Dr. William e UGCs não chegaram).
 - Alliance: gravação com o Dr. William (Vitor, 16/12) segue aberta; roteiros dos kits (Otávio, 14/12) atrasados; gravação dos kits (Mafe, 17/12) aberta.
+- **Feito (OK do Pedro: "Liberar e investigar"):** sessão do tema avisada (e perguntada se mexeu). Os 6 de novo em CONTINUE às 10h07, confirmados.
+- Investigação: o histórico dos produtos não registra mudança de política de estoque. Nenhuma rotina agendada desta conta mexe em estoque. Apps instalados que podem reverter: Sistema ERP da Olist, Botanika Estoque, Dash Estoque e Flow. Os outros produtos são atualizados várias vezes por dia (sincronização de estoque).
+- Lembrete agendado para 19/12 07h30: conferir se voltou e anotar a hora exata (updatedAt) para apontar o app.
