@@ -770,3 +770,10 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - **Feito (OK do Pedro: "Liberar e investigar"):** sessão do tema avisada (e perguntada se mexeu). Os 6 de novo em CONTINUE às 10h07, confirmados.
 - Investigação: o histórico dos produtos não registra mudança de política de estoque. Nenhuma rotina agendada desta conta mexe em estoque. Apps instalados que podem reverter: Sistema ERP da Olist, Botanika Estoque, Dash Estoque e Flow. Os outros produtos são atualizados várias vezes por dia (sincronização de estoque).
 - Lembrete agendado para 19/12 07h30: conferir se voltou e anotar a hora exata (updatedAt) para apontar o app.
+
+## 28/12 (seg) — balanço do Natal Relâmpago e do fim de semana (só leitura)
+- Obs.: a sessão mudou de máquina e os commits de 19 a 26/12 que não tinham subido se perderam (push com 403). O CSV das influenciadoras no repo é a versão de 12/12.
+- Relâmpago 24–25/12: R$ 16.725,75 · 51 pedidos · ticket R$ 321,61. Contra 17–18/12: faturamento −34%, pedidos −41%, ticket +12%. Mais vendidos: Hair (R$ 5,8 mil), Tri[Mg] (R$ 3,8 mil), TetraVit D (R$ 2,5 mil).
+- Brinde Vitamina C: 18 reservados em pedidos; 106 em estoque (alguém ajustou depois dos 100 de 22/12).
+- Fim de semana 26–27/12: R$ 8.685,60 · 32 pedidos · ticket R$ 258,64. Contra 19–20/12: faturamento −59%, pedidos −54%. Conversão de 26/12: 0,52%.
+- Achado: kits, BOTANIKA, LIVE8 e RECOMPRAML só voltaram em 28/12, entre 11h03 e 11h09 (alteração que não foi desta sessão). No fim de semana nenhum desconto perpétuo esteve ativo. Continuam expirados: 5OFF, PRIMEIRACOMPRA, INSTA, ANOVA10, JOELHO5, ORTOP, VOLTA5, VOLTA10, RECUPERA10MAIL, RECUPERA10ZAP, ALUNONOVA15 (15% e frete), AVALIAY646RF e DIRECT10. Aguardando o OK do Pedro.
