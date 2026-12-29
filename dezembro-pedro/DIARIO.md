@@ -791,3 +791,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Loja: as regras do mês não têm data de fim e seguem em janeiro. O que termina sozinho: TRIO8 (28/12), NOVASAUDE15DEZ (29/12), NEWS5 e GRUPO5 (31/12) e PESQUISA10 (01/01). O que está agendado: KIT8 (05–07/01) e a indicação AMG- (a partir de 20/01).
 - Automáticos ativos: 23 de 25 (Upsell + 22 kits). A VOLTA 06–10/01 (4 faixas, apagada em 17/12) não cabe: daria 27.
 - Divergência na ficha do Dia D: a campanha vai de 11 a 16/01, mas as fases da ficha põem a venda em 15–16/01.
+- Pedro: "Perguntar ao Vitor" (VOLTA 06–10/01 × limite de 25 automáticos). Mensagem ao Vitor redigida para o Pedro enviar, junto com a divergência de datas da ficha do Dia D. Nada alterado na loja. Tarefa 72c2b segue aberta até a resposta.
