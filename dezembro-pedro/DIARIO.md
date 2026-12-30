@@ -796,3 +796,9 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 ## 30/12 (qua)
 - Lissia perguntou se o NOVASAUDE15DEZ ainda está ativo. Na loja: 15% no site todo, 1 uso por cliente, valeu de 28/12 00h a 29/12 23h59 e está **expirado** (25 usos). Última alteração em 29/12 às 23h30. Conforme a ficha (28–29/12); nada alterado. Opções para quem chegou atrasado: ALUNONOVA15 (folder da caixa Tri[Mg], 15%, sem data de fim) ou cupom de exceção, decisão do Pedro.
 - Pedro: "Indicar o ALUNONOVA15". Teste: 1 Hair R$ 108,70 → 92,40 com ALUNONOVA15 + ALUNONOVAFRETE aplicados ✅. Resposta para a Lissia redigida.
+
+### 30/12 · Conferência do perpétuo (só leitura)
+- Tema no ar: "7 · BASE PADRÃO · sem campanhas" (169314255080), alterado em 29/12 16h29 ✅.
+- 20 cupons fixos ativos sem fim (PESQUISA10 até 01/01) ✅. 66 influenciadoras ativas a 5% e NUTRIMICHELLE 15% ✅. Creators novos: ANAPAULAPAIVA e ADORNO (5%).
+- Frete: grátis a partir de R$ 349 (3 Hair a R$ 309,81 paga; 4 Hair a R$ 413,08 grátis) ✅. Protocolo 60 dias com frete grátis ✅.
+- **Mudança nos kits (não feita por esta sessão):** em 29/12 às 16h29, no mesmo minuto da alteração do tema, os 22 descontos de kit passaram de "2 potes 5% / 3 potes 10%" para "3 potes 5% / 5 potes 10%". Foi criado também "Lançamentos: 5 potes com 10% OFF". Testes: 2 Hair sem desconto; 3 Hair 5% (R$ 309,81); 5 Hair 10% (R$ 489,15). Automáticos ativos: 24 de 25. Aguardando o Pedro confirmar se foi decisão (seletor 1/3/5 potes).
