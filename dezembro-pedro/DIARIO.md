@@ -795,3 +795,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 
 ## 30/12 (qua)
 - Lissia perguntou se o NOVASAUDE15DEZ ainda está ativo. Na loja: 15% no site todo, 1 uso por cliente, valeu de 28/12 00h a 29/12 23h59 e está **expirado** (25 usos). Última alteração em 29/12 às 23h30. Conforme a ficha (28–29/12); nada alterado. Opções para quem chegou atrasado: ALUNONOVA15 (folder da caixa Tri[Mg], 15%, sem data de fim) ou cupom de exceção, decisão do Pedro.
+- Pedro: "Indicar o ALUNONOVA15". Teste: 1 Hair R$ 108,70 → 92,40 com ALUNONOVA15 + ALUNONOVAFRETE aplicados ✅. Resposta para a Lissia redigida.
