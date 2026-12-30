@@ -802,3 +802,4 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - 20 cupons fixos ativos sem fim (PESQUISA10 até 01/01) ✅. 66 influenciadoras ativas a 5% e NUTRIMICHELLE 15% ✅. Creators novos: ANAPAULAPAIVA e ADORNO (5%).
 - Frete: grátis a partir de R$ 349 (3 Hair a R$ 309,81 paga; 4 Hair a R$ 413,08 grátis) ✅. Protocolo 60 dias com frete grátis ✅.
 - **Mudança nos kits (não feita por esta sessão):** em 29/12 às 16h29, no mesmo minuto da alteração do tema, os 22 descontos de kit passaram de "2 potes 5% / 3 potes 10%" para "3 potes 5% / 5 potes 10%". Foi criado também "Lançamentos: 5 potes com 10% OFF". Testes: 2 Hair sem desconto; 3 Hair 5% (R$ 309,81); 5 Hair 10% (R$ 489,15). Automáticos ativos: 24 de 25. Aguardando o Pedro confirmar se foi decisão (seletor 1/3/5 potes).
+- Pedro: "Foi decisão, manter" (kits 3 potes 5% / 5 potes 10%). Briefing de janeiro atualizado.

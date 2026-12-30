@@ -106,7 +106,7 @@ Rituais do time: Daily 9h20; reunião de CRO/Site às terças 13h; reunião de K
 Para cada campanha: **duplicar o tema que está no ar** (não um antigo: em 11/12 o tema do Dia D estava defasado em relação ao do teste A/B) e aplicar a camada da campanha.
 
 ### Descontos perpétuos (a "volta ao perpétuo" mexe nestes)
-- **22 kits automáticos de 2/3 potes** (5%/10%): 1578041540840, 1578041573608, 1578041606376, 1578041639144, 1578041671912, 1578041704680, 1578041737448, 1578041770216, 1578041802984, 1578041835752, 1578041868520, 1578041901288, 1578041934056, 1578041966824, 1578041999592, 1578042032360, 1589440282856, 1589440315624, 1589440348392, 1589440381160, 1589440413928, 1589440446696 (`DiscountAutomaticNode`).
+- **22 kits automáticos** — desde 29/12 (decisão confirmada pelo Pedro em 30/12): **3 potes 5% / 5 potes 10%** (2 potes sem desconto; antes era 2 potes 5% / 3 potes 10%). Mais o "Lançamentos: 5 potes com 10% OFF" (1611506843880). Com o Upsell são **24 de 25 automáticos**. IDs dos 22: 1578041540840, 1578041573608, 1578041606376, 1578041639144, 1578041671912, 1578041704680, 1578041737448, 1578041770216, 1578041802984, 1578041835752, 1578041868520, 1578041901288, 1578041934056, 1578041966824, 1578041999592, 1578042032360, 1589440282856, 1589440315624, 1589440348392, 1589440381160, 1589440413928, 1589440446696 (`DiscountAutomaticNode`).
 - **Cupons fixos** (`DiscountCodeNode`): BOTANIKA 1554255773928 (5%, 1 uso por cliente) · 5OFF 1608130232552 · PRIMEIRACOMPRA 1608254816488 · INSTA 1608429699304 · ANOVA10 1561732186344 · JOELHO5 1563906474216 · ORTOP 1564028272872 · VOLTA5 1566942200040 · VOLTA10 1566942232808 · RECUPERA10 1566943281384 · RECUPERA10MAIL 1567487131880 · RECUPERA10ZAP 1567487164648 · RECUPERA5 1595464483048 · LIVE8 1574971343080 · ALUNONOVA15 15% 1577684402408 · ALUNONOVA15 frete 1577684500712 (FreeShipping) · AVALIAY646RF 1591950246120 · RECOMPRAML 1601050149096 · DIRECT10 1606439043304 (10%, 1 uso por cliente) · PESQUISA10 1597660856552 (termina 01/01 23h59).
 - **Não religar:** SENTIMOSFALTA e DEVOLTA (desligados de propósito); cupons do Dia D, da Natalina, NATAL15CLI; creators encerrados em 17/12 (OSVALDO, OSÓRIO, DRGIBRAN, DRANAYARAALVIANO, RAFA, ISAPAEL, JUCASTRO).
 - **Influenciadoras:** `dezembro-pedro/entregas/influenciadoras-pct-original.csv` (66 cupons em 28/12: 65 em 5% e **NUTRIMICHELLE 15%**, porque ela não tem comissão).
@@ -136,7 +136,7 @@ Hair 108,70 · Tri[Mg] 94,80 · TetraVit D 126,70 · Ômega 3 174,70. Kit Imunid
 3. Cupons fixos → `endsAt:null` (`discountCodeBasicUpdate`; frete do ALUNONOVA15 com `discountCodeFreeShippingUpdate`).
 4. Influenciadoras → % do CSV (`customerGets:{value:{percentage}}`), conferir **cada uma** por query.
 5. Tema perpétuo no ar (Supreme do Pedro). Contar brindes (100 − disponível).
-6. Testes: 3 potes = 10%, BOTANIKA 5%, DIRECT10 10%, influenciadora 5%, frete grátis só ≥ R$ 349.
+6. Testes: 2 potes sem desconto, 3 potes = 5%, 5 potes = 10%, BOTANIKA 5%, DIRECT10 10%, influenciadora 5%, frete grátis só ≥ R$ 349.
 
 ### 5.3 Acúmulo de descontos (o que mais deu problema)
 - Desconto em "todos os itens" é classe **PEDIDO**; em coleção/produto é classe **PRODUTO**. Dois descontos só somam se **os dois** permitirem a classe do outro.
@@ -362,3 +362,11 @@ Também: a ação **[VOLTA 06-10/01]** (5/10/15/20% a partir de R$ 150/250/350/4
 - **OK "Voltar para 15%":** NUTRIMICHELLE. CSV refeito com 66 cupons (DANINOVAIS novo).
 - Lissia: 3 Hair a R$ 326,10 e BOTANIKA recusado às 10h52 → estavam expirados; voltaram 11h03. Cliente do frete no Relâmpago → "Só explicar".
 - Este briefing.
+
+### 29/12 (ter)
+- 16h29: alguém (não este chat) alterou o tema 7 e mudou os 22 kits para 3 potes 5% / 5 potes 10%, e criou "Lançamentos: 5 potes com 10% OFF". NOVASAUDE15DEZ terminou às 23h59 (25 usos).
+- Regras de janeiro: mensagem ao Vitor sobre a VOLTA (limite de 25 automáticos) e as datas da ficha do Dia D.
+
+### 30/12 (qua)
+- Lissia: NOVASAUDE15DEZ expirado; indicado o ALUNONOVA15 (1 Hair R$ 92,40).
+- Conferência do perpétuo: tema, cupons, influenciadoras e frete ≥ R$ 349 certos. Pedro confirmou a mudança dos kits: "Foi decisão, manter".
