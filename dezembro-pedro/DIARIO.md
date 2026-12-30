@@ -792,3 +792,6 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Automáticos ativos: 23 de 25 (Upsell + 22 kits). A VOLTA 06–10/01 (4 faixas, apagada em 17/12) não cabe: daria 27.
 - Divergência na ficha do Dia D: a campanha vai de 11 a 16/01, mas as fases da ficha põem a venda em 15–16/01.
 - Pedro: "Perguntar ao Vitor" (VOLTA 06–10/01 × limite de 25 automáticos). Mensagem ao Vitor redigida para o Pedro enviar, junto com a divergência de datas da ficha do Dia D. Nada alterado na loja. Tarefa 72c2b segue aberta até a resposta.
+
+## 30/12 (qua)
+- Lissia perguntou se o NOVASAUDE15DEZ ainda está ativo. Na loja: 15% no site todo, 1 uso por cliente, valeu de 28/12 00h a 29/12 23h59 e está **expirado** (25 usos). Última alteração em 29/12 às 23h30. Conforme a ficha (28–29/12); nada alterado. Opções para quem chegou atrasado: ALUNONOVA15 (folder da caixa Tri[Mg], 15%, sem data de fim) ou cupom de exceção, decisão do Pedro.
