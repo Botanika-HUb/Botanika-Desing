@@ -26,6 +26,8 @@
 | 8 | Ritual (18–24/01) e Fecha Mês (25/01) | Estão cadastradas, sem nenhuma tarefa, e não aparecem no planejamento do mês, que fecha 100% com perpétuo 77% + Dia D 23% | Vitor | até 08/01 |
 | 9 | [VOLTA 06–10/01] | Apagada em 17/12. Recriar exige 4 automáticos e só há 1 vaga (24 de 25). Não há tarefa dela em janeiro | Pedro / Vitor | até 05/01 |
 
+**Atualização 02/01 (planejamento em PDF e mensagem do grupo, enviados pelo Pedro):** resolvidos os pontos 1, 2, 7 e 8 (Dia D só em 11/01, oferta do planejamento, meta do planejamento, nenhuma outra campanha no mês) e a VOLTA (9) fica fora. Seguem abertos: soma do cupom de influenciadora, da roleta e da 1ª compra (4), kits (6), limite do brinde e hora do fim (3). Estáticos (133dc) e tema (5c11f) podem começar com OK do Pedro; a configuração na Shopify (471a0, e4c79) espera as respostas. A ficha v1 continua com a oferta antiga: o Vitor precisa atualizar e aprovar.
+
 **Regra usada:** "ficha = verdade". Como a ficha contradiz as tarefas, nada do Dia D começa antes da resposta do Vitor. Correção proposta: o Vitor atualizar e aprovar a ficha com a oferta do planejamento.
 
 ## 3. Ordem de execução

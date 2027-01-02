@@ -37,3 +37,8 @@
 - Sessão do tema avisada antes. ANAPAULAPAIVA (1611450384616) e ADORNO (1611499831528): `combinesWith.orderDiscounts` de true para **false**. Nada mais mudou (5%, sem fim, ativos).
 - Conferido por query e no carrinho: 1 Hair = 103,27; com BOTANIKA junto o cupom de creator é recusado; 3 Hair = 294,32, igual à VICTORIA (segue somando com o kit). Divergência 1 resolvida; 2 e 3 seguem abertas.
 - Atenção: eram os 2 creators mais recentes (29/12). Conferir a combinação dos próximos que o Creator Club criar.
+
+### Planejamento de janeiro (PDF e mensagem do grupo)
+- Lido inteiro. Confirma o Dia D só em 11/01 com a oferta das tarefas; roleta e 1ª compra ativas o mês todo; o resto do mês é perpétuo.
+- Relidas no Alliance a ficha (v1 de 19/12, sem mudança, não aprovada) e as tarefas ed14e e 55bd5 (sem resposta do Vitor).
+- Dúvidas que sobram: soma dos cupons no Dia D, kits, limite da Coenzima Q10 e hora do fim. Mensagem ao Vitor redigida no chat para o Pedro enviar.
