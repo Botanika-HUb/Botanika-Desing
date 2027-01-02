@@ -803,3 +803,7 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 - Frete: grátis a partir de R$ 349 (3 Hair a R$ 309,81 paga; 4 Hair a R$ 413,08 grátis) ✅. Protocolo 60 dias com frete grátis ✅.
 - **Mudança nos kits (não feita por esta sessão):** em 29/12 às 16h29, no mesmo minuto da alteração do tema, os 22 descontos de kit passaram de "2 potes 5% / 3 potes 10%" para "3 potes 5% / 5 potes 10%". Foi criado também "Lançamentos: 5 potes com 10% OFF". Testes: 2 Hair sem desconto; 3 Hair 5% (R$ 309,81); 5 Hair 10% (R$ 489,15). Automáticos ativos: 24 de 25. Aguardando o Pedro confirmar se foi decisão (seletor 1/3/5 potes).
 - Pedro: "Foi decisão, manter" (kits 3 potes 5% / 5 potes 10%). Briefing de janeiro atualizado.
+
+## 02/01/2027 (sáb) — fechamento de dezembro
+- Alliance: 8 tarefas de dezembro do Pedro ainda "a fazer": dd56a (UGCs, nenhum vídeo chegou), 1e327 e 4bfff/4666f (vídeos e LP do Dr. William, brutos não chegaram), 69894 e aa7db (vídeos dos kits, gravação da Mafe), f5565 (recesso: faltam nomes, pedido de teste e Mercado Livre), 7db2f (A/B de 28/12, não feito). Já fechadas: 8a006, afbc0, e1c4a, 72c2b, fc229.
+- ❌ Conferência do perpétuo parada: o conector da Shopify está na loja **Shoty**, não na Botanika. Nada lido nem alterado na Shoty além do nome da loja. Aguardando o Pedro trocar para a Botanika.
