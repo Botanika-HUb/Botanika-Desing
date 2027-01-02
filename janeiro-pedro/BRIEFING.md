@@ -329,7 +329,7 @@ Também: a ação **[VOLTA 06-10/01]** (5/10/15/20% a partir de R$ 150/250/350/4
 
 ### 22/12 (ter) · saída da Natalina + preparação do Relâmpago
 - Vendas R$ 9.283 (30 pedidos).
-- A tarefa das 00h05 da saída **travou**: o perpétuo não voltou de manhã. Conferência do recesso (f5565): tema "7 + teste A/B" no ar, frete ≥ R$ 349, páginas 200, NOVASAUDE15DEZ (28–29/12), NEWS5 e GRUPO5 (27–31/12), TRIO8 (26–28/12), KIT8 (05–07/01) agendados; Protocolo Performance Muscular Cappuccino −1.
+- A tarefa das 00h05 da saída **travou**: o perpétuo não voltou de manhã. Conferência do recesso (f5565): tema "7 + teste A/B" no ar, frete ≥ R$ 349, páginas 200, NOVASAUDE15DEZ (28–29/12), NEWS5 e GRUPO5 (27–31/12), TRIO8 (26–28/12), KIT8 agendados (em 29/12 alguém tirou a data de fim do TRIO8 e do KIT8: os dois seguem ativos, 8%); Protocolo Performance Muscular Cappuccino −1.
 - **OK "pode religar o perpétuo e criar o relâmpago":** kits até 23/12 23h, cupons até 24/12 00h, PESQUISA10 até 01/01; 62 influenciadoras de volta (NUTRIMICHELLE 15%: "ela não tem comissão").
 - Relâmpago criado: 10% (convertido para **por produto** sobre a coleção "Site todo menos brinde", para o 2% das influenciadoras somar) e frete grátis ≥ R$ 199,90, de 24/12 00h a 25/12 23h59.
 - Brinde: estoque ligado com 100, DENY (conferido na tarefa do Alliance).
@@ -370,3 +370,9 @@ Também: a ação **[VOLTA 06-10/01]** (5/10/15/20% a partir de R$ 150/250/350/4
 ### 30/12 (qua)
 - Lissia: NOVASAUDE15DEZ expirado; indicado o ALUNONOVA15 (1 Hair R$ 92,40).
 - Conferência do perpétuo: tema, cupons, influenciadoras e frete ≥ R$ 349 certos. Pedro confirmou a mudança dos kits: "Foi decisão, manter".
+
+
+### 02/01/2027 (sáb) · fechamento de dezembro
+- Conector da Shopify estava na loja Shoty; trocado para a Botanika com o OK do Pedro.
+- Perpétuo conferido e certo: tema 7 no ar; 24 de 25 automáticos (Upsell, 22 kits 3 potes 5% / 5 potes 10%, Lançamentos 5 potes 10%); cupons fixos sem fim; 68 influenciadoras a 5% e NUTRIMICHELLE 15%; frete grátis ≥ R$ 349; PESQUISA10, NEWS5 e GRUPO5 expiraram na virada; TRIO8 e KIT8 ativos sem data de fim (8%) desde 29/12; indicação AMG- agendada para 20/01; brinde Vit C com 88, oculto e sem venda sem estoque.
+- Alliance: 8 tarefas de dezembro seguem abertas (dd56a, 1e327, 4bfff, 4666f, 69894, aa7db, f5565, 7db2f), quase todas esperando vídeos de terceiros.

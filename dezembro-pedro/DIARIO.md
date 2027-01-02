@@ -807,3 +807,7 @@ Ficha v4 no Alliance confirmada: "Sem frete grátis: frete normal da loja" (grá
 ## 02/01/2027 (sáb) — fechamento de dezembro
 - Alliance: 8 tarefas de dezembro do Pedro ainda "a fazer": dd56a (UGCs, nenhum vídeo chegou), 1e327 e 4bfff/4666f (vídeos e LP do Dr. William, brutos não chegaram), 69894 e aa7db (vídeos dos kits, gravação da Mafe), f5565 (recesso: faltam nomes, pedido de teste e Mercado Livre), 7db2f (A/B de 28/12, não feito). Já fechadas: 8a006, afbc0, e1c4a, 72c2b, fc229.
 - ❌ Conferência do perpétuo parada: o conector da Shopify está na loja **Shoty**, não na Botanika. Nada lido nem alterado na Shoty além do nome da loja. Aguardando o Pedro trocar para a Botanika.
+- Conector trocado para a Botanika (OK do Pedro: "Trocar para Botanika").
+- Perpétuo conferido (só leitura) ✅: tema 7 (169314255080) no ar; 24/25 automáticos; 22 kits 3 potes 5% / 5 potes 10% + Lançamentos 5 potes 10%; 20 cupons fixos sem fim; 68 influenciadoras (66 + ANAPAULAPAIVA e ADORNO) a 5%, NUTRIMICHELLE 15%; PESQUISA10, NEWS5, GRUPO5 expirados na virada; AMG- agendado 20/01; brinde 88 (UNLISTED, DENY).
+- Testes: 2 Hair R$ 217,40 sem desconto · 3 Hair R$ 309,81 (5%, frete pago) · 4 Hair R$ 413,08 (frete grátis) · 5 Hair R$ 489,15 (10%) · BOTANIKA R$ 103,27 · DIRECT10 R$ 97,83 · VICTORIA soma com o kit (3 Hair R$ 294,32) · PESQUISA10 recusado · Protocolo 60 frete grátis ✅.
+- Atenção: TRIO8 e KIT8 (8%, Dr. William) estão sem data de fim desde 29/12 (alterado por terceiro; título diz "sem data de fim (desde 29/12)"). O KIT8 estava agendado para 05–07/01.
