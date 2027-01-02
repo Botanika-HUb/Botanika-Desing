@@ -32,3 +32,8 @@
   3. Protocolo Performance Muscular, Cappuccino: −1 e DENY = esgotado no site (já aparecia em dezembro). O Kit Whey Cappuccino tem 348. A opção Sem sabor está sem controle de estoque (vende normal). Proposta: corrigir o estoque na origem (Olist).
 - Os 6 itens que voltavam para DENY têm estoque (945 a 1.027): sem bloqueio de venda hoje.
 - Preço do Kit Imunidade na loja: 351,83 (soma 390,92 − 10%, coerente). O 382,41 do briefing está desatualizado.
+
+### Ajuste de 2 cupons de creator (OK do Pedro: "Ajustar os 2 cupons")
+- Sessão do tema avisada antes. ANAPAULAPAIVA (1611450384616) e ADORNO (1611499831528): `combinesWith.orderDiscounts` de true para **false**. Nada mais mudou (5%, sem fim, ativos).
+- Conferido por query e no carrinho: 1 Hair = 103,27; com BOTANIKA junto o cupom de creator é recusado; 3 Hair = 294,32, igual à VICTORIA (segue somando com o kit). Divergência 1 resolvida; 2 e 3 seguem abertas.
+- Atenção: eram os 2 creators mais recentes (29/12). Conferir a combinação dos próximos que o Creator Club criar.
