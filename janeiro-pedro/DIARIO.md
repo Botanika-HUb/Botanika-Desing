@@ -22,3 +22,13 @@
 ### Aguardando
 - OK do Pedro para a primeira tarefa.
 - Respostas do Vitor (seção 2 do PLANO).
+
+### Conferência da loja (pedido: "Conferir a loja antes") · só leitura
+- **Certo:** tema 7 no ar; 24 de 25 automáticos, só perpétuo; única agendada é a Indicação (20/01); todos os cupons fixos ativos e sem fim; 68 creators (67 a 5% e NUTRIMICHELLE 15%); TRIO8/KIT8 8%; PESQUISA10, NEWS5, GRUPO5, SENTIMOSFALTA e DEVOLTA expirados; roleta sempre para em 5% OFF/BOTANIKA; brinde com 88, oculto, DENY; Coenzima Q10 com 1.022.
+- **Carrinhos simulados (sem criar pedido):** Hair 2 = 217,40 · 3 = 309,81 · 4 = 413,08 com frete grátis · 5 = 489,15 · BOTANIKA, PRIMEIRACOMPRA e creator = 103,27 · DIRECT10 = 97,83 · PESQUISA10 recusado · frete pago abaixo de R$ 349.
+- **Divergências (nada corrigido, aguardando OK):**
+  1. 2 cupons de creator recentes com combinação diferente do padrão da seção 5 do briefing. Proposta: igualar aos outros 66.
+  2. Parte dos cupons fixos soma entre si. Detalhe passado ao Pedro no chat (repo público). Decisão dele.
+  3. Protocolo Performance Muscular, Cappuccino: −1 e DENY = esgotado no site (já aparecia em dezembro). O Kit Whey Cappuccino tem 348. A opção Sem sabor está sem controle de estoque (vende normal). Proposta: corrigir o estoque na origem (Olist).
+- Os 6 itens que voltavam para DENY têm estoque (945 a 1.027): sem bloqueio de venda hoje.
+- Preço do Kit Imunidade na loja: 351,83 (soma 390,92 − 10%, coerente). O 382,41 do briefing está desatualizado.
